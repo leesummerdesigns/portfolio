@@ -29,10 +29,13 @@
 .cx-hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center}
 .cx-hero h1{margin:0 0 24px;font-family:var(--font-mono);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.1;color:var(--color-black)}
 .cx-lead{font-size:19px;line-height:1.7;margin:0 0 28px;max-width:620px}
-.cx-facts{list-style:none;margin:0 0 32px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.cx-facts li{font-family:var(--font-mono);font-size:14px;border:1px solid var(--color-black);padding:7px 12px;background:var(--color-white)}
-.cx-facts li.cx-facts-price{background:var(--color-black);color:var(--color-white)}
-.cx-actions{display:flex;flex-wrap:wrap;gap:12px}
+.cx-facts{list-style:none;margin:0 0 32px;padding:16px 0 0;border-top:1px solid var(--color-black);display:flex;flex-wrap:wrap;gap:6px 0;max-width:620px}
+.cx-facts li{font-family:var(--font-mono);font-size:15px;color:var(--color-black);display:flex;align-items:center}
+.cx-facts li:not(:last-child)::after{content:"·";color:#5f5f5f;padding:0 10px}
+.cx-facts li.cx-facts-price{font-weight:700}
+.cx-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.cx-textlink{font-family:var(--font-mono);font-size:15px;color:var(--color-black);text-decoration:underline;text-underline-offset:4px;padding:10px 0}
+.cx-textlink:hover{text-decoration-thickness:2px}
 .cx-hero-art svg{width:100%;height:auto;display:block}
 
 /* audiences */
@@ -145,4 +148,7 @@
   .cx-stats{grid-template-columns:minmax(0,1fr)}
   .cx-cta-art{display:none}
   .cx-actions .cx-btn{width:100%;justify-content:center}
+  .cx-facts{flex-direction:column;gap:6px}
+  .cx-facts li{font-size:14px}
+  .cx-facts li:not(:last-child)::after{content:none}
 }
