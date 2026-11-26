@@ -1,6 +1,6 @@
 # Louis Henrich
 
-> Louis Henrich is an AI expert and AI business consultant based in Zurich, Switzerland, with over 20 years in product, design and technology. He helps companies with AI strategy and roadmaps, AI product features, team enablement and agentic workflows.
+> Louis Henrich is an AI expert and AI business consultant based in Zurich, Switzerland, with over 20 years in product, design and technology. He offers AI coaching for private people and businesses (basics to expert level), AI strategy and roadmaps, AI product features, agentic workflow pilots and team enablement, mainly for Swiss SMEs.
 
 ## Key facts
 
@@ -16,16 +16,19 @@
 - Founder of: UX Academy
 - Notable clients: Immoscout24, Rabobank, Deutsche Telekom, BD Rowa, Rakuten Kobo
 
-## What he does
+## Services and starting prices
 
-- AI business strategy: AI readiness assessment, tool and platform evaluation, AI roadmapping, using frameworks like PESTEL and the AI Strategy Canvas
-- AI product design: discovery, research synthesis, prototyping, and delivery with AI in the loop
-- Process automation with AI: agentic workflows for marketing, lead generation, reporting, and operations
-- AI adoption and team enablement: training product and design teams to work AI-first
+Indicative starting prices in CHF, excl. VAT. The final price depends on scope and is agreed after a short intro call.
+
+- AI Coaching (from CHF 250 per hour): one-to-one, for private people and businesses, from AI basics to expert level: which AI technologies exist, integrating AI into your own services and products, agents, automation, your own data and AI governance. In person in Switzerland or remote, in German, English or Spanish.
+- AI Strategy & Roadmap (from CHF 5,500): for SMEs. Business analysis, use-case prioritisation and a phased roadmap that shows where AI pays off and what to do first, using frameworks like PESTEL and the AI Strategy Canvas.
+- Agentic Workflow Pilot (from CHF 9,000): for SMEs. An AI agent takes over one repetitive internal process (marketing, lead generation, reporting or operations), with human review steps and handover.
+- AI Product Features (from CHF 15,000): AI features designed and shipped into a live app, platform or website, backed by 20+ years of product leadership. At Swiss Marketplace Group, 90% of users who generated a listing description kept the AI text in their ad.
+- Team Enablement (from CHF 3,500 per day): hands-on AI training built on a team's real tasks, with tool selection and working guidelines.
 
 ## Pages
 
-- [Home](https://louishenrich.com/): Overview, AI working process, case studies, FAQ
+- [Home](https://louishenrich.com/): Overview, five services with starting prices, AI working process, case studies, FAQ
 - [AI Consultant in Zurich](https://louishenrich.com/pages/ai-consultant-zurich.html): AI consulting services, process and FAQ
 - [KI-Beratung in Zürich (Deutsch)](https://louishenrich.com/pages/de/ki-beratung-zuerich.html): KI-Beratung für Unternehmen und KMU in der Schweiz
 - [AI Expert in Zurich](https://louishenrich.com/pages/ai-expert-zurich.html): AI consulting and expertise in Zurich, Switzerland

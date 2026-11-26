@@ -1,0 +1,87 @@
+/* ============================================================
+   HOME PAGE: SERVICES
+   Light card grid right after the hero. Kept deliberately
+   different from the dark "From Insight to Delivery" band.
+   Classes use the svc- prefix so they never collide with the
+   .service-card / .services-cta styles of pages/services.html.
+   ============================================================ */
+.svc-home{background:var(--paper);padding:96px 0 104px}
+.svc-home .section-header{margin-bottom:20px}
+.svc-home .section-line{background:var(--color-black)}
+.svc-intro{display:flex;flex-direction:column;gap:18px;margin-bottom:48px}
+.svc-heading{margin:0;font-family:var(--font-mono);font-weight:400;font-size:44px;line-height:1.15;color:var(--color-black)}
+.svc-heading .highlight{background:var(--color-black);color:var(--color-white);padding:0 10px;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.svc-lead{margin:0;font-size:18px;line-height:1.6;color:var(--color-text)}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.svc-card{background:var(--color-white);border:1px solid var(--color-black);padding:28px;
+  display:flex;flex-direction:column;gap:16px}
+.svc-card--feature{grid-row:span 2;border-width:2px;padding:0}
+.svc-band{background:var(--color-black);color:var(--color-white);padding:14px 28px;
+  font-family:var(--font-mono);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.svc-card--feature .svc-body{padding:28px;display:flex;flex-direction:column;gap:18px;flex-grow:1}
+.svc-tag{align-self:flex-start;font-family:var(--font-mono);font-size:13px;color:var(--color-black);
+  border:1px solid var(--color-black);padding:3px 8px}
+.svc-card h3{margin:0;font-family:var(--font-mono);font-weight:400;font-size:24px;line-height:1.2;color:var(--color-black)}
+.svc-card--feature h3{font-size:28px}
+.svc-card p{margin:0;font-size:15px;line-height:1.6;color:var(--color-text)}
+.svc-card--feature .svc-body > p{font-size:16px}
+
+.svc-gain{background:var(--paper);padding:16px}
+.svc-gain-label{display:inline-block;background:var(--color-black);color:var(--color-white);
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;padding:3px 8px}
+.svc-card .svc-gain p{margin-top:10px;font-size:16px;line-height:1.5;font-weight:400}
+
+.svc-levels-label{font-family:var(--font-mono);font-size:13px;color:#5f5f5f;letter-spacing:.08em;text-transform:uppercase}
+.svc-levels{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.svc-levels li{font-size:15px;line-height:1.5}
+.svc-levels li::before{content:"";display:block;height:6px;background:var(--color-black);margin-bottom:6px}
+.svc-levels li:nth-child(1)::before{width:33%}
+.svc-levels li:nth-child(2)::before{width:66%}
+.svc-levels li:nth-child(3)::before{width:100%}
+.svc-levels strong{font-weight:700}
+
+.svc-includes{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.svc-includes li{font-family:var(--font-mono);font-size:12px;color:var(--color-black);border:1px solid #d9d7d0;padding:4px 8px}
+.svc-card .svc-proof{font-family:var(--font-mono);font-size:14px;line-height:1.5;color:var(--color-black)}
+.svc-proof strong{font-size:22px;font-weight:700}
+
+.svc-foot{margin-top:auto;border-top:1px solid #e3e1da;padding-top:16px;display:flex;flex-wrap:wrap;
+  justify-content:space-between;align-items:center;gap:8px 12px}
+.svc-price{font-family:var(--font-mono);font-size:13px;color:#5f5f5f}
+.svc-link{font-family:var(--font-mono);font-size:15px;color:var(--color-black);padding:10px 0}
+.svc-link:hover{color:#000}
+
+.svc-note{margin:20px 0 24px;font-family:var(--font-mono);font-size:13px;color:#5f5f5f}
+.svc-cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;
+  border:1px solid var(--color-black);padding:24px 28px;background:var(--color-white)}
+.svc-cta p{margin:0;font-family:var(--font-mono);font-size:20px;color:var(--color-black);text-align:left}
+.svc-cta a{background:var(--color-black);color:var(--color-white);text-decoration:none;font-family:var(--font-mono);
+  font-size:15px;letter-spacing:.04em;padding:14px 24px}
+.svc-cta a:hover{background:#000;color:var(--color-white)}
+
+/* hero: quick links to the services */
+.hero-svc{display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--color-black);padding-top:18px;margin:20px 0 8px;max-width:560px}
+.hero-svc-label{font-family:var(--font-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5f5f5f}
+.hero-svc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hero-svc li a{display:inline-block;font-family:var(--font-mono);font-size:14px;color:var(--color-black);text-decoration:none;
+  border:1px solid var(--color-black);padding:8px 12px;background:var(--color-white)}
+.hero-svc li a:hover{background:var(--color-black);color:var(--color-white)}
+
+@media (max-width:1100px){
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .svc-card--feature{grid-row:auto;grid-column:1 / -1}
+}
+@media (max-width:767px){
+  .svc-home{padding:64px 0 72px}
+  .svc-heading{font-size:32px}
+  .svc-lead{font-size:16px}
+  .svc-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .svc-card--feature{grid-row:auto}
+  .svc-card:not(.svc-card--feature),.svc-card--feature .svc-body{padding:22px}
+  .svc-band{padding:12px 22px}
+  .svc-cta{padding:20px 22px}
+  .svc-cta p{font-size:17px}
+  .svc-cta a{width:100%;text-align:center;box-sizing:border-box}
+}
