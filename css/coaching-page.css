@@ -43,15 +43,11 @@
 .cx-card .cx-icon{width:40px;height:40px}
 
 /* level path */
-.cx-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:end}
-.cx-level{display:flex;flex-direction:column}
-.cx-level-bar{background:var(--color-black);color:var(--color-white);display:flex;align-items:flex-end;justify-content:space-between;padding:14px 18px;font-family:var(--font-mono)}
-.cx-level:nth-child(1) .cx-level-bar{height:72px}
-.cx-level:nth-child(2) .cx-level-bar{height:144px}
-.cx-level:nth-child(3) .cx-level-bar{height:216px}
-.cx-level-no{font-size:14px;letter-spacing:.1em}
+.cx-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.cx-level{display:flex;flex-direction:column;height:100%}
+.cx-level-bar{background:var(--color-black);color:var(--color-white);display:flex;align-items:center;padding:20px 24px;font-family:var(--font-mono)}
 .cx-level-name{font-size:24px}
-.cx-level-body{background:var(--color-white);border:1px solid var(--color-black);border-top:0;padding:24px;display:flex;flex-direction:column;gap:16px;min-height:330px;box-sizing:border-box}
+.cx-level-body{background:var(--color-white);border:1px solid var(--color-black);border-top:0;padding:24px;display:flex;flex-direction:column;gap:16px;flex-grow:1;box-sizing:border-box}
 .cx-level-body ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .cx-level-body li{font-size:16px;line-height:1.5;padding-left:22px;position:relative}
 .cx-level-body li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--color-black)}
@@ -125,12 +121,8 @@
   .cx-card{padding:22px}
   .cx-cta-art{display:none}
   .cx-levels{grid-template-columns:minmax(0,1fr);gap:20px}
-  .cx-level .cx-level-bar{height:auto !important;padding:12px 16px;box-sizing:border-box;min-width:max-content;gap:16px}
-  .cx-level:nth-child(1) .cx-level-bar{width:72%}
-  .cx-level:nth-child(2) .cx-level-bar{width:86%}
-  .cx-level:nth-child(3) .cx-level-bar{width:100%}
+  .cx-level-bar{padding:14px 20px}
   .cx-level-name{font-size:20px}
-  .cx-level-body{min-height:0;border-top:1px solid var(--color-black)}
   .cx-format{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cx-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
   .cx-steps::before{display:none}
