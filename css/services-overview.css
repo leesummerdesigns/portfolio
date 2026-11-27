@@ -13,27 +13,22 @@
 .so-index a:hover .so-index-name,.so-index a:focus-visible .so-index-name{text-decoration:underline;text-underline-offset:4px}
 .so-index a:hover .so-index-arrow,.so-index a:focus-visible .so-index-arrow{transform:translateX(5px)}
 
-/* Service cards */
-.so-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+/* Service cards: five compact columns, all visible on one screen */
+.so-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .so-card{display:flex;flex-direction:column;border:1px solid var(--color-black);background:var(--paper,#f4f3ef);color:var(--color-text);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
-.so-card:hover,.so-card:focus-visible{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--color-black);color:var(--color-text)}
-.so-card-art{aspect-ratio:3/2;border-bottom:1px solid var(--color-black);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:16px;box-sizing:border-box}
+.so-card:hover,.so-card:focus-visible{transform:translate(-4px,-4px);box-shadow:6px 6px 0 var(--color-black);color:var(--color-text)}
+.so-card-art{aspect-ratio:4/3;border-bottom:1px solid var(--color-black);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:20px 14px 12px;box-sizing:border-box}
 .so-card-art img{width:100%;height:100%;object-fit:contain;transition:transform .35s ease}
-.so-card:hover .so-card-art img{transform:scale(1.03)}
-.so-card-body{display:flex;flex-direction:column;gap:12px;padding:26px 28px 24px;flex:1}
-.so-tag{font-family:var(--font-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.so-card h3{margin:0;font-family:var(--font-mono);font-weight:400;font-size:clamp(24px,2.4vw,30px);line-height:1.15;color:var(--color-black)}
-.so-card p{margin:0;font-size:16px;line-height:1.6}
-.so-gain{border-left:3px solid var(--color-black);padding-left:14px}
-.so-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--color-black);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-family:var(--font-mono);font-size:15px}
+.so-card:hover .so-card-art img{transform:scale(1.05)}
+.so-card-body{display:flex;flex-direction:column;gap:8px;padding:16px 16px 14px;flex:1}
+.so-tag{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.so-card h3{margin:0;font-family:var(--font-mono);font-weight:400;font-size:17px;line-height:1.25;color:var(--color-black);overflow-wrap:anywhere}
+.so-card p{margin:0;font-size:14px;line-height:1.5}
+.so-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--color-black);display:flex;flex-direction:column;gap:4px;font-family:var(--font-mono);font-size:13px}
 .so-foot strong{font-weight:700}
 .so-more{white-space:nowrap}
 .so-card:hover .so-more{text-decoration:underline;text-underline-offset:4px}
-.so-card--wide{grid-column:1/-1;flex-direction:row}
-.so-card--wide .so-card-art{width:50%;flex:0 0 50%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--color-black)}
-.so-card--wide .so-card-body{justify-content:center;padding:40px 44px}
-.so-card--wide h3{font-size:clamp(28px,3vw,38px)}
-.so-note{margin:28px 0 0;font-size:14px;color:#555}
+.so-note{margin:24px 0 0;font-size:14px;color:#555}
 
 /* Which one fits? */
 .so-fit{list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(255,255,255,.22)}
@@ -59,15 +54,19 @@ html[lang="en"] .so-fit-q::after{content:"”"}
 
 @media (max-width:991px){
   .so-hero .cx-hero-grid{grid-template-columns:1fr;gap:40px}
-  .so-card--wide{flex-direction:column}
-  .so-card--wide .so-card-art{width:100%;flex:none;aspect-ratio:3/2;border-right:0;border-bottom:1px solid var(--color-black)}
-  .so-card--wide .so-card-body{padding:26px 28px 24px}
+  .so-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:767px){
   .so-index{padding:22px 20px 6px;box-shadow:6px 6px 0 #d9d7d0}
   .so-index-name{font-size:17px}
-  .so-grid{grid-template-columns:1fr;gap:22px}
-  .so-card-body{padding:22px 20px 20px}
+  .so-grid{grid-template-columns:1fr;gap:12px}
+  .so-card{flex-direction:row}
+  .so-card-art{width:112px;flex:0 0 112px;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--color-black);padding:8px}
+  .so-card-body{padding:14px 14px 12px;gap:6px}
+  .so-card p{display:none}
+  .so-foot{flex-direction:row;justify-content:space-between;align-items:center;padding-top:8px}
+  .so-more{font-size:0}
+  .so-more::after{content:"→";font-size:16px}
   .so-fit a{grid-template-columns:1fr;gap:12px;padding:22px 0}
   .so-fit-arrow{display:none}
   .so-projects{grid-template-columns:1fr}
