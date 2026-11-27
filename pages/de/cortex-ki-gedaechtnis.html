@@ -1,113 +1,470 @@
 <!DOCTYPE html>
+
 <html lang="de-CH">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cortex: KI-Gedächtnis und MCP | Louis Henrich</title>
-    <meta name="description" content="Cortex, ein Open-Source-Projekt für KI-Gedächtnis auf macOS von Louis Henrich. Markdown, semantische Suche, MCP-Anbindung und geprüfte Erinnerungsvorschläge.">
+    <!-- Primary SEO -->
+    <title>Cortex: Open-Source-Gedächtnis für KI | Louis Henrich</title>
+    <meta name="description" content="Cortex ist eine Open-Source-App für macOS von Louis Henrich, die Claude, ChatGPT, Cursor und Codex ein gemeinsames Gedächtnis aus Ihren Markdown-Notizen gibt.">
     <meta name="author" content="Louis Henrich">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html">
-    <link rel="alternate" hreflang="en" href="https://louishenrich.com/pages/cortex.html">
-    <link rel="alternate" hreflang="de-CH" href="https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html">
-    <link rel="alternate" hreflang="x-default" href="https://louishenrich.com/pages/cortex.html">
-    <meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="https://louishenrich.com/pages/cortex.html">
+<link rel="alternate" hreflang="de-CH" href="https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html">
+<link rel="alternate" hreflang="x-default" href="https://louishenrich.com/pages/cortex.html">
+    
+    
+    
+    <meta property="og:type" content="article">
     <meta property="og:url" content="https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html">
-    <meta property="og:title" content="Cortex: KI-Gedächtnis und MCP | Louis Henrich">
-    <meta property="og:description" content="Cortex, ein Open-Source-Projekt für KI-Gedächtnis auf macOS von Louis Henrich. Markdown, semantische Suche, MCP-Anbindung und geprüfte Erinnerungsvorschläge.">
-    <meta property="og:image" content="https://louishenrich.com/images/cortex-icon.png">
-    <meta property="og:locale" content="de_CH">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Cortex: KI-Gedächtnis und MCP | Louis Henrich">
-    <meta name="twitter:description" content="Cortex, ein Open-Source-Projekt für KI-Gedächtnis auf macOS von Louis Henrich. Markdown, semantische Suche, MCP-Anbindung und geprüfte Erinnerungsvorschläge.">
-    <meta name="twitter:image" content="https://louishenrich.com/images/cortex-icon.png">
-    <script type="application/ld+json">{
+    <meta property="og:title" content="Cortex: ein Open-Source-Gedächtnis für Ihre KI">
+    <meta property="og:description" content="Jeder KI-Chat beginnt bei null. Cortex gibt Ihrer KI ein Gedächtnis, das Ihnen gehört: einfaches Markdown auf Ihrem Mac, geteilt mit Claude, ChatGPT und Cursor, dargestellt als neuronales Netz.">
+    <meta property="og:image" content="https://louishenrich.com/images/cortex/hero.jpg">
+    <meta property="og:site_name" content="Louis Henrich">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cortex: ein Open-Source-Gedächtnis für Ihre KI">
+    <meta name="twitter:description" content="Einfaches Markdown auf Ihrem Mac, geteilt mit jeder KI, die Sie nutzen, dargestellt als neuronales Netz. Kostenlos und Open Source.">
+    <meta name="twitter:image" content="https://louishenrich.com/images/cortex/hero.jpg">
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
-      "@id": "https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html#page",
-      "name": "Cortex: KI-Gedächtnis und MCP | Louis Henrich",
+      "@type": "CreativeWork",
+      "name": "Cortex, Case Study einer Open-Source-App für KI-Gedächtnis",
+      "description": "Gestaltung und Entwicklung von Cortex, einer Open-Source-App für macOS, die Markdown-Notizen über das Model Context Protocol in ein gemeinsames Gedächtnis für KI-Tools verwandelt, mit einer 3D-Visualisierung als neuronales Netz.",
       "url": "https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html",
-      "description": "Cortex, ein Open-Source-Projekt für KI-Gedächtnis auf macOS von Louis Henrich. Markdown, semantische Suche, MCP-Anbindung und geprüfte Erinnerungsvorschläge.",
-      "inLanguage": "de-CH",
-      "datePublished": "2026-10-16",
-      "dateModified": "2026-10-16",
+      "image": "https://louishenrich.com/images/cortex/hero.jpg",
       "author": {
         "@id": "https://louishenrich.com/#louis-henrich"
       },
-      "mainEntity": {
-        "@id": "https://louishenrich.com/pages/cortex.html#app"
-      }
+      "datePublished": "2026-10-16",
+      "dateModified": "2026-10-16",
+      "about": [
+        "AI Memory",
+        "Model Context Protocol",
+        "macOS",
+        "SwiftUI",
+        "Personal Knowledge Management",
+        "Product Design",
+        "Open Source"
+      ]
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://louishenrich.com/pages/cortex.html#app",
       "name": "Cortex",
-      "applicationCategory": "DeveloperApplication",
       "operatingSystem": "macOS 15 or later",
-      "softwareVersion": "0.4.0",
-      "url": "https://github.com/leesummerdesigns/cortex",
-      "releaseNotes": "https://github.com/leesummerdesigns/cortex/releases/tag/v0.4.0",
-      "license": "https://github.com/leesummerdesigns/cortex/blob/29b404288a24084a0c897c74a80159111a57affe/LICENSE",
-      "publisher": {
-        "@id": "https://louishenrich.com/#louis-henrich"
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://louishenrich.com/pages/cortex.html#source",
-      "name": "Cortex source code",
-      "codeRepository": "https://github.com/leesummerdesigns/cortex",
-      "programmingLanguage": [
-        "Swift",
-        "JavaScript"
-      ],
-      "version": "0.4.0",
-      "license": "https://github.com/leesummerdesigns/cortex/blob/29b404288a24084a0c897c74a80159111a57affe/LICENSE",
-      "targetProduct": {
-        "@id": "https://louishenrich.com/pages/cortex.html#app"
+      "applicationCategory": "ProductivityApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      "publisher": {
+      "downloadUrl": "https://github.com/leesummerdesigns/cortex/releases/latest/download/Cortex.zip",
+      "codeRepository": "https://github.com/leesummerdesigns/cortex",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
         "@id": "https://louishenrich.com/#louis-henrich"
       }
     }
   ]
-}</script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CJV18QFG6"></script>
-    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-8CJV18QFG6');</script>
+}
+</script>
+    <!-- Google Analytics -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-8CJV18QFG6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-8CJV18QFG6');
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap"></noscript>
-    <link rel="stylesheet" href="../../css/style.css?v=29">
-    <link rel="stylesheet" href="../../css/theme.css?v=3">
-    <link rel="stylesheet" href="../../css/lang-switch.css?v=2">
-    <link rel="stylesheet" href="../../css/expertise.css?v=3">
-    <link rel="icon" type="image/png" href="../../images/favico_lh.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap"></noscript>
+    <link rel="stylesheet" href="/css/style.css?v=29">
+    <link rel="stylesheet" href="/css/product-case-studies.css?v=1">
+    <link rel="stylesheet" href="/css/theme.css?v=3">
+    <link rel="stylesheet" href="/css/lang-switch.css?v=2">
+    <link rel="stylesheet" href="/css/case-study-footer.css?v=2">
+    <link rel="icon" type="image/png" href="/images/favico_lh.png">
+    <style>
+        /* Cortex: wide macOS screenshots and download actions, on top of the shared case-study styles */
+        .cx-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+        .cx-actions .btn { display: inline-flex; align-items: center; gap: 10px; }
+        .cx-actions .btn-dark { background: #333; color: #fff; border-color: #333; }
+        .cx-actions .btn-dark:hover { background: transparent; color: #333; }
+        .cx-actions svg { width: 16px; height: 16px; flex: none; }
+        .cx-note { font-family: var(--font-mono); font-size: 12px; letter-spacing: .4px; color: var(--hub-ink-faint, #777); margin-top: 14px; }
+        .cx-shot { margin: 34px 0 0; }
+        .cx-shot img, .cx-presets img {
+            width: 100%; display: block; border-radius: 12px;
+            box-shadow: 0 36px 62px -24px rgba(13, 13, 13, .55), 0 12px 24px -8px rgba(13, 13, 13, .2);
+        }
+        .cx-shot figcaption, .cx-presets figcaption {
+            font-family: var(--font-mono); font-size: 12px; letter-spacing: .6px; line-height: 1.6;
+            color: var(--hub-ink-faint, #777); text-align: center; margin-top: 18px;
+        }
+        .cx-presets { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 34px; }
+        .cx-presets figure { margin: 0; }
+        @media (min-width: 760px) { .cx-presets { grid-template-columns: repeat(3, 1fr); } }
+        .cx-layers { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 30px; }
+        .cx-layer { border: 1px solid rgba(51, 51, 51, .14); border-radius: 12px; padding: 22px 24px; background: rgba(255, 255, 255, .5); }
+        .cx-layer strong { font-family: var(--font-mono); font-weight: 400; font-size: 17px; display: flex; align-items: center; gap: 10px; }
+        .cx-layer strong::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: var(--dot); box-shadow: inset -2px -2px 3px rgba(0,0,0,.25); }
+        .cx-layer p { font-size: 14px; line-height: 1.7; margin: 8px 0 0; }
+        @media (min-width: 760px) { .cx-layers { grid-template-columns: repeat(3, 1fr); } }
+        .cx-hero-shot img { border-radius: 4px; }
+    </style>
 </head>
 <body>
-    <nav class="main-nav"><div class="nav-container">
-        <a href="/de/" class="logo"><span class="logo-text">Louis Henrich</span><span class="logo-line"></span></a>
-        <button class="nav-toggle" aria-label="Navigation öffnen"><span></span><span></span><span></span></button>
-        <ul class="nav-menu">
-<span class="nav-highlight"></span>
-<li><a href="/pages/de/ki-produktentwicklung.html">Leistungen</a></li>
-<li><a href="/pages/de/ueber-louis-henrich.html">Über mich</a></li>
-<li><a href="/pages/de/projekte.html">Case Studies</a></li>
-<li><a href="/pages/de/lebenslauf.html">Lebenslauf</a></li>
-<li><a href="/pages/de/blog.html">Blog</a></li>
-<li><a href="#contact">Kontakt</a></li>
-</ul>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="/de/" class="logo"><span class="logo-text">Louis Henrich</span> <span class="logo-line"></span></a>
+            <button class="nav-toggle" aria-label="Navigation ein- und ausblenden">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <span class="nav-highlight"></span>
+                <li><a href="/pages/de/ki-produktentwicklung.html">Leistungen</a></li>
+                <li><a href="/pages/de/ueber-louis-henrich.html">Über mich</a></li>
+                <li><a href="/pages/de/projekte.html" class="active">Case Studies</a></li>
+                <li><a href="/pages/de/lebenslauf.html">Lebenslauf</a></li>
+                <li><a href="/pages/de/blog.html">Blog</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
             <details class="lang-switch"><summary class="lang-switch-toggle" aria-label="Sprache: Deutsch. Sprache wechseln" title="Sprache: Deutsch. Sprache wechseln"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.4 2.55 3.6 5.63 3.6 9.25s-1.2 6.7-3.6 9.25c-2.4-2.55-3.6-5.63-3.6-9.25s1.2-6.7 3.6-9.25z"/></svg></summary><ul class="lang-switch-menu"><li><a href="/pages/cortex.html" hreflang="en" lang="en" title="English">EN</a></li><li><a href="/pages/de/cortex-ki-gedaechtnis.html" hreflang="de" lang="de" title="Deutsch" aria-current="true">DE</a></li></ul></details>
-    </div></nav>
-    <main class="page-content expertise-page"><div class="container">
-        <header class="expertise-header"><img class="expertise-project-icon" src="../../images/cortex-icon.png" alt="Cortex" width="88" height="88"><p class="expertise-kicker">Louis Henrich · Zürich · Schweiz</p><h1>Cortex: ein Gedächtnis für KI-Assistenten</h1><p class="expertise-lead">Ein Open-Source-Projekt für macOS, veröffentlicht auf meinem GitHub. Cortex verbindet eine eigene Markdown-Wissensbasis mit KI-Assistenten, einer Suche und einem visuellen Notizgraphen.</p><p class="expertise-availability">Öffentlicher Quellcode und macOS-Version 0.4.0, veröffentlicht am 16. Oktober 2026.</p></header>
-        <section class="content-section"><h2>Das Produktproblem: Kontext über Gespräche hinweg erhalten</h2><p>Nützlicher Kontext soll auch nach dem Ende eines Chats verfügbar bleiben. Cortex arbeitet mit einem Ordner aus Markdown-Dateien, auch mit einem bestehenden Obsidian-Vault, und stellt ausgewählten Kontext für verbundene KI-Assistenten bereit. Die Notizen lassen sich weiterhin ausserhalb der App lesen und bearbeiten.</p></section><section class="content-section"><h2>Aus Notizen wird nutzbarer KI-Kontext</h2><div class="expertise-grid"><article class="expertise-card"><h3>Wissen unter eigener Kontrolle</h3><p>Die Inhalte bleiben gewöhnliche Markdown-Dateien. Ein Graph zeigt direkte Verknüpfungen und Zusammenhänge, die aus lokalen Embeddings entstehen.</p></article><article class="expertise-card"><h3>Passende Informationen abrufen</h3><p>Die Suche kombiniert Schlüsselwörter und semantische Ähnlichkeit. Kernnotizen liefern dauerhaften Kontext, weitere Notizen werden bei Bedarf abgerufen.</p></article><article class="expertise-card"><h3>Neue Erinnerungen prüfen</h3><p>Ein Assistent kann über MCP eine Erinnerung vorschlagen. Sie landet zuerst in einem Posteingang und wird erst nach Prüfung übernommen.</p></article></div></section><section class="content-section"><h2>Eine tatsächliche Verbindung zu KI-Assistenten</h2><p>Cortex stellt Werkzeuge über das Model Context Protocol (MCP) bereit. Dazu gehören das Laden von Kernkontext, die Suche in Notizen, das Lesen einzelner Notizen, das Vorschlagen neuer Erinnerungen und der Wechsel einer Persona. Das Repository beschreibt Verbindungen zu Claude Desktop, Claude Code, Cursor und Codex sowie eine optionale Bridge für Web- und Mobilzugriffe.</p><p>Die native Oberfläche verwendet SwiftUI. Wissensverarbeitung und Server sind in Swift umgesetzt, der Graph läuft mit JavaScript innerhalb der App. Damit verbindet das Projekt Benutzeroberfläche, Informationsabruf und KI-Integration.</p></section><section class="content-section"><h2>Produktentscheidungen und Grenzen</h2><ul class="expertise-list"><li><strong>Portables Wissen:</strong> Markdown-Dateien bilden die Grundlage, statt die Notizen an eine interne App-Datenbank zu binden.</li><li><strong>Kontext strukturieren:</strong> Kernwissen, relevante Notizen, Personas und Wissenspakete haben unterschiedliche Aufgaben.</li><li><strong>Vor der Übernahme prüfen:</strong> Neue Erinnerungen werden als Vorschläge angezeigt. Die Entscheidung bleibt beim Menschen.</li><li><strong>Freigabe bewusst gestalten:</strong> Die Implementierung schliesst private Notizen und offene Vorschläge vom KI-Abruf aus. Wird Kontext an einen verbundenen Assistenten weitergegeben, verarbeitet auch dessen Dienst die Inhalte. Die optionale Bridge verändert den Zugriffsweg.</li></ul><p>Die veröffentlichte Version benötigt macOS 15 oder neuer. Voraussetzungen, der aktuell unsignierte Build und Einschränkungen der Bridge sind im Repository dokumentiert.</p></section><section class="content-section"><h2>Öffentlich einsehbare Umsetzung</h2><p>Ich veröffentliche Cortex über meinen GitHub-Account. Quellcode und Versionshistorie dokumentieren die Umsetzung. Version 0.4.0 wurde am 16. Oktober 2026 veröffentlicht. Die Commit-Historie nennt auch KI-Beiträge zur Entwicklung.</p><ul class="expertise-list"><li><a href="https://github.com/leesummerdesigns/cortex">Repository und Produktdokumentation</a></li><li><a href="https://github.com/leesummerdesigns/cortex/releases/tag/v0.4.0">Version 0.4.0 und Installationshinweise</a></li><li><a href="https://github.com/leesummerdesigns/cortex/blob/29b404288a24084a0c897c74a80159111a57affe/Sources/CortexCLI/MCPServer.swift">MCP-Server und Werkzeuge für das Gedächtnis</a></li><li><a href="https://github.com/leesummerdesigns/cortex/blob/29b404288a24084a0c897c74a80159111a57affe/Sources/CortexKit/Index.swift">Informationsabruf und Notizgraph</a></li><li><a href="https://github.com/leesummerdesigns/cortex/blob/29b404288a24084a0c897c74a80159111a57affe/Tests/CortexKitTests/EngineTests.swift">Tests für Erinnerungsvorschläge und den Ausschluss privater Notizen</a></li></ul></section><section class="content-section"><h2>Was das für KI-Projekte zeigt</h2><p>Cortex zeigt die Umsetzung eines konkreten Problems der KI-Nutzung als Produkt: mit Datenspeicherung, Informationsabruf, Assistentenanbindung und einem Prüfprozess. Solche Entscheidungen sind auch bei der Einführung von KI in Unternehmenswerkzeuge relevant.</p><p>Mehr zu meiner <a href="ki-experte-zuerich.html">KI-Beratung in Zürich und der Schweiz</a>, meinen <a href="ki-produktentwicklung.html">Leistungen in der Produktentwicklung</a> und <a href="/pages/de/projekte.html">weiteren Projekten</a>.</p></section>
-        <section class="expertise-cta"><h2>Sprechen wir über Ihr KI-Projekt</h2><p>Ich unterstütze Unternehmen bei KI-Strategie, Umsetzung und Produktentwicklung. Persönlich in der Schweiz, remote weltweit, auf Deutsch und Englisch.</p><a href="mailto:info@louishenrich.com" class="btn btn-primary">Kontakt aufnehmen</a></section>
-    </div></main>
-    <footer class="main-footer"><div class="container"><ul class="footer-links"><li><a href="/pages/de/ki-beratung-zuerich.html">KI-Beratung in Zürich</a></li><li><a href="/pages/de/ki-experte-zuerich.html">KI-Experte in Zürich</a></li><li><a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a></li><li><a href="/pages/de/ki-produktfuehrung.html">KI-Produktführung</a></li><li><a href="/pages/de/ai-business-specialist-schweiz.html">AI Business Specialist</a></li><li><a href="/pages/de/ki-coaching-fuehrungskraefte.html">KI-Coaching für Führungskräfte</a></li></ul><p>&copy; Louis Henrich 2026</p><img width="100" height="92" loading="lazy" decoding="async" src="../../images/footer-heart.png" alt="" class="footer-heart"></div></footer>
-    <script src="../../js/main.js?v=4"></script>
+            
+        </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="case-study-page sh-case-study bl-case-study">
+        <div class="container">
+            <!-- Hero -->
+            <header class="cs-header cs-header-hero sh-hero">
+                <div class="cs-hero-grid">
+                    <div class="cs-hero-left">
+                        <p class="sh-eyebrow">Eigenes Produkt · macOS-App, Open Source</p>
+                        <h1 class="cs-title">Cortex</h1>
+                        <p class="cs-subtitle">Ein zweites Gehirn, das Ihre KI wirklich lesen kann.</p>
+                        <p class="cs-description">Jeden Morgen habe ich mich einer KI vorgestellt. Wer ich bin, woran ich arbeite, dass ich kurze Antworten mag. Dann schloss sich der Chat, und wir waren wieder Fremde. Meine Notizen waren nie das Problem, sie liegen seit Jahren in einem Markdown-Vault. Das Problem war, dass die KI sie nicht öffnen konnte. Cortex ist die Brücke: eine Mac-App, die denselben Notizordner in ein Gedächtnis verwandelt, das Claude, ChatGPT, Cursor und Codex durchsuchen können, und es als neuronales Netz darstellt, dem man beim Denken zuschauen kann.</p>
+
+                        <dl class="sh-facts">
+                            <div>
+                                <dt>Rolle</dt>
+                                <dd>Alles: Konzept, Interaction Design, SwiftUI-App, 3D-Graph, MCP-Server, OAuth-Bridge, Packs und Release.</dd>
+                            </div>
+                            <div>
+                                <dt>Warum</dt>
+                                <dd>Um mich nicht mehr jedem KI-Tool erneut erklären zu müssen, und um herauszufinden, wie ein KI-Gedächtnis aussieht, bei dem die Nutzenden die Kontrolle behalten.</dd>
+                            </div>
+                            <div>
+                                <dt>Plattform</dt>
+                                <dd>macOS 15+ · SwiftUI · three.js · Model Context Protocol · Embeddings auf dem Gerät.</dd>
+                            </div>
+                            <div>
+                                <dt>Status</dt>
+                                <dd>Kostenlos und Open Source unter der MIT-Lizenz. Version 0.4, Oktober 2026.</dd>
+                            </div>
+                        </dl>
+
+                        <div class="cx-actions">
+                            <a class="btn btn-dark" href="https://github.com/leesummerdesigns/cortex/releases/latest/download/Cortex.zip">
+                                <svg viewbox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 11.5 3.5 7l1.06-1.06 2.69 2.69V1h1.5v7.63l2.69-2.69L12.5 7zM2 13.5h12V15H2z"></path></svg>
+                                Für Mac herunterladen
+                            </a>
+                            <a class="btn btn-primary" href="https://github.com/leesummerdesigns/cortex" target="_blank" rel="noopener">
+                                <svg viewbox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path></svg>
+                                Auf GitHub ansehen
+                            </a>
+                        </div>
+                        <p class="cx-note">macOS 15 oder neuer · Apple Silicon und Intel · MIT-Lizenz</p>
+                    </div>
+                    <div class="cs-hero-right">
+                        <div class="sh-devices">
+                            <div class="sh-laptop">
+                                <div class="sh-laptop-lid">
+                                    <span class="sh-laptop-screen cx-hero-shot">
+                                        <img width="2000" height="1179" loading="eager" decoding="async" fetchpriority="high" src="/images/cortex/hero.jpg" alt="Cortex zeigt ein Gedächtnis aus 77 Notizen als 3D-Netz: glänzende Kugeln für Notizen, Linien für Links, weisse Kern-Notizen in der Mitte und rote Projektnotizen darum herum">
+                                    </span>
+                                </div>
+                                <div class="sh-laptop-base"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- The problem -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Der Leser hat sich verändert</h2>
+                </div>
+                <p class="cs-intro-text">Notiz-Tools wie Obsidian sind hervorragend für das, wofür sie gebaut wurden: einen Menschen, der seine eigenen Notizen liest. Doch das meiste, was ich heute schreibe, liest zuerst eine KI, und dieser Leser hat drei Probleme. Er kann den Vault nicht öffnen. Er kann mir nicht aufs Handy oder auf einen zweiten Laptop folgen. Und er weiss nicht, mit welcher Version von mir er spricht: dem Designer, dem Läufer oder der Person, die ihre Pensionskasse verstehen will.</p>
+                <p class="cs-intro-text">Die naheliegende Antwort ist die, an der jede KI-Firma baut: ein Gedächtnis in ihrem eigenen Produkt. Ich wollte das Gegenteil. Ein Gedächtnis, das mir gehört, in einfachen Dateien, das sich jede KI ausleihen kann und das ich lesen, bearbeiten, löschen oder verschieben kann, ohne jemanden zu fragen.</p>
+
+                <figure class="cx-shot">
+                    <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/overview.jpg" alt="Das Cortex-Fenster: eine Seitenleiste mit den Ebenen (Kern, Kontext, Gedächtnis, Packs), zwei Erinnerungen, die auf Prüfung warten, und nach Ebene gruppierte Notizen, daneben der Graph als neuronales Netz">
+                    <figcaption>Das ganze Gedächtnis auf einen Blick. Die Seitenleiste sortiert Notizen danach, wie eine KI sie nutzen soll; der Graph zeigt, wie sie zusammenhängen.</figcaption>
+                </figure>
+
+                <div class="sh-callout">
+                    <p>Alle Screenshots laufen auf einem Demo-Gedächtnis mit erfundenen Notizen. Ein persönliches Gedächtnis ist genau das, was nicht in ein Portfolio gehört, und das ist auch das Gestaltungsprinzip des Produkts.</p>
+                </div>
+            </section>
+
+            <!-- Layers -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Nicht alles verdient dieselbe Aufmerksamkeit</h2>
+                </div>
+                <p class="cs-intro-text">Jede Notiz in jedes Gespräch zu kippen ist der schnellste Weg, eine KI schlechter zu machen. Deshalb ist die zentrale Gestaltungsentscheidung eine Hierarchie: drei Ebenen, die bestimmen, wann die KI eine Notiz zu sehen bekommt. Die Ebenen ergeben sich aus dem Ordner, in dem eine Notiz schon liegt, ein bestehender Vault funktioniert also ab dem ersten Tag, ohne etwas umzuorganisieren.</p>
+
+                <div class="cx-layers">
+                    <div class="cx-layer" style="--dot:#f2eeea">
+                        <strong>Kern</strong>
+                        <p>Immer geladen. Wer ich bin, wie ich Antworten möchte, mein Schreibstil, meine Ziele. Eine Handvoll Notizen, die jede KI liest, bevor sie etwas sagt.</p>
+                    </div>
+                    <div class="cx-layer" style="--dot:#d9534f">
+                        <strong>Kontext</strong>
+                        <p>Aktive Projekte und Bereiche. Werden zuerst abgerufen, wenn eine Frage sie berührt, und automatisch ausgeblendet, sobald ein Projekt als erledigt markiert ist.</p>
+                    </div>
+                    <div class="cx-layer" style="--dot:#b9b0a8">
+                        <strong>Gedächtnis</strong>
+                        <p>Alles andere: Bücher, Rezepte, Reisen, alte Entscheide. Wird über die Bedeutung gefunden, wenn es relevant wird, und bleibt unsichtbar, wenn nicht.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recall -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Abruf, dem Sie zuschauen können</h2>
+                </div>
+                <p class="cs-intro-text">Die Suche läuft über die Bedeutung, nicht über Stichwörter, mit Apples Sprachmodell auf dem Gerät; für die Berechnung wird nichts verschickt. Fragen Sie «Wie werde ich beim Laufen schneller?», und Cortex findet den 10-km-Plan, die Ernährungsnotiz und das Krafttraining, das ein Knie wieder fit gemacht hat, obwohl keine davon das Wort «schneller» enthält.</p>
+
+                <figure class="cx-shot">
+                    <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/recall.jpg" alt="Ein Abruf zu «Wie werde ich beim Laufen schneller?»: Die passenden Notizen leuchten golden im Graph auf und die Kamera fliegt zu ihnen, in der Ecke eine sortierte Liste mit acht Erinnerungen">
+                    <figcaption>Dasselbe passiert, wenn Claude oder ChatGPT Ihr Gedächtnis durchsucht: Der Graph leuchtet auf und zeigt, was die KI gerade angeschaut hat.</figcaption>
+                </figure>
+
+                <div class="sh-callout sh-callout--coral">
+                    <p><strong>Warum der Graph keine Dekoration ist.</strong> Eine KI, die still Ihre Notizen liest, ist unangenehm, so nützlich sie ist. Wenn Claude aus einem Chatfenster sucht, leuchten die passenden Kugeln in Cortex in Echtzeit auf. Die Visualisierung macht einen unsichtbaren Suchschritt sichtbar, und damit vertrauenswürdig, oder zeigt, wenn die KI an der falschen Stelle sucht.</p>
+                </div>
+            </section>
+
+            <!-- Note -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Jede Kugel ist eine Datei</h2>
+                </div>
+
+                <figure class="cx-shot">
+                    <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/note.jpg" alt="Die Notiz Design System v3 ist ausgewählt: Ihre Kugel ist im Graph vergrössert, ein Panel listet die verlinkten Notizen, die Backlinks und zwei automatisch gefundene verwandte Notizen mit Ähnlichkeitswert">
+                    <figcaption>Wer eine Kugel auswählt, sieht ihre Links, ihre Backlinks und die Verbindungen, die Cortex selbst gefunden hat, jeweils mit einem Ähnlichkeitswert.</figcaption>
+                </figure>
+
+                <div class="bl-split" style="margin-top: 50px;">
+                    <div class="bl-split-body" style="grid-column: 1 / -1;">
+                        <div>
+                            <h3>Markdown bleibt die Quelle der Wahrheit</h3>
+                            <p>Cortex konvertiert, importiert oder sperrt nichts. Notizen bleiben einfache .md-Dateien, die sich in jedem Editor öffnen, wie jeder andere Ordner über iCloud synchronisieren und auch den Tag überstehen, an dem es Cortex nicht mehr gibt. Die App ist eine Linse auf den Ordner, kein Behälter dafür.</p>
+                        </div>
+                        <div>
+                            <h3>Links, die Sie schreiben, und Links, die es findet</h3>
+                            <p>Wikilinks werden als durchgezogene Verbindungen gezeichnet. Zusätzlich vergleicht Cortex jede Notiz nach Bedeutung und fügt die fünf nächsten Nachbarn als leisere Linien hinzu. So finden zwei Notizen zur selben Idee zueinander, auch wenn niemand daran gedacht hat, sie zu verlinken.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Connect -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Ein Gedächtnis, jede KI</h2>
+                </div>
+                <div class="bl-split">
+                    <div class="bl-split-media">
+                        <img width="756" height="1592" loading="lazy" decoding="async" src="/images/cortex/connect-panel.jpg" alt="Das Verbinden-Panel: der Gedächtnisordner, Ein-Klick-Verbindungen für Claude Desktop, Claude Code, Cursor und Codex mit Status, eine kopierbare Konfiguration für andere Apps und der Bridge-Schalter für Handy und Web">
+                    </div>
+                    <div class="bl-split-body">
+                        <div>
+                            <h3>Ein offener Standard statt einer Integration pro App</h3>
+                            <p>Cortex spricht das Model Context Protocol, den Standard, mit dem KI-Apps Tools einbinden. Ein kleiner Server gibt der KI damit fünf Fähigkeiten: den Kern laden, abrufen, eine Notiz lesen, eine Erinnerung vorschlagen, die Persona wechseln. Jede App, die MCP spricht, bekommt sie gratis.</p>
+                        </div>
+                        <div>
+                            <h3>Verbinden ist ein Button, keine Konfigurationsdatei</h3>
+                            <p>Einen MCP-Server anzubinden heisst meist, JSON in einem versteckten Ordner zu bearbeiten. Hier ist es ein Klick für Claude Desktop, Claude Code, Cursor und Codex. Konfigurationen werden zusammengeführt, nie überschrieben, und jede Verbindung lässt sich so rückgängig machen, wie sie entstanden ist.</p>
+                        </div>
+                        <div>
+                            <h3>Das Handy-Problem</h3>
+                            <p>Ein Gedächtnis, das nur auf einem Mac existiert, versagt, sobald Sie zum Handy greifen. Die Bridge veröffentlicht das Gedächtnis über einen sicheren Tunnel, damit Claude und ChatGPT im Web und auf dem Handy es auch nutzen können. Jedes neue Gerät muss mit einem Kopplungscode freigegeben werden, der in der App erscheint; die Adresse allein öffnet nichts.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Personas -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Dasselbe Gedächtnis, eine andere Haltung</h2>
+                </div>
+                <div class="bl-split bl-split--reverse">
+                    <div class="bl-split-media">
+                        <img width="756" height="1722" loading="lazy" decoding="async" src="/images/cortex/packs-panel.jpg" alt="Das Packs-Panel: installierte Personas Devil's Advocate, Finance Guide (aktiv) und Socratic Coach, ein Wissens-Pack namens Product Strategy Essentials und weitere Starter-Packs zum Installieren">
+                    </div>
+                    <div class="bl-split-body">
+                        <div>
+                            <h3>Personas verändern, wie die KI mit Ihnen arbeitet</h3>
+                            <p>Eine Persona ist ein kleines Set von Notizen zum Verhalten: wie antworten, was zuerst fragen, was nie tun. Ist eine aktiv, wird sie Teil des Kerns, und jede verbundene KI übernimmt sie sofort. Wer in einem beliebigen Chat «sei mein Advocatus Diaboli» sagt, wechselt sie: Die KI ruft Cortex auf und ändert ihre eigenen Anweisungen.</p>
+                        </div>
+                        <div>
+                            <h3>Zwölf Starter-Packs, geschrieben, um nützlich zu sein</h3>
+                            <p>Finance Guide zeigt die Rechnung, nennt die Gebühren und verweigert heisse Tipps. Devil's Advocate formuliert Ihre Idee in ihrer stärksten Form, bevor er die schwächste Annahme angreift. Language Tutor korrigiert nach der Antwort, nie währenddessen. Es gibt auch Wissens-Packs, etwa zu Produktstrategie, Context Engineering und modernem SwiftUI, die beim Abruf zu Ihren eigenen Notizen dazukommen.</p>
+                        </div>
+                        <div>
+                            <h3>Ein Pack ist einfach ein Ordner</h3>
+                            <p>Ein Manifest und ein paar Markdown-Dateien. Jede und jeder kann eines schreiben, die eigenen Notizen als Pack exportieren und teilen. So bleibt das Format so offen wie das Gedächtnis selbst.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Review -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Die KI schlägt vor, Sie entscheiden</h2>
+                </div>
+                <p class="cs-intro-text">KI-Tools können ins Gedächtnis schreiben, aber nie direkt. Will sich Claude oder ChatGPT etwas merken, landet es als Vorschlag in einem Eingang, versehen mit der Herkunft. Bis es angenommen ist, sieht es keine KI. Ein Klick nimmt es an oder verwirft es, dieselbe Gewohnheit wie bei einem Pull Request, angewandt auf das, was eine Maschine über Sie glaubt.</p>
+
+                <figure class="cx-shot">
+                    <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/review.jpg" alt="Eine von ChatGPT vorgeschlagene Erinnerung zum Espresso-Verhältnis, mit einem Hinweis, dass sie noch nicht Teil des Gedächtnisses ist, und den Buttons Annehmen und Verwerfen; ihre Kugel ist im Graph mit NEU markiert">
+                    <figcaption>Eine vorgeschlagene Erinnerung pulsiert im Graph und wartet in der Seitenleiste, bis Sie sie annehmen. Notizen lassen sich auch als privat markieren, dann sieht sie keine KI.</figcaption>
+                </figure>
+            </section>
+
+            <!-- Appearance -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Ein Graph, den man gern anschaut</h2>
+                </div>
+                <p class="cs-intro-text">Wenn ein Tool verlangt, dass Sie täglich etwas pflegen, sollte es angenehm zu öffnen sein. Der Graph ist mit three.js gezeichnet, mit glänzenden Kugeln, weichen Reflexionen und kleinen Impulsen, die entlang der Verbindungen wandern. Farben, Glanz, Leuchten, Liniendicke und Krümmung sind einstellbar, mit vier Vorlagen als Ausgangspunkt.</p>
+
+                <div class="cx-presets">
+                    <figure>
+                        <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/appearance-coral.jpg" alt="Die Vorlage Coral: weisse und korallenrote Kugeln auf dunkelgrauem Verlauf">
+                        <figcaption>Coral</figcaption>
+                    </figure>
+                    <figure>
+                        <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/appearance-blueprint.jpg" alt="Die Vorlage Blueprint: hellblaue Kugeln und gebogene Linien auf tiefem Marineblau">
+                        <figcaption>Blueprint</figcaption>
+                    </figure>
+                    <figure>
+                        <img width="2000" height="1233" loading="lazy" decoding="async" src="/images/cortex/appearance-paper.jpg" alt="Die Vorlage Paper: schwarze und rote Kugeln auf hellem Papierhintergrund">
+                        <figcaption>Paper</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- Build -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Wie es gebaut ist</h2>
+                </div>
+                <p class="cs-intro-text">Eine native SwiftUI-App, deren Graph in einer Web-Ansicht gerendert wird, dazu ein kleines Kommandozeilen-Tool, das mit den KI-Apps spricht. Gestaltet und gebaut in drei Tagen, mit Claude Code als Pair Programmer, was angesichts des Themas der einzig ehrliche Weg schien, es zu bauen.</p>
+
+                <div class="sh-arch">
+                    <div class="sh-arch-row">
+                        <div class="sh-arch-node">
+                            <span class="sh-arch-kicker">Ihr Mac</span>
+                            <strong>Markdown-Ordner</strong>
+                            <ul>
+                                <li>Einfache .md-Dateien, jeder Editor</li>
+                                <li>Ebenen aus Ordnern oder Frontmatter</li>
+                                <li>iCloud oder Dropbox für weitere Macs</li>
+                            </ul>
+                        </div>
+                        <div class="sh-arch-link" aria-hidden="true"><span>lokal gelesen</span></div>
+                        <div class="sh-arch-node sh-arch-node--server">
+                            <span class="sh-arch-kicker">Cortex</span>
+                            <strong>App + MCP-Server</strong>
+                            <ul>
+                                <li>SwiftUI-App, three.js-Graph</li>
+                                <li>Embeddings auf dem Gerät für den Abruf</li>
+                                <li>OAuth-2.1-Bridge mit Kopplungscodes</li>
+                            </ul>
+                        </div>
+                        <div class="sh-arch-link" aria-hidden="true"><span>Model Context Protocol</span></div>
+                        <div class="sh-arch-node sh-arch-node--data">
+                            <span class="sh-arch-kicker">Ihre KI-Tools</span>
+                            <strong>Jeder MCP-Client</strong>
+                            <ul>
+                                <li>Claude, ChatGPT, Cursor, Codex</li>
+                                <li>Desktop, Web und Handy</li>
+                                <li>Private Notizen bleiben lokal</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sh-arch-shared"><span>Was ich wirklich gelernt habe</span> Das Schwierige an einem KI-Gedächtnis ist weder Speicher noch Suche, beides ist gelöst. Schwierig ist zu entscheiden, was die KI sehen soll, wann, und wer das letzte Wort hat. Jede interessante Entscheidung in Cortex dreht sich um Berechtigung und Aufmerksamkeit, nicht um Technologie.</div>
+                </div>
+            </section>
+
+            <!-- Try it -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Ausprobieren</h2>
+                </div>
+                <p class="cs-intro-text">Cortex ist kostenlos und Open Source. Laden Sie die App herunter, richten Sie sie auf einen Notizordner (ein Obsidian-Vault funktioniert ohne Änderungen) und klicken Sie bei den KI-Apps, die Sie nutzen, auf «Verbinden». Quellcode, Starter-Packs und Einrichtungsanleitung finden Sie auf GitHub.</p>
+                <div class="cx-actions">
+                    <a class="btn btn-dark" href="https://github.com/leesummerdesigns/cortex/releases/latest/download/Cortex.zip">
+                        <svg viewbox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 11.5 3.5 7l1.06-1.06 2.69 2.69V1h1.5v7.63l2.69-2.69L12.5 7zM2 13.5h12V15H2z"></path></svg>
+                        Für Mac herunterladen
+                    </a>
+                    <a class="btn btn-primary" href="https://github.com/leesummerdesigns/cortex" target="_blank" rel="noopener">
+                        <svg viewbox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path></svg>
+                        Auf GitHub ansehen
+                    </a>
+                </div>
+                <p class="cx-note">Die App ist noch nicht mit einer Apple Developer ID signiert, deshalb fragt macOS vor dem ersten Start einmal nach. Wie Sie sie zulassen, steht im README.</p>
+            </section>
+        </div>
+    </main>
+
+    <!-- More work and contact -->
+    <div class="case-study-outro">
+        <div class="container">
+            <nav class="project-pagination" aria-label="Projektnavigation"><a class="project-link project-link--prev" href="/pages/de/smg-ki.html" rel="prev"> <span class="project-link-arrow" aria-hidden="true">←</span> <span class="project-link-copy"><span class="project-link-label">Vorheriges Projekt</span><span class="project-link-title">KI-Funktionen bei SMG</span></span> </a> <a href="/pages/de/projekte.html" class="all-projects-link">Alle Case Studies</a> <a class="project-link project-link--next" href="/pages/de/socialhub.html" rel="next"> <span class="project-link-copy"><span class="project-link-label">Nächstes Projekt</span><span class="project-link-title">The Social Hub</span></span> <span class="project-link-arrow" aria-hidden="true">→</span> </a></nav>
+        </div>
+        <section class="case-study-contact" id="contact" aria-label="Kontakt" tabindex="-1">
+            <a class="case-study-email-button" href="mailto:info@louishenrich.com?subject=Hey%20Louis!">Nehmen Sie Kontakt mit mir auf</a>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <ul class="footer-links"><li><a href="/pages/de/ki-beratung-zuerich.html">KI-Beratung in Zürich</a></li><li><a href="/pages/de/ki-experte-zuerich.html">KI-Experte in Zürich</a></li><li><a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a></li><li><a href="/pages/de/ki-produktfuehrung.html">KI-Produktführung</a></li><li><a href="/pages/de/ai-business-specialist-schweiz.html">AI Business Specialist</a></li><li><a href="/pages/de/ki-coaching-fuehrungskraefte.html">KI-Coaching für Führungskräfte</a></li></ul>
+            <img width="100" height="92" loading="lazy" decoding="async" src="/images/footer-heart.png" alt="" class="footer-heart">
+            <p>© Louis Henrich 2026</p>
+        </div>
+    </footer>
+
+    <script src="/js/main.js?v=4"></script>
 </body>
 </html>

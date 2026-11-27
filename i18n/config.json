@@ -26,18 +26,5 @@
     "/pages/ai-leadership-coaching.html": "/pages/de/ki-coaching-fuehrungskraefte.html",
     "/pages/thank-you.html": "/pages/de/anfrage-erhalten.html"
   },
-  "existing": [
-    "/pages/de/ki-produktentwicklung.html",
-    "/pages/de/ueber-louis-henrich.html",
-    "/pages/de/ki-beratung-kosten-schweiz.html",
-    "/pages/de/ki-experte-oder-strategieberater.html",
-    "/pages/de/cortex-ki-gedaechtnis.html",
-    "/pages/de/ki-beratung-zuerich.html",
-    "/pages/de/ki-experte-zuerich.html",
-    "/pages/de/ki-strategie-schweiz.html",
-    "/pages/de/ai-business-specialist-schweiz.html",
-    "/pages/de/ki-produktfuehrung.html",
-    "/pages/de/ki-coaching-fuehrungskraefte.html",
-    "/pages/de/anfrage-erhalten.html"
-  ]
+  "existing": []
 }
