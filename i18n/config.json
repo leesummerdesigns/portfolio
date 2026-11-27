@@ -24,7 +24,10 @@
     "/pages/ai-business-specialist.html": "/pages/de/ai-business-specialist-schweiz.html",
     "/pages/ai-product-leadership.html": "/pages/de/ki-produktfuehrung.html",
     "/pages/ai-leadership-coaching.html": "/pages/de/ki-coaching-fuehrungskraefte.html",
-    "/pages/thank-you.html": "/pages/de/anfrage-erhalten.html"
+    "/pages/thank-you.html": "/pages/de/anfrage-erhalten.html",
+    "/pages/agentic-workflow-pilot.html": "/pages/de/agentischer-workflow-pilot.html",
+    "/pages/ai-product-features.html": "/pages/de/ki-funktionen-fuer-produkte.html",
+    "/pages/ai-team-enablement.html": "/pages/de/ki-schulung-fuer-teams.html"
   },
   "existing": []
 }

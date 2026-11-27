@@ -33,10 +33,13 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - [KI-Beratung in Zürich (Deutsch)](https://louishenrich.com/pages/de/ki-beratung-zuerich.html): KI-Beratung für Unternehmen und KMU in der Schweiz
 - [AI Expert in Zurich](https://louishenrich.com/pages/ai-expert-zurich.html): AI consulting and expertise in Zurich, Switzerland
 - [AI Expert with Product Leadership](https://louishenrich.com/pages/ai-product-leadership.html): AI expertise combined with 20+ years in product design and leadership
-- [AI Strategy Consultant](https://louishenrich.com/pages/ai-business-strategy.html): How Louis helps companies build an AI strategy
+- [AI Strategy Consultant](https://louishenrich.com/pages/ai-business-strategy.html): AI strategy and roadmap for SMEs, from CHF 5,500
+- [Agentic Workflow Pilot](https://louishenrich.com/pages/agentic-workflow-pilot.html): an AI agent takes over one repetitive process, from CHF 9,000
+- [AI Product Features](https://louishenrich.com/pages/ai-product-features.html): AI features designed and shipped into live products, from CHF 15,000
+- [AI Team Enablement](https://louishenrich.com/pages/ai-team-enablement.html): hands-on AI training for teams, from CHF 3,500 per day
 - [AI Business Specialist in Switzerland](https://louishenrich.com/pages/ai-business-specialist.html): What the role does and how Louis applies it
 - [Services](https://louishenrich.com/pages/services.html): Full list of services
-- [AI Leadership Coaching](https://louishenrich.com/pages/ai-leadership-coaching.html): 1:1 coaching for executives, product and design leaders and startups
+- [AI Coaching](https://louishenrich.com/pages/ai-leadership-coaching.html): 1:1 AI coaching for individuals, businesses and leaders, basics to expert level, from CHF 250 per hour
 - [About](https://louishenrich.com/pages/about.html): Background and biography
 - [Case Studies](https://louishenrich.com/pages/projects.html): Client work
 - [Resume](https://louishenrich.com/pages/resume.html): Career history
@@ -44,7 +47,11 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - [KI-Experte in Zürich (Deutsch)](https://louishenrich.com/pages/de/ki-experte-zuerich.html): German overview
 - [KI-Experte mit Produktführung (Deutsch)](https://louishenrich.com/pages/de/ki-produktfuehrung.html)
 - [AI Business Specialist in der Schweiz (Deutsch)](https://louishenrich.com/pages/de/ai-business-specialist-schweiz.html)
-- [KI-Coaching für Führungskräfte (Deutsch)](https://louishenrich.com/pages/de/ki-coaching-fuehrungskraefte.html)
+- [KI-Coaching (Deutsch)](https://louishenrich.com/pages/de/ki-coaching-fuehrungskraefte.html)
+- [KI-Strategie (Deutsch)](https://louishenrich.com/pages/de/ki-strategie-schweiz.html)
+- [Agentischer Workflow-Pilot (Deutsch)](https://louishenrich.com/pages/de/agentischer-workflow-pilot.html)
+- [KI-Funktionen für Produkte (Deutsch)](https://louishenrich.com/pages/de/ki-funktionen-fuer-produkte.html)
+- [KI-Schulung für Teams (Deutsch)](https://louishenrich.com/pages/de/ki-schulung-fuer-teams.html)
 
 ## Recent articles
 
