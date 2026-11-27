@@ -87,3 +87,6 @@ html[lang="en"] .so-fit-q::after{content:"”"}
   .so-proof{grid-template-columns:1fr;gap:12px;padding:22px 20px}
   .so-h2-gap{margin-bottom:28px}
 }
+.so-hero-art{display:flex;justify-content:center}
+.so-hero-art img{width:100%;max-width:460px;height:auto;display:block}
+@media (max-width:991px){.so-hero-art img{max-width:380px}}
