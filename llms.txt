@@ -38,7 +38,7 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - [AI Product Features](https://louishenrich.com/pages/ai-product-features.html): AI features designed and shipped into live products, from CHF 15,000
 - [AI Team Enablement](https://louishenrich.com/pages/ai-team-enablement.html): hands-on AI training for teams, from CHF 3,500 per day
 - [AI Business Specialist in Switzerland](https://louishenrich.com/pages/ai-business-specialist.html): What the role does and how Louis applies it
-- [Services](https://louishenrich.com/pages/services.html): Full list of services
+- [Services](https://louishenrich.com/pages/services.html): Overview of all five AI services with prices (coaching, strategy, workflow pilot, product features, team training), plus complete product development
 - [AI Coaching](https://louishenrich.com/pages/ai-leadership-coaching.html): 1:1 AI coaching for individuals, businesses and leaders, basics to expert level, from CHF 250 per hour
 - [About](https://louishenrich.com/pages/about.html): Background and biography
 - [Case Studies](https://louishenrich.com/pages/projects.html): Client work
