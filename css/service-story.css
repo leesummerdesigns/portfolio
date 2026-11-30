@@ -217,3 +217,6 @@
 .sv-trust li{display:block}
 .sv-trust li strong{margin-right:6px}
 .sv-trust.sv-trust--center ul{justify-content:center;gap:12px 72px;text-align:center}
+.sv-vs-foot span{display:block;margin-bottom:10px}
+.sv-agenda--topics li{grid-template-columns:minmax(0,1fr)}
+@media (max-width:767px){.sv-vs--stack{grid-template-columns:minmax(0,1fr)}}
