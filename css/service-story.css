@@ -259,3 +259,43 @@
 .sv-tl .sv-tl-main b{font-weight:700}
 .sv-cta{margin-top:48px}
 .sv-agenda-break h3{color:#9a9a9a}
+/* strategy: phases, weights, deliverables, funnel */
+.sv-phases{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.35)}
+.sv-phases > li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px 48px;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.35)}
+.sv-phase-no{display:block;margin-bottom:8px;font-family:var(--font-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#bdbdbd}
+.sv-phases h3{margin:0 0 8px;font-family:var(--font-mono);font-weight:400;font-size:30px;line-height:1.1;color:var(--color-white)}
+.sv-phase-q{margin:0;font-size:16px;line-height:1.5;color:#e8e8e8}
+.sv-phases ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.sv-phases ul li{break-inside:avoid;position:relative;padding:0 0 12px 22px;font-size:16px;line-height:1.5;color:#e8e8e8}
+.sv-phases ul li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;border-radius:50%;background:var(--color-white)}
+.sv-phase-out{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 0;font-family:var(--font-mono);font-size:16px;color:var(--color-white)}
+.sv-phase-out .sv-badge{margin:0}
+.sv-weights{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px;max-width:940px}
+.sv-weights li{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:center}
+.sv-weights h3{margin:0;font-family:var(--font-mono);font-weight:400;font-size:19px;color:var(--color-black)}
+.sv-weights p{margin:2px 0 0;font-size:14px;line-height:1.45}
+.sv-weights i{display:flex;align-items:center;height:44px;padding:0 14px;background:var(--color-black);color:var(--color-white);font-style:normal;font-family:var(--font-mono);font-size:17px;box-sizing:border-box}
+.sv-docs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 28px;counter-reset:doc}
+.sv-docs li{border-top:2px solid var(--color-black);padding-top:16px;counter-increment:doc}
+.sv-docs li::before{content:counter(doc,decimal-leading-zero);display:block;margin-bottom:10px;font-family:var(--font-mono);font-size:14px;color:#6b6b6b}
+.sv-docs h3{margin:0 0 6px;font-family:var(--font-mono);font-weight:400;font-size:20px;line-height:1.2;color:var(--color-black)}
+.sv-docs p{margin:0;font-size:15px;line-height:1.5}
+.sv-funnel{list-style:none;margin:8px 0 72px;padding:0;display:flex;flex-direction:column;gap:10px;max-width:980px}
+.sv-funnel li{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:center}
+.sv-funnel i{display:flex;align-items:center;min-width:56px;height:44px;padding:0 14px;box-sizing:border-box;background:var(--color-white);color:var(--color-black);font-style:normal;font-family:var(--font-mono);font-size:20px}
+.sv-funnel li:last-child i{outline:3px solid var(--color-white);outline-offset:3px;font-weight:700}
+.sv-funnel span{font-size:16px;line-height:1.4;color:#e8e8e8}
+.sv-note{margin:44px 0 0;max-width:760px;font-size:17px;line-height:1.55;color:var(--color-white)}
+.sv-section .sv-tl{max-width:none}
+@media (max-width:1000px){
+.sv-docs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sv-phases > li{grid-template-columns:200px minmax(0,1fr);gap:20px 32px}
+.sv-phases ul{columns:1}
+}
+@media (max-width:767px){
+.sv-phases > li{grid-template-columns:minmax(0,1fr);padding:28px 0}
+.sv-weights li{grid-template-columns:minmax(0,1fr);gap:8px}
+.sv-docs{grid-template-columns:minmax(0,1fr);gap:32px}
+.sv-funnel li{grid-template-columns:minmax(0,1fr);gap:4px}
+.sv-funnel{margin-bottom:56px}
+}
