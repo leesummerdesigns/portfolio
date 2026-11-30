@@ -322,7 +322,6 @@
   "3a07195c8e": "Die Methode",
   "d87e11c75c": "Fünf Phasen, ein Entscheid",
   "1e320c4670": "Jede Phase beantwortet eine Frage und endet mit einem Ergebnis, das Sie prüfen, bevor wir weitergehen.",
-  "4908f4862f": "<t0><t1>01 Scope</t1></t0><t2><t3>02 Analyse</t3></t2><t4><t5>03 Ideen</t5></t4><t6><t7>04 Bewertung</t7></t6><t8><t9>05 Strategie</t9></t8>",
   "224f95b699": "Phase 01",
   "4651a34e4d": "Scope",
   "1b8ab83d11": "Was soll die Strategie entscheiden?",
@@ -341,7 +340,6 @@
   "65b6634d16": "Eine erste Liste von No-Gos für KI in Ihrem Unternehmen",
   "fe72b7eeff": "<t0>Ergebnis</t0> Readiness-Analyse und No-Gos",
   "f48e4b066e": "Phase 03",
-  "927cf64a68": "Ideen",
   "9bf7632a51": "Wo schafft KI Wert?",
   "a131b930de": "Customer Journey und Value Stream Phase für Phase abbilden",
   "a727741c98": "Pain Points und Verschwendung finden: Wartezeit, Nacharbeit, doppelte Eingaben, Brüche zwischen Systemen",
@@ -351,7 +349,6 @@
   "336f044819": "Die stärksten Ideen auf einem AI-Canvas beschreiben",
   "d9462035ea": "<t0>Ergebnis</t0> Use-Case-Backlog",
   "4ea30c9dab": "Phase 04",
-  "d7132581b3": "Bewertung",
   "5aa66dd2be": "Welche Use Cases kommen zuerst?",
   "44a01ab86a": "Erste Priorisierung in einer Impact/Effort-Matrix",
   "a9af0bb9b7": "Benchmarks aus anderen Branchen mit Fit/Gap-Analyse",
@@ -421,5 +418,9 @@
   "d66d65d13c": "Sie benennen einen Sponsor und die Personen für Interviews und Workshops.",
   "7d5ec403ac": "Unterlagen und Zahlen",
   "a49e5c0e41": "Sie teilen, was vorhanden ist: Strategie, Prozessbeschreibungen, Kennzahlen.",
-  "f1d6ed2af0": "Von Rohideen zu drei Use Cases"
+  "f1d6ed2af0": "Von Rohideen zu drei Use Cases",
+  "62c7fcf46e": "Analyse",
+  "1c8928f7a9": "Ideenfindung",
+  "ff75138535": "Bewertung",
+  "9e7fec9514": "<t0><t1>01 Scope</t1></t0><t2><t3>02 Analyse</t3></t2><t4><t5>03 Ideenfindung</t5></t4><t6><t7>04 Bewertung</t7></t6><t8><t9>05 Strategie</t9></t8>"
 }
