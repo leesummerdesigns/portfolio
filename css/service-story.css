@@ -252,3 +252,9 @@
   .sv-tl b{display:none}
 }
 .sv-sub--wide{max-width:none}
+.sv-badge--light{background:var(--color-white);color:var(--color-black);display:inline-block;margin-bottom:10px}
+.sv-agenda-main > div{border:1px solid var(--color-white);padding:18px 22px;margin:-18px 0 8px}
+.sv-agenda-main::before{background:var(--color-white)!important}
+.sv-tl .sv-tl-main{background:var(--color-white);outline:3px solid var(--color-white);outline-offset:3px}
+.sv-tl .sv-tl-main b{font-weight:700}
+.sv-cta{margin-top:48px}
