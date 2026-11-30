@@ -152,3 +152,4 @@
   .cx-facts li{font-size:14px}
   .cx-facts li:not(:last-child)::after{content:none}
 }
+.cx-intro--wide{max-width:none}
