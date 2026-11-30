@@ -299,3 +299,5 @@
 .sv-funnel li{grid-template-columns:minmax(0,1fr);gap:4px}
 .sv-funnel{margin-bottom:56px}
 }
+.sv-weights-own .sv-badge{display:inline-block;margin-bottom:8px}
+.sv-weights-own i{background:var(--color-white);color:var(--color-black);border:2px dashed var(--color-black)}

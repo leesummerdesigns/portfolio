@@ -362,8 +362,6 @@
   "f819438bf2": "Rollen, Abhängigkeiten und Change-Impact pro Stufe",
   "8e72546619": "Kommunikations- und Enablement-Plan pro Stakeholder-Gruppe",
   "3e4c2254f3": "<t0>Ergebnis</t0> Management Summary und Roadmap",
-  "73078845ee": "Nutzen und strategischer Fit",
-  "079af23cab": "Hilft es Ihren Kunden und Ihrer Strategie?",
   "54565a5812": "Machbarkeit",
   "2d82d04630": "Sind Technik, Daten und Teams bereit?",
   "f986988206": "Wirtschaftlichkeit",
@@ -416,7 +414,6 @@
   "ce1b5cea30": "Fünf Phasen von der Analyse bis zur Roadmap",
   "a6e081bd4f": "Bewertung",
   "1dce0525bc": "Fünf gewichtete Kriterien",
-  "96ed57a12b": "Die Gewichte richten sich nach Ihrer Strategie. Das sind die Gewichte aus dem Beispiel unten.",
   "d87a3ab1e6": "Ergebnisse",
   "f7f9ff3c70": "Was Sie erhalten",
   "ba56d0fe6c": "KI-Strategie für einen Schweizer Autoimporteur",
@@ -424,5 +421,9 @@
   "d318e70997": "Erstgespräch und Vorbereitung",
   "a14a0a7ea1": "Ich analysiere Ihr Unternehmen, sammle KI-Ideen entlang Ihrer Wertschöpfungskette und bewerte jede Idee nach fünf gewichteten Kriterien. Sie erhalten die stärksten Use Cases, jeweils mit Business Case, und eine Roadmap, die Ihre Geschäftsleitung Schritt für Schritt freigeben kann.",
   "1fe6c3239f": "Die stärksten Use Cases, in der Reihenfolge, die für die Umsetzung Sinn ergibt",
-  "deaf62c7e6": "<t0>Ergebnis</t0> Bewertungsmatrix und priorisierte Use Cases"
+  "deaf62c7e6": "<t0>Ergebnis</t0> Bewertungsmatrix und priorisierte Use Cases",
+  "5de8893eca": "Vier Kriterien gelten für jedes Unternehmen. Das fünfte hängt von Ihrem Geschäft ab, und alle Gewichte richten sich nach Ihrer Strategie. Die Balken zeigen die Gewichte aus dem Beispiel unten.",
+  "487329a004": "Je nach Unternehmen",
+  "9f26997cb5": "Ihr eigenes Kriterium",
+  "91c507b406": "Zum Beispiel strategischer Fit oder Premium-Service. Im Beispiel: Nutzen inkl. Premium-Fit."
 }
