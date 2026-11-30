@@ -352,8 +352,6 @@
   "6771dfcdab": "Gewichtete Bewertung nach Kriterien, die zu Ihrer Strategie passen",
   "55255aada1": "Mehrere Personen bewerten unabhängig; der Median ist der finale Wert",
   "494e4de934": "Portfolio-Sicht und Prüfung, ob die Rangfolge hält",
-  "3533b608f0": "Top 3 in der Reihenfolge, die für die Umsetzung Sinn ergibt",
-  "8412406e1c": "<t0>Ergebnis</t0> Bewertungsmatrix und Top-3-Use-Cases",
   "64dfa6ff7f": "Phase 05",
   "69fb26dda8": "Strategie",
   "e2c0fb54ef": "Was tun wir, und was kostet es?",
@@ -410,7 +408,6 @@
   "1c8928f7a9": "Ideenfindung",
   "ff75138535": "Bewertung",
   "9e7fec9514": "<t0><t1>01 Scope</t1></t0><t2><t3>02 Analyse</t3></t2><t4><t5>03 Ideenfindung</t5></t4><t6><t7>04 Bewertung</t7></t6><t8><t9>05 Strategie</t9></t8>",
-  "66571a3cee": "Ich analysiere Ihr Unternehmen, sammle KI-Ideen entlang Ihrer Wertschöpfungskette und bewerte jede Idee nach fünf gewichteten Kriterien. Sie erhalten die drei stärksten Use Cases mit Business Case und eine Roadmap, die Ihre Geschäftsleitung Schritt für Schritt freigeben kann.",
   "b64c488276": "Ist es gut für Umwelt und Mitarbeitende, und hat es Bestand?",
   "102fcd2a8f": "Die Geschäftsleitung sollte nur den ersten Pilot freigeben. Jeder weitere Schritt startet, sobald sein Gate bestanden ist.",
   "903f441b6a": "So ist die Strategie auf Ihr Unternehmen und Ihre Frage zugeschnitten.",
@@ -424,5 +421,8 @@
   "f7f9ff3c70": "Was Sie erhalten",
   "ba56d0fe6c": "KI-Strategie für einen Schweizer Autoimporteur",
   "76e7a3a3f9": "Start",
-  "d318e70997": "Erstgespräch und Vorbereitung"
+  "d318e70997": "Erstgespräch und Vorbereitung",
+  "a14a0a7ea1": "Ich analysiere Ihr Unternehmen, sammle KI-Ideen entlang Ihrer Wertschöpfungskette und bewerte jede Idee nach fünf gewichteten Kriterien. Sie erhalten die stärksten Use Cases, jeweils mit Business Case, und eine Roadmap, die Ihre Geschäftsleitung Schritt für Schritt freigeben kann.",
+  "1fe6c3239f": "Die stärksten Use Cases, in der Reihenfolge, die für die Umsetzung Sinn ergibt",
+  "deaf62c7e6": "<t0>Ergebnis</t0> Bewertungsmatrix und priorisierte Use Cases"
 }
