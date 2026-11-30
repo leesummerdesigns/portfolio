@@ -216,3 +216,4 @@
 }
 .sv-trust li{display:block}
 .sv-trust li strong{margin-right:6px}
+.sv-trust.sv-trust--center ul{justify-content:center;gap:12px 72px;text-align:center}
