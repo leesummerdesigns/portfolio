@@ -23,8 +23,8 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - AI Coaching (from CHF 250 per hour): one-to-one, for private people and businesses, from AI basics to expert level: which AI technologies exist, integrating AI into your own services and products, agents, automation, your own data and AI governance. In person in Switzerland or remote, in German, English or Spanish.
 - AI Strategy & Roadmap (from CHF 5,500): for SMEs. Business analysis, use-case prioritisation and a phased roadmap that shows where AI pays off and what to do first, using frameworks like PESTEL and the AI Strategy Canvas.
 - Agentic Workflow Pilot (from CHF 9,000): for SMEs. An AI agent takes over one repetitive internal process (marketing, lead generation, reporting or operations), with human review steps and handover.
-- AI Product Features (from CHF 15,000): AI features designed and shipped into a live app, platform or website, backed by 20+ years of product leadership. At Swiss Marketplace Group, 90% of users who generated a listing description kept the AI text in their ad.
-- Team Enablement (from CHF 3,500 per day): hands-on AI training built on a team's real tasks, with tool selection and working guidelines.
+- AI Product Features (price based on scope, quoted after an intro call): AI features designed and shipped into a live app, platform or website, backed by 20+ years of product leadership. At Swiss Marketplace Group, 90% of users who generated a listing description kept the AI text in their ad.
+- Team Enablement (from CHF 3,500 per workshop): a hands-on, four-hour AI workshop for teams of 6 to 12, built on a recurring task from the team's work.
 
 ## Pages
 
@@ -35,8 +35,8 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - [AI Expert with Product Leadership](https://louishenrich.com/pages/ai-product-leadership.html): AI expertise combined with 20+ years in product design and leadership
 - [AI Strategy Consultant](https://louishenrich.com/pages/ai-business-strategy.html): AI strategy and roadmap for SMEs, from CHF 5,500
 - [Agentic Workflow Pilot](https://louishenrich.com/pages/agentic-workflow-pilot.html): an AI agent takes over one repetitive process, from CHF 9,000
-- [AI Product Features](https://louishenrich.com/pages/ai-product-features.html): AI features designed and shipped into live products, from CHF 15,000
-- [AI Team Enablement](https://louishenrich.com/pages/ai-team-enablement.html): hands-on AI training for teams, from CHF 3,500 per day
+- [AI Product Features](https://louishenrich.com/pages/ai-product-features.html): AI features designed and shipped into live products, price based on scope
+- [AI Team Enablement](https://louishenrich.com/pages/ai-team-enablement.html): hands-on AI workshop for teams, from CHF 3,500 per workshop
 - [AI Business Specialist in Switzerland](https://louishenrich.com/pages/ai-business-specialist.html): What the role does and how Louis applies it
 - [Services](https://louishenrich.com/pages/services.html): Overview of all five AI services with prices (coaching, strategy, workflow pilot, product features, team training), plus complete product development
 - [AI Coaching](https://louishenrich.com/pages/ai-leadership-coaching.html): 1:1 AI coaching for individuals, businesses and leaders, basics to expert level, from CHF 250 per hour
