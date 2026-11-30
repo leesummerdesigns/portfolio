@@ -88,5 +88,5 @@ html[lang="en"] .so-fit-q::after{content:"”"}
   .so-h2-gap{margin-bottom:28px}
 }
 .so-hero-art{display:flex;justify-content:center}
-.so-hero-art img{width:100%;max-width:460px;height:auto;display:block}
-@media (max-width:991px){.so-hero-art img{max-width:380px}}
+.so-hero-art img{width:100%;max-width:506px;height:auto;display:block}
+@media (max-width:991px){.so-hero-art img{max-width:418px}}
