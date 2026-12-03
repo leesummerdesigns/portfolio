@@ -31,7 +31,7 @@
   "@context": "https://schema.org",
   "@type": "CreativeWork",
   "name": "KI-Strategie für Porsche Schweiz, Case Study",
-  "description": "Studienprojekt: eine KI-Strategie für die Porsche Schweiz AG mit interner Umfeldanalyse, KI-Readiness-Canvas, 42 Ideen entlang der Customer Journey, gewichteter Bewertung mit dem Median von vier unabhängigen Bewertungen, drei ausgearbeiteten Use Cases, Business Case und einer Roadmap Now-Next-Later mit sechs Gates.",
+  "description": "Studienprojekt: eine KI-Strategie für die Porsche Schweiz AG mit interner Umfeldanalyse, KI-Readiness-Canvas, 42 Ideen entlang der Customer Journey, gewichteter Bewertung mit elf Fragen pro Use Case, drei ausgearbeiteten Use Cases, Business Case und einer Roadmap Now-Next-Later mit sechs Gates.",
   "url": "https://louishenrich.com/pages/de/porsche-ki-strategie.html",
   "image": "https://louishenrich.com/images/strategy-hero.jpg",
   "author": {
@@ -60,9 +60,9 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap"></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Manrope:wght@200;300;400;500;600;700&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Manrope:wght@200;300;400;500;600;700&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&amp;family=Manrope:wght@200;300;400;500;600;700&amp;family=Inconsolata:wght@400;700&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Condensed:wght@400;700&amp;display=swap"></noscript>
     <link rel="stylesheet" href="/css/style.css?v=29">
     <link rel="stylesheet" href="/css/product-case-studies.css?v=1">
     <link rel="stylesheet" href="/css/theme.css?v=3">
@@ -70,59 +70,175 @@
     <link rel="stylesheet" href="/css/case-study-footer.css?v=2">
     <link rel="icon" type="image/png" href="/images/favico_lh.png">
     <style>
-        /* Porsche AI strategy case study */
-        .pz-hero-art { margin: 0; }
-        .pz-hero-art img { width: 100%; height: auto; display: block; }
-        .pz-stats { list-style: none; padding: 0; margin: 30px 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-        .pz-stats li { border-top: 2px solid #333; padding-top: 14px; }
-        .pz-stats b { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 30px; line-height: 1.1; color: #333; }
-        .pz-stats span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; }
-        @media (min-width: 900px) { .pz-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-        .pz-readiness { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 28px 0 32px; }
-        .pz-readiness div { border: 1px solid rgba(51,51,51,.2); padding: 14px 16px; }
-        .pz-readiness span { display: block; font-family: var(--font-mono); font-size: 15px; color: #333; }
-        .pz-lv { display: inline-block; margin-top: 8px; font-style: normal; font-family: var(--font-mono); font-size: 12px; letter-spacing: .4px; padding: 3px 8px; border: 1px dashed #333; color: #333; }
-        .pz-lv--part { border-style: solid; }
-        .pz-lv--ok { background: #333; color: #fff; border: 1px solid #333; }
-        .pz-list { margin: 18px 0 0; padding-left: 20px; }
-        .pz-list li { font-size: 16px; line-height: 1.7; margin-bottom: 6px; }
-        .pz-journey { list-style: none; padding: 0; margin: 30px 0 34px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; counter-reset: ph; }
-        .pz-journey li { counter-increment: ph; border: 1px solid rgba(51,51,51,.2); padding: 16px 14px; display: flex; flex-direction: column; gap: 8px; }
-        .pz-journey li::before { content: counter(ph, decimal-leading-zero); font-family: var(--font-mono); font-size: 12px; color: #777; }
-        .pz-journey b { font-family: var(--font-mono); font-weight: 400; font-size: 16px; color: #333; }
-        .pz-journey span { font-size: 13px; line-height: 1.5; }
-        .pz-journey em { margin-top: auto; font-style: normal; font-family: var(--font-mono); font-size: 12px; background: #333; color: #fff; padding: 3px 8px; align-self: flex-start; }
-        .pz-journey li.is-case { border: 2px solid #333; }
-        @media (max-width: 900px) { .pz-journey { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-        .pz-funnel, .pz-weights { list-style: none; padding: 0; margin: 28px 0 34px; display: flex; flex-direction: column; gap: 10px; }
-        .pz-funnel li, .pz-weights li { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 18px; align-items: center; }
-        .pz-weights li { grid-template-columns: 240px minmax(0, 1fr); }
-        .pz-funnel i, .pz-weights i { display: flex; align-items: center; min-width: 52px; height: 40px; padding: 0 14px; box-sizing: border-box; background: #333; color: #fff; font-style: normal; font-family: var(--font-mono); font-size: 17px; }
-        .pz-funnel li:last-child i { outline: 3px solid #333; outline-offset: 3px; }
-        .pz-funnel span, .pz-weights span { font-size: 15px; line-height: 1.4; }
-        .pz-weights span { font-family: var(--font-mono); color: #333; }
-        @media (max-width: 700px) { .pz-funnel li, .pz-weights li { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
-        .pz-bench { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 26px; }
-        .pz-bench div { border: 1px solid rgba(51,51,51,.2); padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; }
-        .pz-bench b { font-family: var(--font-mono); font-weight: 400; font-size: 18px; color: #333; }
-        .pz-bench span { font-size: 14px; line-height: 1.6; }
-        .pz-bench em { font-style: normal; font-family: var(--font-mono); font-size: 12px; color: #777; }
-        @media (min-width: 760px) { .pz-bench { grid-template-columns: repeat(3, 1fr); } }
-        .pz-cases { display: grid; grid-template-columns: 1fr; gap: 18px; margin: 30px 0; }
-        .pz-cases article { border: 2px solid #333; padding: 24px; background: rgba(255,255,255,.5); display: flex; flex-direction: column; }
-        .pz-case-meta { font-family: var(--font-mono); font-size: 12px; letter-spacing: .5px; text-transform: uppercase; color: #777; margin: 0 0 10px; }
-        .pz-cases h3 { font-family: var(--font-mono); font-weight: 400; font-size: 21px; line-height: 1.25; margin: 0 0 10px; color: #333; }
-        .pz-cases p { font-size: 14px; line-height: 1.65; margin: 0 0 16px; }
-        .pz-cases dl { margin: auto 0 0; border-top: 1px solid rgba(51,51,51,.2); padding-top: 12px; display: grid; gap: 6px; }
-        .pz-cases dt { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #777; }
-        .pz-cases dd { margin: 0; font-size: 14px; color: #333; }
-        @media (min-width: 900px) { .pz-cases { grid-template-columns: repeat(3, 1fr); } }
-        .pz-road { list-style: none; padding: 0; margin: 28px 0; display: grid; grid-template-columns: 1fr; gap: 16px; }
-        .pz-road li { border-top: 3px solid #333; padding-top: 16px; }
-        .pz-road b { font-family: var(--font-mono); font-weight: 400; font-size: 18px; color: #333; }
-        .pz-road p { font-size: 15px; line-height: 1.65; margin: 10px 0 12px; }
-        .pz-gates { display: block; font-family: var(--font-mono); font-size: 12px; line-height: 1.6; color: #555; border: 1px dashed #333; padding: 8px 10px; }
-        @media (min-width: 900px) { .pz-road { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
+        /* Porsche AI strategy case study, styled after the pitch deck */
+        .pz { --pz-red:#d5001c; --pz-ink:#0e0e12; --pz-mute:#6b6d70; --pz-line:#d8d8db; --pz-soft:#eeeff2; font-family:'Manrope', 'Helvetica Neue', Arial, sans-serif; color:var(--pz-ink); padding-top:0; }
+        .pz .container { max-width:1200px; }
+        .pz-dark { background:var(--pz-ink); color:#fff; }
+        .pz-kicker { display:flex; align-items:center; gap:12px; margin:0 0 14px; font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--pz-mute); }
+        .pz-kicker::before { content:''; width:22px; height:2px; background:var(--pz-red); flex:none; }
+        .pz-dark .pz-kicker { color:#b5b6ba; }
+        .pz-h1 { font-family:inherit; font-weight:500; font-size:clamp(38px,5.4vw,68px); line-height:1.04; letter-spacing:-.02em; margin:0 0 18px; max-width:14ch; color:#fff; }
+        .pz-h2 { font-family:inherit; font-weight:500; font-size:clamp(26px,3vw,36px); line-height:1.18; letter-spacing:-.01em; margin:0 0 28px; max-width:30ch; color:inherit; }
+        .pz-dark .pz-h2 { color:#fff; }
+        .pz-text { font-size:17px; line-height:1.7; max-width:760px; margin:28px 0 0; }
+        .pz-label { font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--pz-mute); margin:0 0 14px; }
+        .pz-band { padding:88px 0; border-top:1px solid var(--pz-line); }
+        .pz-band.pz-dark, .pz-hero + .pz-band { border-top:0; }
+        /* hero */
+        .pz-hero { padding:150px 0 88px; }
+        .pz-hero-sub { font-size:19px; color:#d5d6d9; margin:0 0 30px; }
+        .pz-hero-lead { font-size:18px; line-height:1.65; color:#e6e6e8; max-width:720px; margin:0 0 48px; }
+        .pz-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; margin:0; border-top:1px solid #3a3b40; padding-top:24px; }
+        .pz-facts dt { font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#8d8e93; margin-bottom:8px; }
+        .pz-facts dd { margin:0; font-size:14px; line-height:1.6; color:#e6e6e8; }
+        .pz-facts a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
+        @media (max-width:900px){ .pz-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        /* stats with dot line */
+        .pz-dots { list-style:none; padding:0; margin:48px 0 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; background:linear-gradient(var(--pz-ink),var(--pz-ink)) 0 70px/100% 2px no-repeat; }
+        .pz-dots li { position:relative; display:flex; flex-direction:column; gap:6px; padding-right:20px; }
+        .pz-dots li::before { content:''; position:absolute; top:65px; left:0; width:12px; height:12px; border-radius:50%; background:var(--pz-ink); }
+        .pz-dots li.is-red::before { background:var(--pz-red); }
+        .pz-dots b { height:56px; display:flex; align-items:flex-end; margin-bottom:28px; font-weight:300; font-size:48px; line-height:1; letter-spacing:-.02em; }
+        .pz-dots small, .pz-figures small, .pz-kpis small, .pz-weights small { font-size:13px; font-weight:400; letter-spacing:0; margin-left:6px; color:var(--pz-mute); }
+        .pz-dots strong { font-size:15px; font-weight:600; }
+        .pz-dots span { font-size:13px; line-height:1.5; color:var(--pz-mute); }
+        @media (max-width:900px){ .pz-dots { grid-template-columns:repeat(2,minmax(0,1fr)); background:none; row-gap:32px; } .pz-dots li { border-top:2px solid var(--pz-ink); padding-top:18px; } .pz-dots li::before { top:-7px; } .pz-dots b { order:0; height:auto; margin-bottom:8px; } }
+        /* figures */
+        .pz-figures { list-style:none; padding:0; margin:40px 0 0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; }
+        .pz-figures--3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+        .pz-figures li { border-top:1px solid var(--pz-line); padding-top:16px; display:flex; flex-direction:column; }
+        .pz-figures b, .pz-kpis b { font-weight:300; font-size:40px; line-height:1; letter-spacing:-.02em; margin:0 0 8px; }
+        .pz-figures span { font-size:14px; line-height:1.5; color:var(--pz-mute); }
+        @media (max-width:900px){ .pz-figures, .pz-figures--3 { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        .pz-quote { margin:44px 0 0; padding:4px 0 4px 22px; border-left:3px solid var(--pz-red); font-size:22px; line-height:1.45; font-weight:500; max-width:820px; }
+        .pz-quote--link { font-size:18px; font-weight:400; }
+        .pz-quote a { color:inherit; text-decoration:underline; text-decoration-color:var(--pz-red); text-underline-offset:4px; }
+        /* readiness */
+        .pz-ready { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:8px; margin-top:36px; }
+        .pz-ready div { background:var(--pz-soft); padding:16px 14px; display:flex; flex-direction:column; gap:10px; }
+        .pz-ready span { font-size:14px; font-weight:600; }
+        .pz-ready i { font-style:normal; font-size:12px; padding:4px 8px; align-self:flex-start; border:1px solid #a9abaf; color:var(--pz-mute); }
+        .pz-ready i.part { border-color:var(--pz-ink); color:var(--pz-ink); }
+        .pz-ready i.ok { background:var(--pz-ink); border-color:var(--pz-ink); color:#fff; }
+        @media (max-width:900px){ .pz-ready { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        /* funnel */
+        .pz-funnel { margin:24px 0 0; }
+        .pz-funnel svg { width:100%; height:auto; display:block; }
+        .pz-fn-lines line { stroke:#c9cacd; stroke-width:1; }
+        .pz-fn-big { font-size:56px; font-weight:300; fill:#fff; font-family:inherit; }
+        .pz-fn-n { font-size:22px; font-weight:400; fill:var(--pz-ink); font-family:inherit; }
+        .pz-fn-red { font-size:96px; font-weight:300; fill:var(--pz-red); font-family:inherit; }
+        .pz-fn-l { font-size:13px; fill:var(--pz-mute); font-family:inherit; }
+        .pz-fn-b { font-weight:700; fill:var(--pz-ink); }
+        .pz-fn-labels { position:relative; height:20px; margin-top:6px; }
+        .pz-fn-labels span { position:absolute; top:0; font-size:13px; color:var(--pz-mute); white-space:nowrap; }
+        .pz-fn-labels span.c { transform:translateX(-50%); }
+        .pz-fn-labels span.b { font-weight:700; color:var(--pz-ink); }
+        @media (max-width:700px){ .pz-fn-labels span { font-size:10px; } .pz-fn-labels span.c:nth-child(3), .pz-fn-labels span.c:nth-child(5) { display:none; } }
+        .pz-scatter { position:relative; }
+        .pz-sc-l { position:absolute; font-size:12px; color:var(--pz-mute); }
+        /* matrix */
+        .pz-matrix { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:56px; align-items:center; margin-top:12px; }
+        .pz-scatter { margin:0; }
+        .pz-scatter svg { width:100%; height:auto; display:block; font-family:'Manrope', Arial, sans-serif; }
+        .pz-scatter .qw { fill:var(--pz-soft); }
+        .pz-scatter .ax { stroke:var(--pz-ink); stroke-width:1.2; }
+        .pz-scatter .th { stroke:#9a9ca0; stroke-width:1; stroke-dasharray:3 4; }
+        .pz-scatter .lg { font-size:12px; fill:var(--pz-mute); }
+        .pz-scatter .tk { font-size:12px; fill:var(--pz-mute); }
+        .pz-scatter .lb { font-size:13px; font-weight:700; fill:var(--pz-ink); }
+        .pz-scatter .r { fill:var(--pz-red); }
+        .pz-scatter .k { fill:var(--pz-ink); }
+        .pz-scatter .g { fill:#8d8f93; }
+        .pz-scatter figcaption { font-size:12px; color:var(--pz-mute); margin-top:8px; }
+        .pz-weights { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; }
+        .pz-weights li { display:grid; grid-template-columns:72px 110px minmax(0,1fr); gap:14px; align-items:center; padding:12px 0; border-bottom:1px solid var(--pz-line); }
+        .pz-weights b { font-weight:300; font-size:24px; }
+        .pz-weights i { display:block; height:10px; background:repeating-linear-gradient(90deg, var(--pz-ink) 0 3px, #3c3d42 3px 4px); }
+        .pz-weights li.is-red i { background:repeating-linear-gradient(90deg, var(--pz-red) 0 3px, #a40016 3px 4px); }
+        .pz-weights span { font-size:14px; }
+        @media (max-width:900px){ .pz-matrix { grid-template-columns:minmax(0,1fr); gap:32px; } }
+        /* lifecycle */
+        .pz-cycle { display:grid; grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr); gap:40px; align-items:center; margin-top:16px; }
+        .pz-cycle-col { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:26px; }
+        .pz-cycle-col li { display:flex; flex-direction:column; gap:8px; }
+        .pz-cycle-col b { display:block; font-size:14px; font-weight:600; background:var(--pz-soft); padding:8px 16px; border-radius:20px; }
+        .pz-cycle-col li.is-case b { background:var(--pz-red); color:#fff; }
+        .pz-cycle-col span { font-size:13px; line-height:1.5; color:var(--pz-mute); padding-left:16px; }
+        .pz-cycle-col strong { display:block; color:var(--pz-ink); font-weight:700; }
+        .pz-cycle-core { width:220px; height:220px; border-radius:50%; border:2px solid var(--pz-ink); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:6px; position:relative; }
+        .pz-cycle-core::after { content:''; position:absolute; inset:-14px; border-radius:50%; border:1px dashed #a9abaf; }
+        .pz-cycle-core b { font-size:20px; font-weight:600; }
+        .pz-cycle-core span { font-size:13px; color:var(--pz-mute); max-width:130px; }
+        @media (max-width:900px){ .pz-cycle { grid-template-columns:minmax(0,1fr); } .pz-cycle-core { margin:0 auto; order:-1; } }
+        /* cases */
+        .pz-cases { padding:40px 0; }
+        .pz-case { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:56px; padding:72px 0; border-bottom:1px solid #2c2d31; }
+        .pz-case:last-child { border-bottom:0; }
+        .pz-case-no { font-size:clamp(120px,16vw,220px); font-weight:200; line-height:.85; letter-spacing:-.04em; color:transparent; -webkit-text-stroke:1px #5a5b60; }
+        .pz-case h3 { font-family:inherit; font-weight:500; font-size:32px; line-height:1.15; margin:0 0 10px; color:#fff; }
+        .pz-case-sub { color:#c9cacd; font-size:16px; margin:0 0 26px; }
+        .pz-steps { list-style:none; padding:0; margin:0 0 40px; counter-reset:st; }
+        .pz-steps li { counter-increment:st; display:grid; grid-template-columns:44px minmax(0,1fr); padding:11px 0; border-top:1px solid #2f3035; font-size:15px; line-height:1.5; color:#e6e6e8; }
+        .pz-steps li::before { content:counter(st, decimal-leading-zero); color:#8d8e93; font-size:13px; padding-top:2px; }
+        .pz-steps li:last-child { border-bottom:1px solid #2f3035; }
+        .pz-kpis { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+        .pz-kpis li { display:flex; flex-direction:column; }
+        .pz-kpis b { margin:0 0 6px; font-size:40px; color:#fff; }
+        .pz-kpis small { color:#a9abaf; }
+        .pz-kpis span { font-size:13px; color:#a9abaf; line-height:1.4; }
+        @media (max-width:900px){ .pz-case { grid-template-columns:minmax(0,1fr); gap:12px; padding:56px 0; } .pz-case-no { font-size:96px; } }
+        /* gantt */
+        .pz-gantt { margin-top:16px; }
+        .pz-g-head, .pz-g-row { display:grid; grid-template-columns:170px minmax(0,1fr); gap:20px; align-items:center; }
+        .pz-g-head { border-bottom:2px solid var(--pz-ink); padding-bottom:8px; }
+        .pz-g-row { padding:16px 0; border-bottom:1px solid var(--pz-line); }
+        .pz-g-row > span { font-size:12px; color:var(--pz-mute); line-height:1.4; }
+        .pz-g-row > span b { display:block; font-size:15px; color:var(--pz-ink); font-weight:600; }
+        .pz-g-track { position:relative; height:46px; }
+        .pz-g-head .pz-g-track { height:22px; }
+        .pz-g-head em { position:absolute; top:0; font-style:normal; font-size:12px; font-weight:600; border-left:1px solid var(--pz-ink); padding-left:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+        .pz-g-track i { position:absolute; top:0; height:40px; padding:0 4px; font-style:normal; font-size:12px; line-height:1.3; color:var(--pz-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; box-sizing:border-box; }
+        .pz-g-track i::before { content:''; position:absolute; left:2px; right:2px; bottom:4px; height:12px; border-radius:6px; }
+        .pz-g-track i.prep::before, .pz-g-legend .prep { background:#9a9ca0; }
+        .pz-g-track i.test::before, .pz-g-legend .test { background:var(--pz-red); }
+        .pz-g-track i.run::before, .pz-g-legend .run { background:var(--pz-ink); }
+        .pz-g-gates .pz-g-track { height:86px; border-top:2px solid var(--pz-ink); margin-top:10px; }
+        .pz-g-gates s { position:absolute; top:-8px; transform:translateX(-50%); text-decoration:none; font-size:11px; line-height:1.35; color:var(--pz-mute); text-align:center; width:100px; padding-top:18px; }
+        .pz-g-gates s::before { content:''; position:absolute; top:0; left:50%; width:12px; height:12px; background:var(--pz-ink); transform:translateX(-50%) rotate(45deg); }
+        .pz-g-gates s:last-child { transform:translateX(-100%); text-align:right; }
+        .pz-g-gates s:last-child::before { left:auto; right:-6px; transform:rotate(45deg); }
+        .pz-g-gates s b { display:block; color:var(--pz-ink); font-size:12px; }
+        .pz-g-legend { display:flex; flex-wrap:wrap; align-items:center; gap:8px 20px; font-size:12px; color:var(--pz-mute); margin:18px 0 0; }
+        .pz-g-legend span { display:inline-block; width:26px; height:8px; border-radius:4px; margin-right:-12px; }
+        @media (max-width:800px){ .pz-g-head, .pz-g-row { grid-template-columns:minmax(0,1fr); gap:8px; } .pz-g-head > span { display:none; } .pz-g-head em { font-size:10px; } .pz-g-track i { font-size:0; } .pz-g-gates .pz-g-track { height:40px; } .pz-g-gates s { width:auto; font-size:0; } .pz-g-gates s b { font-size:11px; } .pz-g-gates s:not(:last-child) b { white-space:nowrap; } }
+        /* risks */
+        .pz-risks { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:12px; }
+        .pz-risks div { background:var(--pz-soft); padding:20px 22px; display:flex; flex-direction:column; gap:6px; }
+        .pz-risks p { margin:0 0 4px; font-size:12px; color:var(--pz-mute); }
+        .pz-risks b { font-size:18px; font-weight:600; }
+        .pz-risks span { font-size:14px; color:var(--pz-mute); }
+        .pz-nogos { list-style:none; padding:0; margin:28px 0 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:48px; }
+        .pz-nogos li { display:flex; align-items:center; gap:14px; padding:14px 0; border-bottom:1px solid var(--pz-line); font-size:16px; }
+        .pz-nogos li::before { content:''; width:18px; height:2px; background:var(--pz-red); flex:none; }
+        .pz-note { font-size:13px; color:var(--pz-mute); margin:24px 0 0; }
+        @media (max-width:800px){ .pz-risks, .pz-nogos { grid-template-columns:minmax(0,1fr); } }
+        /* recommendation */
+        .pz-reco { list-style:none; padding:0; margin:12px 0 56px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+        .pz-reco li { background:#1b1c21; padding:24px; display:flex; flex-direction:column; gap:4px; position:relative; }
+        .pz-reco b { font-size:40px; font-weight:200; color:#fff; margin-bottom:12px; }
+        .pz-reco p { margin:0; font-size:12px; color:#8d8e93; }
+        .pz-reco strong { font-size:20px; font-weight:600; color:#fff; }
+        .pz-reco span { font-size:14px; color:#c9cacd; }
+        .pz-reco em { font-style:normal; font-size:12px; font-weight:600; align-self:flex-start; margin-top:14px; padding:4px 10px; border:1px solid #5a5b60; color:#e6e6e8; }
+        .pz-reco em.is-light { background:#fff; color:var(--pz-ink); border-color:#fff; }
+        .pz-dark .pz-label { color:#8d8e93; }
+        .pz-decide { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+        .pz-decide li { border:1px solid #3a3b40; padding:18px 22px 18px 60px; position:relative; display:flex; flex-direction:column; gap:4px; }
+        .pz-decide li::before { content:'✓'; position:absolute; left:18px; top:50%; transform:translateY(-50%); width:28px; height:28px; border-radius:50%; background:#fff; color:var(--pz-ink); font-size:14px; display:flex; align-items:center; justify-content:center; }
+        .pz-decide strong { font-size:17px; font-weight:600; color:#fff; }
+        .pz-decide span { font-size:13px; color:#a9abaf; }
+        @media (max-width:900px){ .pz-reco, .pz-decide { grid-template-columns:minmax(0,1fr); } }
     </style>
 </head>
 <body>
@@ -150,211 +266,281 @@
     </nav>
 
     <!-- Case Study Content -->
-    <main class="case-study-page sh-case-study bl-case-study">
-        <div class="container">
-            <!-- Hero -->
-            <header class="cs-header cs-header-hero sh-hero">
-                <div class="cs-hero-grid">
-                    <div class="cs-hero-left">
-                        <p class="sh-eyebrow">Studienprojekt · präsentiert bei Porsche Schweiz</p>
-                        <h1 class="cs-title">KI-Strategie für Porsche Schweiz</h1>
-                        <p class="cs-subtitle">Von 42 Ideen zu drei Use Cases und einer Roadmap mit Gates.</p>
-                        <p class="cs-description">Porsche Schweiz importiert die Fahrzeuge, führt die Marke und betreut 14 Porsche Zentren, doch die Kundenbeziehung liegt bei den Zentren. Unsere Frage: Wo kann KI das Premium-Erlebnis messbar verbessern, ohne Volumen über Qualität zu stellen? Ein Team von vier beantwortete sie in meinem Studium zum AI Business Specialist, und wir präsentierten das Ergebnis bei Porsche Schweiz.</p>
+    <main class="case-study-page pz">
+        <header class="pz-hero pz-dark">
+            <div class="container">
+                <p class="pz-kicker">Case Study · KI-Strategie</p>
+                <h1 class="pz-h1">KI-Strategie entlang der Customer Journey</h1>
+                <p class="pz-hero-sub">Porsche Schweiz AG</p>
+                <p class="pz-hero-lead">Porsche Schweiz importiert die Fahrzeuge, führt die Marke und betreut 14 Porsche Zentren, doch die Kundenbeziehung liegt bei den Zentren. Meine Leitfrage: Wo kann KI das Premium-Erlebnis messbar verbessern, ohne Volumen über Qualität zu stellen?</p>
+                <dl class="pz-facts">
+                    <div><dt>Rolle</dt><dd>Konzept, Analyse, Bewertung, Business Case, Dokumentation und Pitch.</dd></div>
+                    <div><dt>Kontext</dt><dd>Praxisprojekt im Lehrgang <a href="/pages/de/ai-business-specialist-schweiz.html">AI Business Specialist</a>, für die Porsche Schweiz AG.</dd></div>
+                    <div><dt>Daten</dt><dd>Kein Zugang zu internen Daten. Jede interne Zahl ist eine Annahme und in der Dokumentation hergeleitet.</dd></div>
+                    <div><dt>Abgegeben</dt><dd>Strategiedokument und Entscheidungs-Pitch, präsentiert bei Porsche Schweiz 2026.</dd></div>
+                </dl>
+            </div>
+        </header>
 
-                        <dl class="sh-facts">
-                            <div>
-                                <dt>Rolle</dt>
-                                <dd>Mitautor der Strategie. Ich habe die Dokumentation, die Bewertungsrichtlinien und die Rechenbeispiele hinter den Matrizen mitverfasst.</dd>
-                            </div>
-                            <div>
-                                <dt>Team</dt>
-                                <dd>Vier Personen aus dem Lehrgang AI Business Specialist.</dd>
-                            </div>
-                            <div>
-                                <dt>Kontext</dt>
-                                <dd>Praxisprojekt im Lehrgang <a href="/pages/de/ai-business-specialist-schweiz.html">AI Business Specialist</a>. Hypothetische Fallstudie ohne Mandat und ohne interne Daten.</dd>
-                            </div>
-                            <div>
-                                <dt>Abgegeben</dt>
-                                <dd>Strategiedokument und Präsentation bei Porsche Schweiz, Dezember 2026.</dd>
-                            </div>
-                        </dl>
-                    </div>
-                    <div class="cs-hero-right">
-                        <figure class="pz-hero-art">
-                            <picture><source srcset="/images/strategy-hero.webp?v=1" type="image/webp"><img src="/images/strategy-hero.jpg?v=1" width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" alt="Illustration: Ein Mann setzt Ideenkarten wie kleine Wagen auf eine geschwungene Bahn auf einer langen Roadmap-Rolle"></picture>
-                        </figure>
-                    </div>
-                </div>
-            </header>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Was ich gemacht habe</p>
+                <h2 class="pz-h2">Ich analysierte Porsche Schweiz und platzierte KI-Chancen entlang des Kundenlebenszyklus</h2>
+                <ol class="pz-dots">
+                    <li><b>1<small>/3</small></b><strong>KI-Readiness</strong><span>Erste Testprojekte, noch kein breiter Einsatz</span></li>
+                    <li><b>8<small>No-Gos</small></b><strong>Risiken und rechtliche Grenzen</strong><span>Schweizer und EU-Datenschutzrecht</span></li>
+                    <li><b>42<small>Ideen</small></b><strong>Wo Kunden heute Probleme haben</strong><span>Entlang des Kundenlebens</span></li>
+                    <li><b>3<small>Vorbilder</small></b><strong>Benchmarking</strong><span>Zalando, Morgan Stanley, Allianz</span></li>
+                    <li class="is-red"><b>15<small>Use Cases</small></b><strong>Bewertungsmatrix</strong><span>Fünf gewichtete Kriterien</span></li>
+                </ol>
+            </div>
+        </section>
 
-            <!-- Starting point -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Ausgangslage</h2>
-                </div>
-                <p class="cs-intro-text">Porsche Schweiz ist ein schlanker Importeur in einem Konzern unter Kostendruck. Die Porsche AG setzt auf «Value over Volume»: Preisdisziplin und ein besserer Produktmix statt mehr Stückzahlen. KI kommt über den Konzern, mit Microsoft Copilot und einem neuen KI-Kompetenzzentrum mit Tata Consultancy Services. Eine KI-Strategie für die Schweiz gab es nicht.</p>
-                <ul class="pz-stats" aria-label="Porsche Schweiz in Zahlen">
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Ausgangslage</p>
+                <h2 class="pz-h2">Ein schlanker Importeur in einem Konzern unter Kostendruck</h2>
+                <p class="pz-text">Die Porsche AG setzt auf «Value over Volume»: Preisdisziplin und ein besserer Produktmix statt mehr Stückzahlen. KI kommt über den Konzern, mit Microsoft Copilot und einem neuen KI-Kompetenzzentrum mit Tata Consultancy Services. Eine KI-Strategie für die Schweiz gab es nicht.</p>
+                <ul class="pz-figures" aria-label="Porsche Schweiz in Zahlen">
                     <li><b>~60</b><span>Mitarbeitende beim Importeur in Rotkreuz</span></li>
                     <li><b>14 + 5</b><span>Porsche Zentren und Service Zentren</span></li>
                     <li><b>4'140</b><span>ausgelieferte Fahrzeuge 2025</span></li>
-                    <li><b>46 %</b><span>davon elektrifiziert</span></li>
+                    <li><b>46<small>%</small></b><span>davon elektrifiziert</span></li>
                 </ul>
-                <div class="sh-callout">
-                    <p><strong>Die Leitfrage.</strong> Wo kann KI das Premium-Erlebnis messbar verbessern, ohne Volumen über Qualität zu stellen?</p>
-                </div>
-            </section>
+                <p class="pz-quote">Wo kann KI das Premium-Erlebnis messbar verbessern, ohne Volumen über Qualität zu stellen?</p>
+            </div>
+        </section>
 
-            <!-- Analysis -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Wo Porsche Schweiz steht</h2>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Analyse</p>
+                <h2 class="pz-h2">KI-Readiness auf Stufe 1 von 3</h2>
+                <p class="pz-text">Ich analysierte Strategie, Prozesse, Strukturen, Kultur, Mitarbeitende, Daten und Ressourcen. Produktdaten, Fahrzeugdaten und die Konzernplattformen sind eine starke Basis. Die Engpässe sind Kundendaten, die verteilt bei eigenständigen Zentren liegen, fehlende KI-Rollen in der Schweiz und eine risikoscheue Kultur mit starkem Markenschutz. Der wichtigste Stakeholder sitzt ausserhalb des Unternehmens: Die Geschäftsführungen der Porsche Zentren entscheiden über Kundendaten, Investitionen und darüber, was die Verkäufer tatsächlich nutzen.</p>
+                <div class="pz-ready" aria-label="KI-Readiness nach Dimension">
+                    <div><span>Strategie</span><i class="part">Teilweise bereit</i></div>
+                    <div><span>Daten</span><i class="part">Teilweise bereit</i></div>
+                    <div><span>Infrastruktur</span><i class="ok">Bereit über Konzern</i></div>
+                    <div><span>Prozesse</span><i>Lücke</i></div>
+                    <div><span>Strukturen</span><i>Lücke</i></div>
+                    <div><span>Kultur</span><i>Lücke</i></div>
+                    <div><span>Skills</span><i>Lücke</i></div>
                 </div>
-                <p class="cs-intro-text">Wir analysierten Strategie, Prozesse, Strukturen, Kultur, Mitarbeitende, Daten und Ressourcen und ordneten das Unternehmen auf einem KI-Readiness-Canvas ein. Ergebnis: Stufe 1 von 3, Piloten und Experimente. Produktdaten, Fahrzeugdaten und die Konzernplattformen sind eine starke Basis. Die Engpässe sind Kundendaten, die verteilt bei eigenständigen Zentren liegen, fehlende KI-Rollen in der Schweiz und eine risikoscheue Kultur mit starkem Markenschutz.</p>
-                <div class="pz-readiness" aria-label="KI-Readiness nach Dimension">
-                    <div><span>Strategie</span><i class="pz-lv pz-lv--part">Teilweise bereit</i></div>
-                    <div><span>Daten</span><i class="pz-lv pz-lv--part">Teilweise bereit</i></div>
-                    <div><span>Infrastruktur</span><i class="pz-lv pz-lv--ok">Bereit über Konzern</i></div>
-                    <div><span>Prozesse</span><i class="pz-lv">Lücke</i></div>
-                    <div><span>Strukturen</span><i class="pz-lv">Lücke</i></div>
-                    <div><span>Kultur</span><i class="pz-lv">Lücke</i></div>
-                    <div><span>Skills</span><i class="pz-lv">Lücke</i></div>
-                </div>
-                <p class="cs-intro-text">Der wichtigste Stakeholder sitzt ausserhalb des Unternehmens: Die Geschäftsführungen der Porsche Zentren entscheiden über Kundendaten, Investitionen und darüber, was die Verkäufer tatsächlich nutzen. Ein Risk- und Ethics-Check nach Schweizer Datenschutzgesetz, DSGVO und EU AI Act führte zu acht No-Gos, darunter:</p>
-                <ul class="pz-list">
-                    <li>Kein KI-Dialog und keine KI-Stimme ohne Kennzeichnung als KI.</li>
-                    <li>Kein Kundenprofil ohne Einwilligung und keine Weitergabe an Zentren oder Partner ohne Rechtsgrundlage.</li>
-                    <li>Keine KI-Entscheide über Kredite, Leasing oder Personal.</li>
-                    <li>Keine Einstufung von Notrufen durch KI: Nach einem Unfall schlägt die KI den Notruf vor und entscheidet nicht selbst.</li>
-                </ul>
-            </section>
+            </div>
+        </section>
 
-            <!-- Ideation -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>42 Ideen entlang der Customer Journey</h2>
-                </div>
-                <p class="cs-intro-text">Wir sammelten Ideen aus dem Kundenlebenszyklus, nicht aus der Technologie. Für jede der sechs Phasen bildeten wir Prozessschritte, Pain Points von Kunden und Verkäufern und die Verschwendung ab: Wartezeit, doppelte Eingaben und Brüche zwischen online und dem Zentrum. Die grösste Verschwendung liegt an den Übergängen.</p>
-                <ol class="pz-journey">
-                    <li><b>Aufmerksamkeit</b><span>Externe KI-Assistenten geben Porsche-Fakten womöglich falsch wieder.</span></li>
-                    <li class="is-case"><b>Interesse</b><span>Offene Fragen, Reichweitenangst, Anfragen ausserhalb der Öffnungszeiten.</span><em>Case 1</em></li>
-                    <li class="is-case"><b>Kauf</b><span>Kunden wiederholen ihre Angaben; Berater suchen in verteilten Unterlagen.</span><em>Case 2</em></li>
-                    <li><b>Übergabe</b><span>Unklarer Lieferstatus, Funktionen nicht verstanden.</span></li>
-                    <li class="is-case"><b>Besitz</b><span>Nach einer Panne koordiniert der Fahrer alles selbst.</span><em>Case 3</em></li>
-                    <li><b>Wiederkauf</b><span>Der richtige Moment wird verpasst.</span></li>
-                </ol>
-                <p class="cs-intro-text">K.-o.-Kriterien strichen Ideen, bei denen KI nichts gegenüber einer Regel oder einem Formular bringt. Das nützlichste Werkzeug war ein Premium-Filter: Er strich Ideen, die Menge und Druck erhöhen, etwa Leads nach Kaufwahrscheinlichkeit zu ranken oder Konfigurator-Abbrecher nachzufassen. Nach dem Bündeln verwandter Ideen blieb ein Backlog von 15 Use Cases.</p>
-                <ol class="pz-funnel" aria-label="Von 42 Ideen zu 3 Use Cases">
-                    <li><i style="width:100%">42</i><span>Rohideen</span></li>
-                    <li><i style="width:93%">39</i><span>nach den K.-o.-Kriterien</span></li>
-                    <li><i style="width:81%">34</i><span>nach dem Premium-Filter</span></li>
-                    <li><i style="width:36%">15</i><span>Use Cases im Backlog</span></li>
-                    <li><i style="width:17%">7</i><span>auf einem AI-Canvas beschrieben</span></li>
-                    <li><i style="width:7%">3</i><span>im Detail ausgearbeitet</span></li>
-                </ol>
-            </section>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Vom Ideenpool zur Auswahl</p>
+                <h2 class="pz-h2">Aus 42 Ideen wurden 3 Fokus-Cases</h2>
+                <figure class="pz-funnel" role="img" aria-label="Trichter: 42 Rohideen, 39 nach K.-o.-Gates, 34 nach dem Premium-Filter, 15 im Backlog, 7 auf einem AI-Canvas, 3 Fokus-Cases">
+                    <svg viewbox="0 -16 960 236" aria-hidden="true">
+                        <defs><lineargradient id="pzfg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#111"></stop><stop offset=".55" stop-color="#1a1a1a"></stop><stop offset="1" stop-color="#d5001c"></stop></lineargradient></defs>
+                        <g class="pz-fn-lines"><line x1="190" y1="20" x2="190" y2="215"></line><line x1="350" y1="20" x2="350" y2="215"></line><line x1="520" y1="20" x2="520" y2="215"></line><line x1="700" y1="20" x2="700" y2="215"></line></g>
+                        <path d="M0,30.0 C95.0,30.0 95.0,35.4 190,35.4 C270.0,35.4 270.0,44.5 350,44.5 C435.0,44.5 435.0,78.9 520,78.9 C610.0,78.9 610.0,93.3 700,93.3 C780.0,93.3 780.0,100.6 860,100.6 L860,119.4 C780.0,119.4 780.0,126.7 700,126.7 C610.0,126.7 610.0,141.1 520,141.1 C435.0,141.1 435.0,175.5 350,175.5 C270.0,175.5 270.0,184.6 190,184.6 C95.0,184.6 95.0,190.0 0,190.0 Z" fill="url(#pzfg)"></path>
+                        <line x1="860" y1="110" x2="880" y2="110" stroke="#d5001c" stroke-width="2"></line>
+                        <text x="18" y="128" class="pz-fn-big">42</text>
+                        <text x="190" y="14" class="pz-fn-n" text-anchor="middle">39</text>
+                        <text x="350" y="14" class="pz-fn-n" text-anchor="middle">34</text>
+                        <text x="520" y="14" class="pz-fn-n" text-anchor="middle">15</text>
+                        <text x="700" y="14" class="pz-fn-n" text-anchor="middle">7</text>
+                        <text x="920" y="138" class="pz-fn-red" text-anchor="middle">3</text>
+                    </svg>
+                    <div class="pz-fn-labels" aria-hidden="true"><span style="left:0">Rohideen</span><span style="left:19.8%" class="c">K.-o.-Gates</span><span style="left:36.5%" class="c">Premium-Filter</span><span style="left:54.2%" class="c">Backlog</span><span style="left:72.9%" class="c">AI-Canvas</span><span style="right:0" class="b">Fokus-Cases</span></div>
+                </figure>
+                <p class="pz-text">Ich sammelte Ideen aus dem Kundenlebenszyklus, nicht aus der Technologie: Prozessschritte, Pain Points und Verschwendung in jeder der sechs Phasen, ergänzt um Ideen aus Benchmarks und dem Händler-KI-Markt. K.-o.-Kriterien strichen Ideen, bei denen KI nichts gegenüber einer Regel oder einem Formular bringt. Das nützlichste Werkzeug war ein Premium-Filter: Er strich Ideen, die Menge und Druck erhöhen, etwa Leads nach Kaufwahrscheinlichkeit zu ranken oder Konfigurator-Abbrecher nachzufassen.</p>
+            </div>
+        </section>
 
-            <!-- Scoring -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Bewertung und Benchmarks</h2>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Bewertungsmatrix</p>
+                <h2 class="pz-h2">15 Use Cases bewertet, drei liegen vorne und passen zur Journey</h2>
+                <div class="pz-matrix">
+                    <figure class="pz-scatter" role="img" aria-label="Portfolio der 15 Use Cases nach Impact und Machbarkeit. Case 3, Case 2, UC-04 und Case 1 liegen im Quick-Win-Feld, auf beiden Achsen über 3,0.">
+                        <svg viewbox="0 0 560 340" aria-hidden="true">
+                            <rect x="290" y="30" width="240" height="162" class="qw"></rect>
+                            
+                            <line x1="50" y1="300" x2="530" y2="300" class="ax"></line><line x1="50" y1="30" x2="50" y2="300" class="ax"></line>
+                            <line x1="290" y1="30" x2="290" y2="300" class="th"></line><line x1="50" y1="192" x2="530" y2="192" class="th"></line>
+                            
+                            <text x="50" y="322" class="tk" text-anchor="middle">2</text><text x="290" y="322" class="tk" text-anchor="middle">3</text><text x="530" y="322" class="tk" text-anchor="middle">4</text>
+                            <text x="40" y="196" class="tk" text-anchor="end">3</text><text x="40" y="88" class="tk" text-anchor="end">4</text>
+                            <circle cx="393" cy="71" r="7" class="r"></circle><text x="405" y="76" class="lb">Case 3</text>
+<circle cx="384" cy="95" r="7" class="r"></circle><text x="396" y="100" class="lb">Case 2</text>
+<circle cx="340" cy="99" r="5" class="k"></circle><text x="328" y="104" class="lg" text-anchor="end">UC-04</text>
+<circle cx="333" cy="138" r="7" class="r"></circle><text x="345" y="143" class="lb">Case 1</text>
+<circle cx="283" cy="183" r="3.5" class="g"><title>UC-09</title></circle>
+<circle cx="187" cy="180" r="3.5" class="g"><title>UC-10</title></circle>
+<circle cx="187" cy="191" r="3.5" class="g"><title>UC-11</title></circle>
+<circle cx="427" cy="252" r="3.5" class="g"><title>UC-05</title></circle>
+<circle cx="280" cy="219" r="3.5" class="g"><title>UC-14</title></circle>
+<circle cx="180" cy="202" r="3.5" class="g"><title>UC-08</title></circle>
+<circle cx="223" cy="223" r="3.5" class="g"><title>UC-07</title></circle>
+<circle cx="204" cy="242" r="3.5" class="g"><title>UC-15</title></circle>
+<circle cx="67" cy="225" r="3.5" class="g"><title>UC-13</title></circle>
+<circle cx="220" cy="282" r="3.5" class="g"><title>UC-06</title></circle>
+<circle cx="180" cy="273" r="3.5" class="g"><title>UC-12</title></circle>
+                        </svg>
+                        <span class="pz-sc-l" style="left:10.4%;top:6%" aria-hidden="true">↑ Impact</span><span class="pz-sc-l" style="right:6%;top:9%" aria-hidden="true">Quick Wins</span><span class="pz-sc-l" style="right:6%;top:80%" aria-hidden="true">Machbarkeit →</span>
+                        <figcaption>Gewichteter Score · Skala 0–5 · Schwelle 3,0</figcaption>
+                    </figure>
+                    <div>
+                        <p class="pz-label">Gewichtung</p>
+                        <ol class="pz-weights">
+                            <li class="is-red"><b>35<small>%</small></b><i style="width:100%"></i><span>Nutzen, Premium-Fit</span></li>
+                            <li><b>20<small>%</small></b><i style="width:57%"></i><span>Machbarkeit</span></li>
+                            <li><b>20<small>%</small></b><i style="width:57%"></i><span>Wirtschaftlichkeit</span></li>
+                            <li><b>15<small>%</small></b><i style="width:43%"></i><span>Ethik, Compliance</span></li>
+                            <li><b>10<small>%</small></b><i style="width:29%"></i><span>Nachhaltigkeit</span></li>
+                        </ol>
+                    </div>
                 </div>
-                <p class="cs-intro-text">Jedes der vier Teammitglieder bewertete jeden Use Case allein auf einem digitalen Bewertungsbogen. Der Median der vier Werte ist der finale Wert, so kann keine einzelne Meinung eine Rangfolge kippen. Unsere Einzelwerte lagen pro Frage im Mittel 4,9 Punkte auseinander, und eine Person bewertete rund drei Punkte strenger als der Rest. Eine Robustheitsprüfung zeigte, dass die Rangfolge auch bei gleicher Gewichtung hält.</p>
-                <ol class="pz-weights">
-                    <li><span>Nutzen inkl. Premium-Fit</span><i style="width:100%">35 %</i></li>
-                    <li><span>Machbarkeit</span><i style="width:57%">20 %</i></li>
-                    <li><span>Wirtschaftlichkeit</span><i style="width:57%">20 %</i></li>
-                    <li><span>Ethik, Compliance und Risiko</span><i style="width:43%">15 %</i></li>
-                    <li><span>Nachhaltigkeit</span><i style="width:29%">10 %</i></li>
-                </ol>
-                <p class="cs-intro-text">Kein Wettbewerber hatte KI im Schweizer Händlerprozess belegt. Deshalb verglichen wir branchenübergreifend: ein Vorbild pro Use Case, geprüft auf das, was sich übertragen lässt und was nicht.</p>
-                <div class="pz-bench">
-                    <div><b>Zalando</b><span>Modeberater in 25 Märkten und über 20 Sprachen.</span><em>für Case 1</em></div>
-                    <div><b>Morgan Stanley</b><span>Berater-Assistent, den 98 % der Teams nutzen; das Debriefing spart rund 30 Minuten pro Gespräch.</span><em>für Case 2</em></div>
-                    <div><b>Allianz</b><span>Sieben KI-Agenten bearbeiten Unwetterschäden; 80 % kürzere Bearbeitung.</span><em>für Case 3</em></div>
-                </div>
-            </section>
+                <p class="pz-text">Jeder Use Case wurde mit elf Fragen bewertet, mit einem einheitlichen Bewertungsbogen und festen Skalen-Ankern. Dieselben Werte speisen die erste Impact/Effort-Priorisierung und das gewichtete Modell, beide beruhen also auf einer Zahlenbasis. Eine Robustheitsprüfung zeigte, dass die Reihenfolge auch bei gleicher Gewichtung hält. Case 1 liegt auf Rang 4, hinter dem KI-Training für Verkäufer, kommt aber zuerst, weil er das Kundenprofil erzeugt, das Case 2 braucht.</p>
+            </div>
+        </section>
 
-            <!-- Use cases -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Drei Use Cases, eine Datenkette</h2>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Entlang des Kundenlebens</p>
+                <h2 class="pz-h2">Je ein Case für die drei Momente, die zählen</h2>
+                <div class="pz-cycle">
+                    <ul class="pz-cycle-col">
+                        <li><b>6 Wiederkauf</b><span>Anlass, Eintausch, Neuwagen</span></li>
+                        <li class="is-case"><b>5 Besitz, Service</b><span><strong>Case 3 · AI Rescue Premium</strong> Unterwegs, wenn eine Panne passiert</span></li>
+                        <li><b>4 Übergabe</b><span>Fahrzeug und Funktionen</span></li>
+                    </ul>
+                    <div class="pz-cycle-core"><b>Lifecycle</b><span>vom ersten Blick bis zum Wiederkauf</span></div>
+                    <ul class="pz-cycle-col">
+                        <li><b>1 Aufmerksamkeit</b><span>Marke, Events, KI-Suche</span></li>
+                        <li class="is-case"><b>2 Interesse</b><span><strong>Case 1 · KI-Modellberater</strong> Bevor der Kunde ein Zentrum betritt</span></li>
+                        <li class="is-case"><b>3 Beratung, Kauf</b><span><strong>Case 2 · Verkäufer-Briefing</strong> Im Gespräch und bei der Probefahrt</span></li>
+                    </ul>
                 </div>
-                <p class="cs-intro-text">Die drei Use Cases decken die Customer Journey vom ersten Interesse bis zum Moment ab, in dem etwas schiefgeht. Sie teilen eine Idee: KI übernimmt Suche, Koordination und Routine, damit mehr Zeit für die persönliche Betreuung bleibt, für die Kunden Porsche wählen. Die Reihenfolge folgt den Daten, nicht dem Score: Case 1 erzeugt die Termine und eingewilligten Profile, die Case 2 braucht.</p>
-                <div class="pz-cases">
-                    <article>
-                        <p class="pz-case-meta">Case 1 · Interesse · Now</p>
+                <p class="pz-text">Kein Wettbewerber hatte KI im Schweizer Händlerprozess belegt, deshalb verglich ich branchenübergreifend, ein Vorbild pro Case: den Modeberater von Zalando für Case 1, den Berater-Assistenten und das Debriefing von Morgan Stanley für Case 2 und die Schadenagenten der Allianz für Case 3. Morgan Stanley lässt sich am besten übertragen, weil Prozess und Compliance-Logik fast deckungsgleich sind.</p>
+            </div>
+        </section>
+
+        <section class="pz-cases pz-dark">
+            <div class="container">
+                <article class="pz-case">
+                    <div class="pz-case-no">01</div>
+                    <div>
+                        <p class="pz-kicker">Case 1 · Interesse</p>
                         <h3>KI-Modellberater auf porsche.ch</h3>
-                        <p>Beantwortet Modellfragen rund um die Uhr auf Deutsch, Französisch, Italienisch und Englisch, merkt sich mit Einwilligung, was dem Besucher wichtig ist, und bucht den Termin im nächsten Porsche Zentrum.</p>
-                        <dl><div><dt>Score</dt><dd>3,38 · Rang 4 von 15</dd></div><div><dt>Leit-KPI</dt><dd>Termine pro 1'000 Beratungsdialoge</dd></div></dl>
-                    </article>
-                    <article>
-                        <p class="pz-case-meta">Case 2 · Kauf · Next</p>
+                        <p class="pz-case-sub">Beratung rund um die Uhr, bis zum Termin im Zentrum.</p>
+                        <ol class="pz-steps">
+                            <li>Kunde fragt online, rund um die Uhr</li>
+                            <li>KI antwortet aus offiziellen Porsche-Daten</li>
+                            <li>KI legt aus den Antworten mit Einwilligung ein Kundenprofil an</li>
+                            <li>Termin im nächsten Zentrum gebucht</li>
+                            <li>Wünsche und Kundenprofil gehen an die Verkaufsperson, für die beste Vorbereitung</li>
+                        </ol>
+                        <ul class="pz-kpis"><li><b>60–90<small>TCHF</small></b><span>Pilot, eine Baureihe</span></li><li><b>≥ 95<small>%</small></b><span>korrekte Antworten</span></li><li><b>2<small>Monat</small></b><span>Pilotstart</span></li></ul>
+                    </div>
+                </article>
+                <article class="pz-case">
+                    <div class="pz-case-no">02</div>
+                    <div>
+                        <p class="pz-kicker">Case 2 · Beratung und Kauf</p>
                         <h3>Verkäufer-Briefing und persönliche Probefahrt</h3>
-                        <p>Fasst die Wünsche des Kunden in ein Briefing für den Berater zusammen, das sich in zwei Minuten lesen lässt, plant die Probefahrt danach, belegt Antworten mit Quellen und entwirft die Nachbereitung.</p>
-                        <dl><div><dt>Score</dt><dd>3,73 · Rang 2 von 15</dd></div><div><dt>Leit-KPI</dt><dd>Abschlussquote nach der Probefahrt</dd></div></dl>
-                    </article>
-                    <article>
-                        <p class="pz-case-meta">Case 3 · Besitz · Next</p>
+                        <p class="pz-case-sub">Der Verkäufer kennt die Wünsche, bevor der Kunde da ist.</p>
+                        <ol class="pz-steps">
+                            <li>Briefing einen Tag vor dem Termin</li>
+                            <li>Probefahrt nach Kundenwunsch</li>
+                            <li>Belegte Antworten im Gespräch</li>
+                            <li>Zusammenfassung des Gesprächs</li>
+                            <li>Angebot erstellen oder Folgenachricht entwerfen</li>
+                        </ol>
+                        <ul class="pz-kpis"><li><b>35<small>Min.</small></b><span>weniger Aufwand pro Termin</span></li><li><b>86<small>TCHF</small></b><span>Nettonutzen pro Jahr</span></li><li><b>6<small>Monat</small></b><span>Demonstrator</span></li></ul>
+                    </div>
+                </article>
+                <article class="pz-case">
+                    <div class="pz-case-no">03</div>
+                    <div>
+                        <p class="pz-kicker">Case 3 · Besitz und Service</p>
                         <h3>AI Rescue Premium</h3>
-                        <p>Eine Pannentaste: Eine KI-Stimme klärt Sicherheit und Standort und organisiert Abschleppen und Ersatz-Porsche gleichzeitig. Status live in der App, verkauft als Premium-Package.</p>
-                        <dl><div><dt>Score</dt><dd>3,88 · Rang 1 von 15</dd></div><div><dt>Leit-KPI</dt><dd>Zeit vom Pannenruf bis zum Ersatzwagen</dd></div></dl>
-                    </article>
-                </div>
-                <p class="cs-intro-text">Für jeden Case füllten wir einen AI Strategy Canvas aus: Zielgruppe, Unternehmen, Produkte, Kontext, Rolle, Brand Voice, Regeln und Ziel. Die Stimme des Modellberaters zum Beispiel: präzise, sicher, begeistert vom Produkt und nie aufdringlich, wie ein guter Porsche-Verkäufer.</p>
-            </section>
+                        <p class="pz-case-sub">Ein Tastendruck bei der Panne. Die KI organisiert den Rest.</p>
+                        <ol class="pz-steps">
+                            <li>Pannenruf-Taste im Fahrzeug</li>
+                            <li>KI-Stimme klärt Sicherheit und Standort</li>
+                            <li>Abschleppen und Ersatz-Porsche, parallel organisiert</li>
+                            <li>Kunde verfolgt den Status live in der My Porsche App</li>
+                        </ol>
+                        <ul class="pz-kpis"><li><b>390<small>CHF</small></b><span>Package pro Jahr</span></li><li><b>1,8<small>Jahre</small></b><span>Amortisation</span></li><li><b>15<small>Monat</small></b><span>Pilotstart</span></li></ul>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-            <!-- Business case -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Business Case</h2>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Fahrplan und Wirtschaftlichkeit</p>
+                <h2 class="pz-h2">Klein starten, jeder nächste Schritt erst nach einem Gate</h2>
+                <div class="pz-gantt" role="img" aria-label="Fahrplan über 18 Monate: Case 1 Anbieterwahl, Pilot für eine Baureihe, dann Ausbau. Case 2 Fragen sammeln, Demo-Test, Pilot in 3 Zentren, dann alle 14. Case 3 Package und Partner, dann Pilot in 3 Zentren. Gates: G3 Monat 6, G4 Monat 9, G5 Monat 15, G6 Monat 18.">
+                    <div class="pz-g-head"><span></span><div class="pz-g-track"><em style="left:0;width:33.3%">Now · Monat 0–6 · fest geplant</em><em style="left:33.3%;width:66.7%">Next · Monat 6–18 · startet nur nach Gate</em></div></div>
+                    <div class="pz-g-row"><span><b>Case 1</b>KI-Modellberater</span><div class="pz-g-track"><i class="prep" style="left:0;width:11.1%">Anbieter</i><i class="test" style="left:11.1%;width:22.2%">Pilot: 1 Baureihe</i><i class="run" style="left:33.3%;width:66.7%">Ausbau: alle Modelle, 4 Sprachen</i></div></div>
+                    <div class="pz-g-row"><span><b>Case 2</b>Verkäufer-Briefing</span><div class="pz-g-track"><i class="prep" style="left:16.7%;width:16.6%">Fragen sammeln</i><i class="test" style="left:33.3%;width:16.7%">Demo-Test</i><i class="run" style="left:50%;width:50%">Pilot in 3 Zentren, dann alle 14</i></div></div>
+                    <div class="pz-g-row"><span><b>Case 3</b>AI Rescue Premium</span><div class="pz-g-track"><i class="prep" style="left:50%;width:33.3%">Package, AGB, Partner</i><i class="test" style="left:83.3%;width:16.7%">Pilot 3 Zentren</i></div></div>
+                    <div class="pz-g-row pz-g-gates"><span><b>Gates</b>Ja/Nein-Prüfpunkte</span><div class="pz-g-track"><s style="left:33.3%"><b>G3 · Monat 6</b>Antworten zu 95 % korrekt?</s><s style="left:50%"><b>G4 · Monat 9</b>30 Min. pro Termin gespart?</s><s style="left:83.3%"><b>G5 · Monat 15</b>Partner und Daten bereit?</s><s style="left:100%"><b>G6 · Monat 18</b>8 % kaufen das Package?</s></div></div>
+                    <p class="pz-g-legend"><span class="prep"></span>Vorbereitung <span class="test"></span>Test und Pilot <span class="run"></span>Ausbau und Betrieb</p>
                 </div>
-                <p class="cs-intro-text">Das gesamte Portfolio braucht über drei Jahre rund CHF 640'000. Freigegeben werden muss jetzt nur der erste Pilot. Jede Zahl ist entweder mit einer öffentlichen Quelle belegt oder im Dokument hergeleitet, und jede Annahme ist nummeriert und dem Gate zugeordnet, das sie prüft.</p>
-                <ul class="pz-stats">
-                    <li><b>CHF 60–90k</b><span>Pilot von Case 1 für eine Baureihe</span></li>
-                    <li><b>~9 Verkäufe</b><span>pro Jahr, und Case 1 trägt sich (0,2 % der Auslieferungen)</span></li>
-                    <li><b>CHF 86k</b><span>Nettonutzen pro Jahr aus Case 2, amortisiert in 1,7 bis 2,2 Jahren</span></li>
-                    <li><b>8 %</b><span>Package-Quote für den Break-even von Case 3; bei 15 % ist die Investition in 1,8 Jahren zurück</span></li>
+                <ul class="pz-figures pz-figures--3">
+                    <li><b>60–90<small>TCHF</small></b><span>heute beantragt, Pilot Case 1</span></li>
+                    <li><b>640<small>TCHF</small></b><span>Portfolio über drei Jahre</span></li>
+                    <li><b>Jahr 5</b><span>positiv, ohne einen einzigen Zusatzverkauf</span></li>
                 </ul>
-                <p class="cs-intro-text">Case 3 verändert die Logik des Portfolios: Über das Package wird KI vom Kostenblock zur Einnahmequelle. Eine Sensitivitätsrechnung deckt den pessimistischen Fall ab, zum Beispiel nur die Hälfte des geplanten Nutzens aus Case 2.</p>
-            </section>
+                <p class="pz-text">Case 2 ist 1,7 bis 2,2 Jahre nach Ausbaustart amortisiert. Case 3 macht KI vom Kostenblock zur Einnahmequelle: Bei 15 % Package-Quote ist die Investition in 1,8 Jahren zurück, die Schwelle liegt bei rund 8 %. Case 1 trägt sich ab rund 9 zusätzlichen Verkäufen pro Jahr, 0,2 % der Auslieferungen. Jede Annahme ist nummeriert und dem Gate zugeordnet, das sie bestätigt oder verwirft, und eine Sensitivitätsrechnung deckt den pessimistischen Fall ab.</p>
+            </div>
+        </section>
 
-            <!-- Roadmap -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Roadmap mit sechs Gates</h2>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Risiken und Ethik</p>
+                <h2 class="pz-h2">Der Mensch entscheidet, die KI schlägt vor</h2>
+                <div class="pz-risks">
+                    <div><p>Case 1 · KI-Modellberater</p><b>Begrenztes Risiko</b><span>Gibt sich als KI zu erkennen</span></div>
+                    <div><p>Case 2 · Verkäufer-Briefing</p><b>Minimales Risiko</b><span>Der Verkäufer entscheidet</span></div>
+                    <div><p>Case 3 · AI Rescue Premium</p><b>Begrenztes Risiko</b><span>Den Notruf wählt der Mensch</span></div>
                 </div>
-                <p class="cs-intro-text">Nur «Now» ist im Detail geplant. Alles Weitere startet, sobald das zugehörige Gate bestanden ist, und jedes Gate bestätigt oder verwirft benannte Annahmen.</p>
-                <ol class="pz-road">
-                    <li><b>Now · Monat 0–6</b><p>Kundeninterviews und Prozessprüfung in zwei Zentren. Pilot des Modellberaters für eine Baureihe.</p><span class="pz-gates">G1 Kundenstimme · G2 Prozess und Daten · G3 Pilot Case 1: mindestens 95 % korrekte Antworten</span></li>
-                    <li><b>Next · Monat 6–18</b><p>Modellberater für alle Modelle und Sprachen. Verkäufer-Briefing als Demonstrator, dann im Betrieb. Ab Monat 9 Verträge und Partner für AI Rescue Premium; Pilot in drei Zentren ab Monat 15.</p><span class="pz-gates">G4 Demonstrator Case 2 · G5 Partner und Verträge</span></li>
-                    <li><b>Later · nach 18 Monaten</b><p>Rollout im ganzen Netz, die zweite Welle von Use Cases, angeführt vom KI-Training für Verkauf und Service, und KI-Readiness Stufe 2.</p><span class="pz-gates">G6 Pilot bestanden, mindestens 8 % Package-Quote</span></li>
+                <ul class="pz-nogos">
+                    <li>Keine KI ohne Kennzeichnung als KI</li>
+                    <li>Kein Kundenprofil ohne Einwilligung</li>
+                    <li>Kein Notruf-Entscheid durch die KI</li>
+                    <li>Keine Drucktaktik im Verkauf</li>
+                    <li>Kein Standort-Tracking ohne Panne</li>
+                    <li>Keine festen Zusagen durch die KI</li>
+                </ul>
+                <p class="pz-note">Hauptrisiko: Kundendaten liegen bei den Zentren. Antwort: Datenvertrag und Beteiligungsmodell.</p>
+            </div>
+        </section>
+
+        <section class="pz-band pz-dark">
+            <div class="container">
+                <p class="pz-kicker">Empfehlung</p>
+                <h2 class="pz-h2">KI in drei Schritten, entlang der Datenkette</h2>
+                <ol class="pz-reco">
+                    <li><b>01</b><p>Case 1 · Interesse</p><strong>KI-Modellberater</strong><span>Pilot ab Monat 2</span><em class="is-light">Heute freigeben</em></li>
+                    <li><b>02</b><p>Case 2 · Beratung und Kauf</p><strong>Verkäufer-Briefing</strong><span>Demo ab Monat 6</span><em>Nach Gate G3</em></li>
+                    <li><b>03</b><p>Case 3 · Besitz und Service</p><strong>AI Rescue Premium</strong><span>Pilot ab Monat 15</span><em>Nach Gate G5</em></li>
                 </ol>
-                <div class="sh-callout">
-                    <p><strong>Was wir vom Board erbeten haben.</strong> Den Pilot von Case 1 freigeben (CHF 60'000 bis 90'000). Für jeden der drei Cases einen fachlichen Owner benennen. Gespräche mit den Zentren über Einwilligung, einen Datenvertrag und ihre Beteiligung am Nutzen aufnehmen.</p>
-                </div>
-            </section>
+                <p class="pz-label">Dafür entscheiden Sie heute</p>
+                <ul class="pz-decide">
+                    <li><strong>Pilot freigeben</strong><span>CHF 60–90k für Case 1</span></li>
+                    <li><strong>3 Owner benennen</strong><span>Marketing · Vertrieb · Aftersales</span></li>
+                    <li><strong>Zentren einbinden</strong><span>Daten und Beteiligung</span></li>
+                </ul>
+            </div>
+        </section>
 
-            <!-- Learnings -->
-            <section class="cs-section">
-                <div class="cs-section-header">
-                    <span class="cs-section-line"></span>
-                    <h2>Was ich gelernt habe</h2>
-                </div>
-                <p class="cs-intro-text">Dasselbe Team hat die Ideen entwickelt und bewertet, das begünstigt eine zu positive Sicht. Unabhängige Bewertungen mit Median, eine Begründung je Score, ein Annahmenregister und Sensitivitätsrechnungen hielten das in Schach. Interviews mit Kunden und Zentren würden die meisten Annahmen ersetzen, deshalb würde ich sie das nächste Mal zuerst einplanen.</p>
-                <p class="cs-intro-text">Trotz gleicher Skalen-Anker lagen unsere Bewertungen weit auseinander. Eine gemeinsame Kalibrierung an einem Beispiel-Use-Case vor der Bewertung würde das verringern. Und KI-Werkzeuge beschleunigten Recherche, Entwürfe und Berechnungen, aber jede Zahl brauchte trotzdem eine Quelle und eine Gegenprüfung durch das Team.</p>
-                <div class="sh-callout sh-callout--coral">
-                    <p><strong>So setze ich das bei Kunden ein.</strong> Dieselben fünf Phasen tragen meine <a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a>: Scope, Analyse, Ideenfindung, Bewertung und eine Strategie mit Business Case und Roadmap mit Gates.</p>
-                </div>
-            </section>
-        </div>
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Was ich gelernt habe</p>
+                <h2 class="pz-h2">Interviews zuerst, eine Quelle für jede Zahl</h2>
+                <p class="pz-text">Ich habe die Ideen selbst entwickelt und bewertet, das begünstigt eine zu positive Sicht. Feste Skalen-Anker, eine Begründung je Score, ein Annahmenregister mit Gate je Annahme, eine Robustheitsprüfung und Sensitivitätsrechnungen hielten das in Schach. Eine unabhängige Zweitbewertung vor dem Entscheid würde die Scores zusätzlich absichern.</p>
+                <p class="pz-text">Interviews mit Kunden und Zentren würden die meisten Annahmen ersetzen, deshalb würde ich sie das nächste Mal früher einplanen. Und KI-Werkzeuge beschleunigten Recherche, Entwürfe und Berechnungen, aber jede Zahl brauchte trotzdem eine Quelle und eine Gegenprüfung.</p>
+                <p class="pz-quote pz-quote--link">Dieselben fünf Phasen tragen meine <a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a>: Scope, Analyse, Ideenfindung, Bewertung und eine Strategie mit Business Case und Roadmap mit Gates.</p>
+            </div>
+        </section>
     </main>
 
     <!-- More work and contact -->
