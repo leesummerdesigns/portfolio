@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Primary SEO -->
+    <title>AI Strategy for Porsche Schweiz: Case Study | Louis Henrich</title>
+    <meta name="description" content="Case study: an AI strategy for Porsche Schweiz, from 42 ideas along the customer journey to three use cases, a business case and a roadmap with six gates. Study project presented to Porsche Schweiz.">
+    <meta name="author" content="Louis Henrich">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <link rel="alternate" hreflang="en" href="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <link rel="alternate" hreflang="de-CH" href="https://louishenrich.com/pages/de/porsche-ki-strategie.html">
+    <link rel="alternate" hreflang="x-default" href="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <meta property="og:title" content="AI Strategy for Porsche Schweiz">
+    <meta property="og:description" content="From 42 ideas to three AI use cases, a business case and a roadmap with gates. A study project presented to Porsche Schweiz.">
+    <meta property="og:image" content="https://louishenrich.com/images/strategy-hero.jpg">
+    <meta property="og:site_name" content="Louis Henrich">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Strategy for Porsche Schweiz">
+    <meta name="twitter:description" content="From 42 ideas to three AI use cases, a business case and a roadmap with gates. A study project presented to Porsche Schweiz.">
+    <meta name="twitter:image" content="https://louishenrich.com/images/strategy-hero.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "AI Strategy for Porsche Schweiz, Case Study",
+      "description": "Study project: an AI strategy for Porsche Schweiz AG with internal analysis, AI readiness canvas, 42 ideas along the customer journey, weighted scoring with median of four independent scores, three detailed use cases, business case and a Now-Next-Later roadmap with six gates.",
+      "url": "https://louishenrich.com/pages/porsche-ai-strategy.html",
+      "image": "https://louishenrich.com/images/strategy-hero.jpg",
+      "author": {
+        "@id": "https://louishenrich.com/#louis-henrich"
+      },
+      "contributor": [
+        {
+          "@type": "Person",
+          "name": "Sebastian Fuhrmann"
+        },
+        {
+          "@type": "Person",
+          "name": "Luca Lo"
+        },
+        {
+          "@type": "Person",
+          "name": "Dardan Hysenaj"
+        }
+      ],
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "about": [
+        "AI Strategy",
+        "AI Use Cases",
+        "Customer Journey",
+        "Business Case",
+        "AI Roadmap",
+        "EU AI Act",
+        "Automotive"
+      ]
+    }
+    </script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CJV18QFG6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-8CJV18QFG6');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap"></noscript>
+    <link rel="stylesheet" href="../css/style.css?v=29">
+    <link rel="stylesheet" href="../css/product-case-studies.css?v=1">
+    <link rel="stylesheet" href="../css/theme.css?v=3">
+    <link rel="stylesheet" href="../css/lang-switch.css?v=2">
+    <link rel="stylesheet" href="../css/case-study-footer.css?v=2">
+    <link rel="icon" type="image/png" href="../images/favico_lh.png">
+    <style>
+        /* Porsche AI strategy case study */
+        .pz-hero-art { margin: 0; }
+        .pz-hero-art img { width: 100%; height: auto; display: block; }
+        .pz-stats { list-style: none; padding: 0; margin: 30px 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+        .pz-stats li { border-top: 2px solid #333; padding-top: 14px; }
+        .pz-stats b { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 30px; line-height: 1.1; color: #333; }
+        .pz-stats span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; }
+        @media (min-width: 900px) { .pz-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+        .pz-readiness { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 28px 0 32px; }
+        .pz-readiness div { border: 1px solid rgba(51,51,51,.2); padding: 14px 16px; }
+        .pz-readiness span { display: block; font-family: var(--font-mono); font-size: 15px; color: #333; }
+        .pz-lv { display: inline-block; margin-top: 8px; font-style: normal; font-family: var(--font-mono); font-size: 12px; letter-spacing: .4px; padding: 3px 8px; border: 1px dashed #333; color: #333; }
+        .pz-lv--part { border-style: solid; }
+        .pz-lv--ok { background: #333; color: #fff; border: 1px solid #333; }
+        .pz-list { margin: 18px 0 0; padding-left: 20px; }
+        .pz-list li { font-size: 16px; line-height: 1.7; margin-bottom: 6px; }
+        .pz-journey { list-style: none; padding: 0; margin: 30px 0 34px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; counter-reset: ph; }
+        .pz-journey li { counter-increment: ph; border: 1px solid rgba(51,51,51,.2); padding: 16px 14px; display: flex; flex-direction: column; gap: 8px; }
+        .pz-journey li::before { content: counter(ph, decimal-leading-zero); font-family: var(--font-mono); font-size: 12px; color: #777; }
+        .pz-journey b { font-family: var(--font-mono); font-weight: 400; font-size: 16px; color: #333; }
+        .pz-journey span { font-size: 13px; line-height: 1.5; }
+        .pz-journey em { margin-top: auto; font-style: normal; font-family: var(--font-mono); font-size: 12px; background: #333; color: #fff; padding: 3px 8px; align-self: flex-start; }
+        .pz-journey li.is-case { border: 2px solid #333; }
+        @media (max-width: 900px) { .pz-journey { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        .pz-funnel, .pz-weights { list-style: none; padding: 0; margin: 28px 0 34px; display: flex; flex-direction: column; gap: 10px; }
+        .pz-funnel li, .pz-weights li { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 18px; align-items: center; }
+        .pz-weights li { grid-template-columns: 240px minmax(0, 1fr); }
+        .pz-funnel i, .pz-weights i { display: flex; align-items: center; min-width: 52px; height: 40px; padding: 0 14px; box-sizing: border-box; background: #333; color: #fff; font-style: normal; font-family: var(--font-mono); font-size: 17px; }
+        .pz-funnel li:last-child i { outline: 3px solid #333; outline-offset: 3px; }
+        .pz-funnel span, .pz-weights span { font-size: 15px; line-height: 1.4; }
+        .pz-weights span { font-family: var(--font-mono); color: #333; }
+        @media (max-width: 700px) { .pz-funnel li, .pz-weights li { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+        .pz-bench { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 26px; }
+        .pz-bench div { border: 1px solid rgba(51,51,51,.2); padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; }
+        .pz-bench b { font-family: var(--font-mono); font-weight: 400; font-size: 18px; color: #333; }
+        .pz-bench span { font-size: 14px; line-height: 1.6; }
+        .pz-bench em { font-style: normal; font-family: var(--font-mono); font-size: 12px; color: #777; }
+        @media (min-width: 760px) { .pz-bench { grid-template-columns: repeat(3, 1fr); } }
+        .pz-cases { display: grid; grid-template-columns: 1fr; gap: 18px; margin: 30px 0; }
+        .pz-cases article { border: 2px solid #333; padding: 24px; background: rgba(255,255,255,.5); display: flex; flex-direction: column; }
+        .pz-case-meta { font-family: var(--font-mono); font-size: 12px; letter-spacing: .5px; text-transform: uppercase; color: #777; margin: 0 0 10px; }
+        .pz-cases h3 { font-family: var(--font-mono); font-weight: 400; font-size: 21px; line-height: 1.25; margin: 0 0 10px; color: #333; }
+        .pz-cases p { font-size: 14px; line-height: 1.65; margin: 0 0 16px; }
+        .pz-cases dl { margin: auto 0 0; border-top: 1px solid rgba(51,51,51,.2); padding-top: 12px; display: grid; gap: 6px; }
+        .pz-cases dt { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #777; }
+        .pz-cases dd { margin: 0; font-size: 14px; color: #333; }
+        @media (min-width: 900px) { .pz-cases { grid-template-columns: repeat(3, 1fr); } }
+        .pz-road { list-style: none; padding: 0; margin: 28px 0; display: grid; grid-template-columns: 1fr; gap: 16px; }
+        .pz-road li { border-top: 3px solid #333; padding-top: 16px; }
+        .pz-road b { font-family: var(--font-mono); font-weight: 400; font-size: 18px; color: #333; }
+        .pz-road p { font-size: 15px; line-height: 1.65; margin: 10px 0 12px; }
+        .pz-gates { display: block; font-family: var(--font-mono); font-size: 12px; line-height: 1.6; color: #555; border: 1px dashed #333; padding: 8px 10px; }
+        @media (min-width: 900px) { .pz-road { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <span class="logo-text">Louis Henrich</span>
+                <span class="logo-line"></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <span class="nav-highlight"></span>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Case Studies</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <details class="lang-switch"><summary class="lang-switch-toggle" aria-label="Language: English. Change language" title="Language: English. Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.4 2.55 3.6 5.63 3.6 9.25s-1.2 6.7-3.6 9.25c-2.4-2.55-3.6-5.63-3.6-9.25s1.2-6.7 3.6-9.25z"/></svg></summary><ul class="lang-switch-menu"><li><a href="/pages/porsche-ai-strategy.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></li><li><a href="/pages/de/porsche-ki-strategie.html" hreflang="de" lang="de" title="Deutsch">DE</a></li></ul></details>
+        </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="case-study-page sh-case-study bl-case-study">
+        <div class="container">
+            <!-- Hero -->
+            <header class="cs-header cs-header-hero sh-hero">
+                <div class="cs-hero-grid">
+                    <div class="cs-hero-left">
+                        <p class="sh-eyebrow">Study project · presented to Porsche Schweiz</p>
+                        <h1 class="cs-title">AI strategy for Porsche Schweiz</h1>
+                        <p class="cs-subtitle">From 42 ideas to three use cases and a roadmap with gates.</p>
+                        <p class="cs-description">Porsche Schweiz imports the cars, runs the brand and supports 14 Porsche Zentren, but the dealerships own the customer relationship. Our question: where can AI make the premium experience measurably better without pushing volume over quality? A team of four answered it in my AI Business Specialist studies, and we presented the result to Porsche Schweiz.</p>
+
+                        <dl class="sh-facts">
+                            <div>
+                                <dt>Role</dt>
+                                <dd>Co-author of the strategy. With Sebastian Fuhrmann I wrote the documentation, the scoring guidelines and the calculation examples behind the matrices.</dd>
+                            </div>
+                            <div>
+                                <dt>Team</dt>
+                                <dd>Louis Henrich, Sebastian Fuhrmann, Luca Lo, Dardan Hysenaj.</dd>
+                            </div>
+                            <div>
+                                <dt>Context</dt>
+                                <dd>Practice project in the <a href="ai-business-specialist.html">AI Business Specialist</a> programme. Hypothetical case without a mandate and without internal data.</dd>
+                            </div>
+                            <div>
+                                <dt>Delivered</dt>
+                                <dd>Strategy document and presentation to Porsche Schweiz, December 2026.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="cs-hero-right">
+                        <figure class="pz-hero-art">
+                            <picture><source srcset="../images/strategy-hero.webp?v=1" type="image/webp"><img src="../images/strategy-hero.jpg?v=1" width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" alt="Illustration: a man places idea cards like little carts along a curved track on a long roadmap scroll"></picture>
+                        </figure>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Starting point -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Starting point</h2>
+                </div>
+                <p class="cs-intro-text">Porsche Schweiz is a lean importer inside a group under cost pressure. The Porsche AG follows "value over volume": price discipline and a better product mix instead of more units. AI is arriving through the group, with Microsoft Copilot and a new AI centre of excellence run with Tata Consultancy Services. A national AI strategy for Switzerland did not exist.</p>
+                <ul class="pz-stats" aria-label="Porsche Schweiz in numbers">
+                    <li><b>~60</b><span>employees at the importer in Rotkreuz</span></li>
+                    <li><b>14 + 5</b><span>Porsche Zentren and Service Zentren</span></li>
+                    <li><b>4,140</b><span>cars delivered in 2025</span></li>
+                    <li><b>46%</b><span>of them electrified</span></li>
+                </ul>
+                <div class="sh-callout">
+                    <p><strong>The guiding question.</strong> Where can AI make the premium experience measurably better, without pushing volume over quality?</p>
+                </div>
+            </section>
+
+            <!-- Analysis -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Where Porsche Schweiz stands</h2>
+                </div>
+                <p class="cs-intro-text">We analysed strategy, processes, structure, culture, people, data and resources, and placed the company on an AI readiness canvas. Result: level 1 of 3, pilots and experiments. Product data, vehicle data and the group platforms are a strong base. The bottlenecks are customer data spread across independent dealerships, no AI roles in Switzerland and a risk-averse culture with strong brand protection.</p>
+                <div class="pz-readiness" aria-label="AI readiness by dimension">
+                    <div><span>Strategy</span><i class="pz-lv pz-lv--part">Partly ready</i></div>
+                    <div><span>Data</span><i class="pz-lv pz-lv--part">Partly ready</i></div>
+                    <div><span>Infrastructure</span><i class="pz-lv pz-lv--ok">Ready via group</i></div>
+                    <div><span>Processes</span><i class="pz-lv">Gap</i></div>
+                    <div><span>Structure</span><i class="pz-lv">Gap</i></div>
+                    <div><span>Culture</span><i class="pz-lv">Gap</i></div>
+                    <div><span>Skills</span><i class="pz-lv">Gap</i></div>
+                </div>
+                <p class="cs-intro-text">The most important stakeholder sits outside the company: the managers of the Porsche Zentren decide on customer data, investment and what the sales staff actually use. A risk and ethics check against Swiss data protection law, GDPR and the EU AI Act ended in eight no-gos, among them:</p>
+                <ul class="pz-list">
+                    <li>No AI dialogue or AI voice without labelling it as AI.</li>
+                    <li>No customer profile without consent, and no sharing with dealerships or partners without a legal basis.</li>
+                    <li>No AI decisions on credit, leasing or staff.</li>
+                    <li>No AI triage of emergency calls: after an accident, the AI suggests calling emergency services and does not decide.</li>
+                </ul>
+            </section>
+
+            <!-- Ideation -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>42 ideas along the customer journey</h2>
+                </div>
+                <p class="cs-intro-text">We collected ideas from the customer lifecycle, not from the technology. For each of six phases we mapped the process steps, the pain points of customers and sales staff, and the waste: waiting, repeated input and breaks between online and the dealership. The biggest waste sits at the hand-offs.</p>
+                <ol class="pz-journey">
+                    <li><b>Awareness</b><span>External AI assistants may get Porsche facts wrong.</span></li>
+                    <li class="is-case"><b>Interest</b><span>Open questions, range anxiety, requests outside opening hours.</span><em>Case 1</em></li>
+                    <li class="is-case"><b>Purchase</b><span>Customers repeat themselves; advisers search scattered documents.</span><em>Case 2</em></li>
+                    <li><b>Handover</b><span>Unclear delivery status, features not understood.</span></li>
+                    <li class="is-case"><b>Ownership</b><span>After a breakdown, the driver coordinates everything alone.</span><em>Case 3</em></li>
+                    <li><b>Repurchase</b><span>The right moment is missed.</span></li>
+                </ol>
+                <p class="cs-intro-text">Knock-out criteria removed ideas where AI adds nothing over a rule or a form. The most useful tool was a premium filter: it dropped ideas that push volume and pressure, such as ranking leads by purchase probability or chasing people who abandon the configurator. Merging related ideas left a backlog of 15 use cases.</p>
+                <ol class="pz-funnel" aria-label="From 42 ideas to 3 use cases">
+                    <li><i style="width:100%">42</i><span>raw ideas</span></li>
+                    <li><i style="width:93%">39</i><span>after knock-out criteria</span></li>
+                    <li><i style="width:81%">34</i><span>after the premium filter</span></li>
+                    <li><i style="width:36%">15</i><span>use cases in the backlog</span></li>
+                    <li><i style="width:17%">7</i><span>described on an AI canvas</span></li>
+                    <li><i style="width:7%">3</i><span>worked out in detail</span></li>
+                </ol>
+            </section>
+
+            <!-- Scoring -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Scoring and benchmarks</h2>
+                </div>
+                <p class="cs-intro-text">Each of the four team members scored every use case alone on a digital scoring sheet. The median of the four scores is the final value, so no single opinion can tip a ranking. Our individual scores were on average 4.9 points apart per question, and one of us scored about three points stricter than the rest. A robustness check showed the ranking holds even with equal weights.</p>
+                <ol class="pz-weights">
+                    <li><span>Value incl. premium fit</span><i style="width:100%">35%</i></li>
+                    <li><span>Feasibility</span><i style="width:57%">20%</i></li>
+                    <li><span>Economic impact</span><i style="width:57%">20%</i></li>
+                    <li><span>Ethics, compliance and risk</span><i style="width:43%">15%</i></li>
+                    <li><span>Sustainability</span><i style="width:29%">10%</i></li>
+                </ol>
+                <p class="cs-intro-text">No competitor in the Swiss dealer process had documented AI, so we benchmarked across industries: one model per use case, checked for what transfers and what does not.</p>
+                <div class="pz-bench">
+                    <div><b>Zalando</b><span>Fashion assistant in 25 markets and 20+ languages.</span><em>for Case 1</em></div>
+                    <div><b>Morgan Stanley</b><span>Adviser assistant used by 98% of teams; the debrief saves about 30 minutes per meeting.</span><em>for Case 2</em></div>
+                    <div><b>Allianz</b><span>Seven AI agents handle storm claims; processing time down 80%.</span><em>for Case 3</em></div>
+                </div>
+            </section>
+
+            <!-- Use cases -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Three use cases, one data chain</h2>
+                </div>
+                <p class="cs-intro-text">The three use cases cover the journey from first interest to the moment something goes wrong. They share one idea: AI takes over searching, coordinating and routine work, so people have more time for the personal care customers choose Porsche for. The order follows the data, not the score: Case 1 creates the appointments and consented profiles that Case 2 needs.</p>
+                <div class="pz-cases">
+                    <article>
+                        <p class="pz-case-meta">Case 1 · Interest · Now</p>
+                        <h3>AI model adviser on porsche.ch</h3>
+                        <p>Answers model questions around the clock in German, French, Italian and English, notes what matters to the visitor with consent, and books the appointment at the nearest Porsche Zentrum.</p>
+                        <dl><div><dt>Score</dt><dd>3.38 · rank 4 of 15</dd></div><div><dt>Key metric</dt><dd>Appointments per 1,000 conversations</dd></div></dl>
+                    </article>
+                    <article>
+                        <p class="pz-case-meta">Case 2 · Purchase · Next</p>
+                        <h3>Sales briefing and personal test drive</h3>
+                        <p>Turns the customer's wishes into a two-minute briefing for the adviser, plans the test drive around them, backs answers with sources and drafts the follow-up.</p>
+                        <dl><div><dt>Score</dt><dd>3.73 · rank 2 of 15</dd></div><div><dt>Key metric</dt><dd>Closing rate after the test drive</dd></div></dl>
+                    </article>
+                    <article>
+                        <p class="pz-case-meta">Case 3 · Ownership · Next</p>
+                        <h3>AI Rescue Premium</h3>
+                        <p>One breakdown button: an AI voice checks safety and location, then organises towing and a replacement Porsche at the same time. Status live in the app, sold as a premium package.</p>
+                        <dl><div><dt>Score</dt><dd>3.88 · rank 1 of 15</dd></div><div><dt>Key metric</dt><dd>Time from call to replacement car</dd></div></dl>
+                    </article>
+                </div>
+                <p class="cs-intro-text">For each case we filled in an AI Strategy Canvas: target group, company, products, context, role, brand voice, rules and goal. The voice of the model adviser, for example: precise, confident, enthusiastic about the product and never pushy, like a good Porsche salesperson.</p>
+            </section>
+
+            <!-- Business case -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Business case</h2>
+                </div>
+                <p class="cs-intro-text">The full portfolio needs about CHF 640,000 over three years. Only the first pilot needs approval now. Every figure was either backed by a public source or derived in the document, and each assumption was numbered and tied to the gate that tests it.</p>
+                <ul class="pz-stats">
+                    <li><b>CHF 60–90k</b><span>pilot of Case 1 for one model range</span></li>
+                    <li><b>~9 sales</b><span>a year and Case 1 pays for itself (0.2% of deliveries)</span></li>
+                    <li><b>CHF 86k</b><span>net benefit per year from Case 2, payback in 1.7 to 2.2 years</span></li>
+                    <li><b>8%</b><span>package take-up for Case 3 to break even; at 15% it pays back in 1.8 years</span></li>
+                </ul>
+                <p class="cs-intro-text">Case 3 changes the logic of the portfolio: through the package, AI turns from a cost into a source of revenue. A sensitivity check covers the pessimistic case, for example half the planned benefit from Case 2.</p>
+            </section>
+
+            <!-- Roadmap -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>Roadmap with six gates</h2>
+                </div>
+                <p class="cs-intro-text">Only "Now" is planned in detail. Everything after it starts once its gate is passed, and each gate confirms or rejects named assumptions.</p>
+                <ol class="pz-road">
+                    <li><b>Now · months 0–6</b><p>Customer interviews and process checks in two dealerships. Pilot of the model adviser for one model range.</p><span class="pz-gates">G1 customer voice · G2 process and data · G3 pilot Case 1: at least 95% correct answers</span></li>
+                    <li><b>Next · months 6–18</b><p>Model adviser for all models and languages. Sales briefing as a demonstrator, then in operation. From month 9, contracts and partners for AI Rescue Premium; pilot in three dealerships from month 15.</p><span class="pz-gates">G4 demonstrator Case 2 · G5 partners and contracts</span></li>
+                    <li><b>Later · after 18 months</b><p>Rollout across the network, the second wave of use cases led by AI training for sales and service, and AI readiness level 2.</p><span class="pz-gates">G6 pilot passed, at least 8% package take-up</span></li>
+                </ol>
+                <div class="sh-callout">
+                    <p><strong>What we asked of the board.</strong> Approve the pilot of Case 1 (CHF 60,000 to 90,000). Name a business owner for each of the three cases. Start talks with the dealerships on consent, a data agreement and how they share in the benefit.</p>
+                </div>
+            </section>
+
+            <!-- Learnings -->
+            <section class="cs-section">
+                <div class="cs-section-header">
+                    <span class="cs-section-line"></span>
+                    <h2>What I learned</h2>
+                </div>
+                <p class="cs-intro-text">The same team invented the ideas and scored them, which favours a too positive view. Independent scores with a median, a reason for every score, an assumption register and sensitivity checks kept that in check. Interviews with customers and dealerships would replace most assumptions, so next time I would plan them first.</p>
+                <p class="cs-intro-text">Even with the same scale anchors, our scores were far apart. Calibrating on one sample use case before scoring would narrow that. And AI tools sped up research, drafts and calculations, but every number still needed a source and a second check by the team.</p>
+                <div class="sh-callout sh-callout--coral">
+                    <p><strong>How I use this with clients.</strong> The same five phases are the backbone of my <a href="ai-business-strategy.html">AI strategy service</a>: scope, analysis, ideation, evaluation and a strategy with business case and gated roadmap.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- More work and contact -->
+    <div class="case-study-outro">
+        <div class="container">
+            <nav class="project-pagination" aria-label="Project navigation">
+                <a class="project-link project-link--prev" href="smg-ai.html" rel="prev">
+                    <span class="project-link-arrow" aria-hidden="true">←</span>
+                    <span class="project-link-copy"><span class="project-link-label">Previous project</span><span class="project-link-title">SMG AI Features</span></span>
+                </a>
+                <a href="projects.html" class="all-projects-link">All case studies</a>
+                <a class="project-link project-link--next" href="cortex.html" rel="next">
+                    <span class="project-link-copy"><span class="project-link-label">Next project</span><span class="project-link-title">Cortex</span></span>
+                    <span class="project-link-arrow" aria-hidden="true">→</span>
+                </a>
+            </nav>
+        </div>
+        <section class="case-study-contact" id="contact" aria-label="Contact" tabindex="-1">
+            <a class="case-study-email-button" href="mailto:info@louishenrich.com?subject=Hey%20Louis!">Get in touch with me</a>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <ul class="footer-links"><li><a href="/pages/ai-consultant-zurich.html">AI consultant in Zurich</a></li><li><a href="/pages/ai-expert-zurich.html">AI expert in Zurich</a></li><li><a href="/pages/ai-business-strategy.html">AI strategy consulting</a></li><li><a href="/pages/ai-product-leadership.html">AI product leadership</a></li><li><a href="/pages/ai-business-specialist.html">AI Business Specialist</a></li><li><a href="/pages/ai-leadership-coaching.html">AI leadership coaching</a></li></ul>
+            <img width="100" height="92" loading="lazy" decoding="async" src="../images/footer-heart.png" alt="" class="footer-heart">
+            <p>&copy; Louis Henrich 2026</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js?v=4"></script>
+</body>
+</html>
