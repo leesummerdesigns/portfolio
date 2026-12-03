@@ -65,6 +65,7 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 ## Case studies
 
 - [AI features at Swiss Marketplace Group](https://louishenrich.com/pages/smg-ai.html): listing description generator with 90% adoption, Picture to Listing on Ricardo, hackathon-winning listing robot
+- [AI strategy for Porsche Schweiz](https://louishenrich.com/pages/porsche-ai-strategy.html): study project presented to Porsche Schweiz; 42 ideas along the customer journey narrowed to three AI use cases with business case and a roadmap with six gates
 - [Cortex](https://louishenrich.com/pages/cortex.html): open-source AI memory app for macOS
 - [The Social Hub](https://louishenrich.com/pages/socialhub.html): live community platform built completely with AI
 - [BloodLog](https://louishenrich.com/pages/bloodlog.html): live iOS app with AI-assisted explanations

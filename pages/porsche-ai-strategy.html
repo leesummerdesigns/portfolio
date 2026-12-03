@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Primary SEO -->
+    <title>AI Strategy for Porsche Schweiz: Case Study | Louis Henrich</title>
+    <meta name="description" content="Case study: an AI strategy for Porsche Schweiz, from 42 ideas along the customer journey to three use cases, a business case and a roadmap with six gates. Study project presented to Porsche Schweiz.">
+    <meta name="author" content="Louis Henrich">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <link rel="alternate" hreflang="en" href="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <link rel="alternate" hreflang="de-CH" href="https://louishenrich.com/pages/de/porsche-ki-strategie.html">
+    <link rel="alternate" hreflang="x-default" href="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://louishenrich.com/pages/porsche-ai-strategy.html">
+    <meta property="og:title" content="AI Strategy for Porsche Schweiz">
+    <meta property="og:description" content="From 42 ideas to three AI use cases, a business case and a roadmap with gates. A study project presented to Porsche Schweiz.">
+    <meta property="og:image" content="https://louishenrich.com/images/strategy-hero.jpg">
+    <meta property="og:site_name" content="Louis Henrich">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Strategy for Porsche Schweiz">
+    <meta name="twitter:description" content="From 42 ideas to three AI use cases, a business case and a roadmap with gates. A study project presented to Porsche Schweiz.">
+    <meta name="twitter:image" content="https://louishenrich.com/images/strategy-hero.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "AI Strategy for Porsche Schweiz, Case Study",
+      "description": "Study project: an AI strategy for Porsche Schweiz AG with internal analysis, AI readiness canvas, 42 ideas along the customer journey, weighted scoring on eleven questions per use case, three detailed use cases, business case and a Now-Next-Later roadmap with six gates.",
+      "url": "https://louishenrich.com/pages/porsche-ai-strategy.html",
+      "image": "https://louishenrich.com/images/strategy-hero.jpg",
+      "author": {
+        "@id": "https://louishenrich.com/#louis-henrich"
+      },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "about": [
+        "AI Strategy",
+        "AI Use Cases",
+        "Customer Journey",
+        "Business Case",
+        "AI Roadmap",
+        "EU AI Act",
+        "Automotive"
+      ]
+    }
+    </script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CJV18QFG6"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-8CJV18QFG6');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@200;300;400;500;600;700&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@200;300;400;500;600;700&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@200;300;400;500;600;700&family=Inconsolata:wght@400;700&family=Lato:wght@300;400;700&family=Roboto+Condensed:wght@400;700&display=swap"></noscript>
+    <link rel="stylesheet" href="../css/style.css?v=29">
+    <link rel="stylesheet" href="../css/product-case-studies.css?v=1">
+    <link rel="stylesheet" href="../css/theme.css?v=3">
+    <link rel="stylesheet" href="../css/lang-switch.css?v=2">
+    <link rel="stylesheet" href="../css/case-study-footer.css?v=2">
+    <link rel="icon" type="image/png" href="../images/favico_lh.png">
+    <style>
+        /* Porsche AI strategy case study, styled after the pitch deck */
+        .pz { --pz-red:#d5001c; --pz-ink:#0e0e12; --pz-mute:#6b6d70; --pz-line:#d8d8db; --pz-soft:#eeeff2; font-family:'Manrope', 'Helvetica Neue', Arial, sans-serif; color:var(--pz-ink); padding-top:0; }
+        .pz .container { max-width:1200px; }
+        .pz-dark { background:var(--pz-ink); color:#fff; }
+        .pz-kicker { display:flex; align-items:center; gap:12px; margin:0 0 14px; font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--pz-mute); }
+        .pz-kicker::before { content:''; width:22px; height:2px; background:var(--pz-red); flex:none; }
+        .pz-dark .pz-kicker { color:#b5b6ba; }
+        .pz-h1 { font-family:inherit; font-weight:500; font-size:clamp(38px,5.4vw,68px); line-height:1.04; letter-spacing:-.02em; margin:0 0 18px; max-width:14ch; color:#fff; }
+        .pz-h2 { font-family:inherit; font-weight:500; font-size:clamp(26px,3vw,36px); line-height:1.18; letter-spacing:-.01em; margin:0 0 28px; max-width:30ch; color:inherit; }
+        .pz-dark .pz-h2 { color:#fff; }
+        .pz-text { font-size:17px; line-height:1.7; max-width:760px; margin:28px 0 0; }
+        .pz-label { font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--pz-mute); margin:0 0 14px; }
+        .pz-band { padding:88px 0; border-top:1px solid var(--pz-line); }
+        .pz-band.pz-dark, .pz-hero + .pz-band { border-top:0; }
+        /* hero */
+        .pz-hero { padding:150px 0 88px; }
+        .pz-hero-sub { font-size:19px; color:#d5d6d9; margin:0 0 30px; }
+        .pz-hero-lead { font-size:18px; line-height:1.65; color:#e6e6e8; max-width:720px; margin:0 0 48px; }
+        .pz-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; margin:0; border-top:1px solid #3a3b40; padding-top:24px; }
+        .pz-facts dt { font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#8d8e93; margin-bottom:8px; }
+        .pz-facts dd { margin:0; font-size:14px; line-height:1.6; color:#e6e6e8; }
+        .pz-facts a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
+        @media (max-width:900px){ .pz-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        /* stats with dot line */
+        .pz-dots { list-style:none; padding:0; margin:48px 0 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; background:linear-gradient(var(--pz-ink),var(--pz-ink)) 0 70px/100% 2px no-repeat; }
+        .pz-dots li { position:relative; display:flex; flex-direction:column; gap:6px; padding-right:20px; }
+        .pz-dots li::before { content:''; position:absolute; top:65px; left:0; width:12px; height:12px; border-radius:50%; background:var(--pz-ink); }
+        .pz-dots li.is-red::before { background:var(--pz-red); }
+        .pz-dots b { height:56px; display:flex; align-items:flex-end; margin-bottom:28px; font-weight:300; font-size:48px; line-height:1; letter-spacing:-.02em; }
+        .pz-dots small, .pz-figures small, .pz-kpis small, .pz-weights small { font-size:13px; font-weight:400; letter-spacing:0; margin-left:6px; color:var(--pz-mute); }
+        .pz-dots strong { font-size:15px; font-weight:600; }
+        .pz-dots span { font-size:13px; line-height:1.5; color:var(--pz-mute); }
+        @media (max-width:900px){ .pz-dots { grid-template-columns:repeat(2,minmax(0,1fr)); background:none; row-gap:32px; } .pz-dots li { border-top:2px solid var(--pz-ink); padding-top:18px; } .pz-dots li::before { top:-7px; } .pz-dots b { order:0; height:auto; margin-bottom:8px; } }
+        /* figures */
+        .pz-figures { list-style:none; padding:0; margin:40px 0 0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; }
+        .pz-figures--3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+        .pz-figures li { border-top:1px solid var(--pz-line); padding-top:16px; display:flex; flex-direction:column; }
+        .pz-figures b, .pz-kpis b { font-weight:300; font-size:40px; line-height:1; letter-spacing:-.02em; margin:0 0 8px; }
+        .pz-figures span { font-size:14px; line-height:1.5; color:var(--pz-mute); }
+        @media (max-width:900px){ .pz-figures, .pz-figures--3 { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        .pz-quote { margin:44px 0 0; padding:4px 0 4px 22px; border-left:3px solid var(--pz-red); font-size:22px; line-height:1.45; font-weight:500; max-width:820px; }
+        .pz-quote--link { font-size:18px; font-weight:400; }
+        .pz-quote a { color:inherit; text-decoration:underline; text-decoration-color:var(--pz-red); text-underline-offset:4px; }
+        /* readiness */
+        .pz-ready { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:8px; margin-top:36px; }
+        .pz-ready div { background:var(--pz-soft); padding:16px 14px; display:flex; flex-direction:column; gap:10px; }
+        .pz-ready span { font-size:14px; font-weight:600; }
+        .pz-ready i { font-style:normal; font-size:12px; padding:4px 8px; align-self:flex-start; border:1px solid #a9abaf; color:var(--pz-mute); }
+        .pz-ready i.part { border-color:var(--pz-ink); color:var(--pz-ink); }
+        .pz-ready i.ok { background:var(--pz-ink); border-color:var(--pz-ink); color:#fff; }
+        @media (max-width:900px){ .pz-ready { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        /* funnel */
+        .pz-funnel { margin:24px 0 0; }
+        .pz-funnel svg { width:100%; height:auto; display:block; }
+        .pz-fn-lines line { stroke:#c9cacd; stroke-width:1; }
+        .pz-fn-big { font-size:56px; font-weight:300; fill:#fff; font-family:inherit; }
+        .pz-fn-n { font-size:22px; font-weight:400; fill:var(--pz-ink); font-family:inherit; }
+        .pz-fn-red { font-size:96px; font-weight:300; fill:var(--pz-red); font-family:inherit; }
+        .pz-fn-l { font-size:13px; fill:var(--pz-mute); font-family:inherit; }
+        .pz-fn-b { font-weight:700; fill:var(--pz-ink); }
+        .pz-fn-labels { position:relative; height:20px; margin-top:6px; }
+        .pz-fn-labels span { position:absolute; top:0; font-size:13px; color:var(--pz-mute); white-space:nowrap; }
+        .pz-fn-labels span.c { transform:translateX(-50%); }
+        .pz-fn-labels span.b { font-weight:700; color:var(--pz-ink); }
+        @media (max-width:700px){ .pz-fn-labels span { font-size:10px; } .pz-fn-labels span.c:nth-child(3), .pz-fn-labels span.c:nth-child(5) { display:none; } }
+        .pz-scatter { position:relative; }
+        .pz-sc-l { position:absolute; font-size:12px; color:var(--pz-mute); }
+        /* matrix */
+        .pz-matrix { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:56px; align-items:center; margin-top:12px; }
+        .pz-scatter { margin:0; }
+        .pz-scatter svg { width:100%; height:auto; display:block; font-family:'Manrope', Arial, sans-serif; }
+        .pz-scatter .qw { fill:var(--pz-soft); }
+        .pz-scatter .ax { stroke:var(--pz-ink); stroke-width:1.2; }
+        .pz-scatter .th { stroke:#9a9ca0; stroke-width:1; stroke-dasharray:3 4; }
+        .pz-scatter .lg { font-size:12px; fill:var(--pz-mute); }
+        .pz-scatter .tk { font-size:12px; fill:var(--pz-mute); }
+        .pz-scatter .lb { font-size:13px; font-weight:700; fill:var(--pz-ink); }
+        .pz-scatter .r { fill:var(--pz-red); }
+        .pz-scatter .k { fill:var(--pz-ink); }
+        .pz-scatter .g { fill:#8d8f93; }
+        .pz-scatter figcaption { font-size:12px; color:var(--pz-mute); margin-top:8px; }
+        .pz-weights { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; }
+        .pz-weights li { display:grid; grid-template-columns:72px 110px minmax(0,1fr); gap:14px; align-items:center; padding:12px 0; border-bottom:1px solid var(--pz-line); }
+        .pz-weights b { font-weight:300; font-size:24px; }
+        .pz-weights i { display:block; height:10px; background:repeating-linear-gradient(90deg, var(--pz-ink) 0 3px, #3c3d42 3px 4px); }
+        .pz-weights li.is-red i { background:repeating-linear-gradient(90deg, var(--pz-red) 0 3px, #a40016 3px 4px); }
+        .pz-weights span { font-size:14px; }
+        @media (max-width:900px){ .pz-matrix { grid-template-columns:minmax(0,1fr); gap:32px; } }
+        /* lifecycle */
+        .pz-cycle { display:grid; grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr); gap:40px; align-items:center; margin-top:16px; }
+        .pz-cycle-col { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:26px; }
+        .pz-cycle-col li { display:flex; flex-direction:column; gap:8px; }
+        .pz-cycle-col b { display:block; font-size:14px; font-weight:600; background:var(--pz-soft); padding:8px 16px; border-radius:20px; }
+        .pz-cycle-col li.is-case b { background:var(--pz-red); color:#fff; }
+        .pz-cycle-col span { font-size:13px; line-height:1.5; color:var(--pz-mute); padding-left:16px; }
+        .pz-cycle-col strong { display:block; color:var(--pz-ink); font-weight:700; }
+        .pz-cycle-core { width:220px; height:220px; border-radius:50%; border:2px solid var(--pz-ink); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:6px; position:relative; }
+        .pz-cycle-core::after { content:''; position:absolute; inset:-14px; border-radius:50%; border:1px dashed #a9abaf; }
+        .pz-cycle-core b { font-size:20px; font-weight:600; }
+        .pz-cycle-core span { font-size:13px; color:var(--pz-mute); max-width:130px; }
+        @media (max-width:900px){ .pz-cycle { grid-template-columns:minmax(0,1fr); } .pz-cycle-core { margin:0 auto; order:-1; } }
+        /* cases */
+        .pz-cases { padding:40px 0; }
+        .pz-case { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:56px; padding:72px 0; border-bottom:1px solid #2c2d31; }
+        .pz-case:last-child { border-bottom:0; }
+        .pz-case-no { font-size:clamp(120px,16vw,220px); font-weight:200; line-height:.85; letter-spacing:-.04em; color:transparent; -webkit-text-stroke:1px #5a5b60; }
+        .pz-case h3 { font-family:inherit; font-weight:500; font-size:32px; line-height:1.15; margin:0 0 10px; color:#fff; }
+        .pz-case-sub { color:#c9cacd; font-size:16px; margin:0 0 26px; }
+        .pz-steps { list-style:none; padding:0; margin:0 0 40px; counter-reset:st; }
+        .pz-steps li { counter-increment:st; display:grid; grid-template-columns:44px minmax(0,1fr); padding:11px 0; border-top:1px solid #2f3035; font-size:15px; line-height:1.5; color:#e6e6e8; }
+        .pz-steps li::before { content:counter(st, decimal-leading-zero); color:#8d8e93; font-size:13px; padding-top:2px; }
+        .pz-steps li:last-child { border-bottom:1px solid #2f3035; }
+        .pz-kpis { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+        .pz-kpis li { display:flex; flex-direction:column; }
+        .pz-kpis b { margin:0 0 6px; font-size:40px; color:#fff; }
+        .pz-kpis small { color:#a9abaf; }
+        .pz-kpis span { font-size:13px; color:#a9abaf; line-height:1.4; }
+        @media (max-width:900px){ .pz-case { grid-template-columns:minmax(0,1fr); gap:12px; padding:56px 0; } .pz-case-no { font-size:96px; } }
+        /* gantt */
+        .pz-gantt { margin-top:16px; }
+        .pz-g-head, .pz-g-row { display:grid; grid-template-columns:170px minmax(0,1fr); gap:20px; align-items:center; }
+        .pz-g-head { border-bottom:2px solid var(--pz-ink); padding-bottom:8px; }
+        .pz-g-row { padding:16px 0; border-bottom:1px solid var(--pz-line); }
+        .pz-g-row > span { font-size:12px; color:var(--pz-mute); line-height:1.4; }
+        .pz-g-row > span b { display:block; font-size:15px; color:var(--pz-ink); font-weight:600; }
+        .pz-g-track { position:relative; height:46px; }
+        .pz-g-head .pz-g-track { height:22px; }
+        .pz-g-head em { position:absolute; top:0; font-style:normal; font-size:12px; font-weight:600; border-left:1px solid var(--pz-ink); padding-left:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+        .pz-g-track i { position:absolute; top:0; height:40px; padding:0 4px; font-style:normal; font-size:12px; line-height:1.3; color:var(--pz-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; box-sizing:border-box; }
+        .pz-g-track i::before { content:''; position:absolute; left:2px; right:2px; bottom:4px; height:12px; border-radius:6px; }
+        .pz-g-track i.prep::before, .pz-g-legend .prep { background:#9a9ca0; }
+        .pz-g-track i.test::before, .pz-g-legend .test { background:var(--pz-red); }
+        .pz-g-track i.run::before, .pz-g-legend .run { background:var(--pz-ink); }
+        .pz-g-gates .pz-g-track { height:86px; border-top:2px solid var(--pz-ink); margin-top:10px; }
+        .pz-g-gates s { position:absolute; top:-8px; transform:translateX(-50%); text-decoration:none; font-size:11px; line-height:1.35; color:var(--pz-mute); text-align:center; width:100px; padding-top:18px; }
+        .pz-g-gates s::before { content:''; position:absolute; top:0; left:50%; width:12px; height:12px; background:var(--pz-ink); transform:translateX(-50%) rotate(45deg); }
+        .pz-g-gates s:last-child { transform:translateX(-100%); text-align:right; }
+        .pz-g-gates s:last-child::before { left:auto; right:-6px; transform:rotate(45deg); }
+        .pz-g-gates s b { display:block; color:var(--pz-ink); font-size:12px; }
+        .pz-g-legend { display:flex; flex-wrap:wrap; align-items:center; gap:8px 20px; font-size:12px; color:var(--pz-mute); margin:18px 0 0; }
+        .pz-g-legend span { display:inline-block; width:26px; height:8px; border-radius:4px; margin-right:-12px; }
+        @media (max-width:800px){ .pz-g-head, .pz-g-row { grid-template-columns:minmax(0,1fr); gap:8px; } .pz-g-head > span { display:none; } .pz-g-head em { font-size:10px; } .pz-g-track i { font-size:0; } .pz-g-gates .pz-g-track { height:40px; } .pz-g-gates s { width:auto; font-size:0; } .pz-g-gates s b { font-size:11px; } .pz-g-gates s:not(:last-child) b { white-space:nowrap; } }
+        /* risks */
+        .pz-risks { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:12px; }
+        .pz-risks div { background:var(--pz-soft); padding:20px 22px; display:flex; flex-direction:column; gap:6px; }
+        .pz-risks p { margin:0 0 4px; font-size:12px; color:var(--pz-mute); }
+        .pz-risks b { font-size:18px; font-weight:600; }
+        .pz-risks span { font-size:14px; color:var(--pz-mute); }
+        .pz-nogos { list-style:none; padding:0; margin:28px 0 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:48px; }
+        .pz-nogos li { display:flex; align-items:center; gap:14px; padding:14px 0; border-bottom:1px solid var(--pz-line); font-size:16px; }
+        .pz-nogos li::before { content:''; width:18px; height:2px; background:var(--pz-red); flex:none; }
+        .pz-note { font-size:13px; color:var(--pz-mute); margin:24px 0 0; }
+        @media (max-width:800px){ .pz-risks, .pz-nogos { grid-template-columns:minmax(0,1fr); } }
+        /* recommendation */
+        .pz-reco { list-style:none; padding:0; margin:12px 0 56px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+        .pz-reco li { background:#1b1c21; padding:24px; display:flex; flex-direction:column; gap:4px; position:relative; }
+        .pz-reco b { font-size:40px; font-weight:200; color:#fff; margin-bottom:12px; }
+        .pz-reco p { margin:0; font-size:12px; color:#8d8e93; }
+        .pz-reco strong { font-size:20px; font-weight:600; color:#fff; }
+        .pz-reco span { font-size:14px; color:#c9cacd; }
+        .pz-reco em { font-style:normal; font-size:12px; font-weight:600; align-self:flex-start; margin-top:14px; padding:4px 10px; border:1px solid #5a5b60; color:#e6e6e8; }
+        .pz-reco em.is-light { background:#fff; color:var(--pz-ink); border-color:#fff; }
+        .pz-dark .pz-label { color:#8d8e93; }
+        .pz-decide { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+        .pz-decide li { border:1px solid #3a3b40; padding:18px 22px 18px 60px; position:relative; display:flex; flex-direction:column; gap:4px; }
+        .pz-decide li::before { content:'✓'; position:absolute; left:18px; top:50%; transform:translateY(-50%); width:28px; height:28px; border-radius:50%; background:#fff; color:var(--pz-ink); font-size:14px; display:flex; align-items:center; justify-content:center; }
+        .pz-decide strong { font-size:17px; font-weight:600; color:#fff; }
+        .pz-decide span { font-size:13px; color:#a9abaf; }
+        @media (max-width:900px){ .pz-reco, .pz-decide { grid-template-columns:minmax(0,1fr); } }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <span class="logo-text">Louis Henrich</span>
+                <span class="logo-line"></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <span class="nav-highlight"></span>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Case Studies</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <details class="lang-switch"><summary class="lang-switch-toggle" aria-label="Language: English. Change language" title="Language: English. Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.4 2.55 3.6 5.63 3.6 9.25s-1.2 6.7-3.6 9.25c-2.4-2.55-3.6-5.63-3.6-9.25s1.2-6.7 3.6-9.25z"/></svg></summary><ul class="lang-switch-menu"><li><a href="/pages/porsche-ai-strategy.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></li><li><a href="/pages/de/porsche-ki-strategie.html" hreflang="de" lang="de" title="Deutsch">DE</a></li></ul></details>
+        </div>
+    </nav>
+
+    <!-- Case Study Content -->
+    <main class="case-study-page pz">
+        <header class="pz-hero pz-dark">
+            <div class="container">
+                <p class="pz-kicker">Case study · AI strategy</p>
+                <h1 class="pz-h1">AI strategy along the customer journey</h1>
+                <p class="pz-hero-sub">Porsche Schweiz AG</p>
+                <p class="pz-hero-lead">Porsche Schweiz imports the cars, runs the brand and supports 14 Porsche Zentren, but the dealerships own the customer relationship. The question I set out to answer: where can AI make the premium experience measurably better without pushing volume over quality?</p>
+                <dl class="pz-facts">
+                    <div><dt>Role</dt><dd>Concept, analysis, scoring, business case, documentation and the pitch.</dd></div>
+                    <div><dt>Context</dt><dd>Practice project in the <a href="ai-business-specialist.html">AI Business Specialist</a> programme, for Porsche Schweiz AG.</dd></div>
+                    <div><dt>Data</dt><dd>No access to internal data. Every internal figure is an assumption, derived in the documentation.</dd></div>
+                    <div><dt>Delivered</dt><dd>Strategy document and decision pitch, presented to Porsche Schweiz in 2026.</dd></div>
+                </dl>
+            </div>
+        </header>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">What I did</p>
+                <h2 class="pz-h2">I analysed Porsche Schweiz and placed AI opportunities along the customer lifecycle</h2>
+                <ol class="pz-dots">
+                    <li><b>1<small>/3</small></b><strong>AI readiness</strong><span>First pilots, no broad use yet</span></li>
+                    <li><b>8<small>no-gos</small></b><strong>Risks and legal limits</strong><span>Swiss and EU data protection law</span></li>
+                    <li><b>42<small>ideas</small></b><strong>Customer pain points</strong><span>Along the customer lifecycle</span></li>
+                    <li><b>3<small>models</small></b><strong>Benchmarking</strong><span>Zalando, Morgan Stanley, Allianz</span></li>
+                    <li class="is-red"><b>15<small>use cases</small></b><strong>Scoring matrix</strong><span>Five weighted criteria</span></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Starting point</p>
+                <h2 class="pz-h2">A lean importer in a group under cost pressure</h2>
+                <p class="pz-text">The Porsche AG follows "value over volume": price discipline and a better product mix instead of more units. AI arrives through the group, with Microsoft Copilot and a new AI centre of excellence built with Tata Consultancy Services. A national AI strategy for Switzerland did not exist.</p>
+                <ul class="pz-figures" aria-label="Porsche Schweiz in numbers">
+                    <li><b>~60</b><span>employees at the importer in Rotkreuz</span></li>
+                    <li><b>14 + 5</b><span>Porsche Zentren and Service Zentren</span></li>
+                    <li><b>4,140</b><span>cars delivered in 2025</span></li>
+                    <li><b>46<small>%</small></b><span>of them electrified</span></li>
+                </ul>
+                <p class="pz-quote">Where can AI make the premium experience measurably better, without pushing volume over quality?</p>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Analysis</p>
+                <h2 class="pz-h2">AI readiness at level 1 of 3</h2>
+                <p class="pz-text">I analysed strategy, processes, structure, culture, people, data and resources. Product data, vehicle data and the group platforms are a strong base. The bottlenecks are customer data spread across independent dealerships, no AI roles in Switzerland and a risk-averse culture with strong brand protection. The most important stakeholder sits outside the company: the managers of the Porsche Zentren decide on customer data, investment and what sales staff actually use.</p>
+                <div class="pz-ready" aria-label="AI readiness by dimension">
+                    <div><span>Strategy</span><i class="part">Partly ready</i></div>
+                    <div><span>Data</span><i class="part">Partly ready</i></div>
+                    <div><span>Infrastructure</span><i class="ok">Ready via group</i></div>
+                    <div><span>Processes</span><i>Gap</i></div>
+                    <div><span>Structure</span><i>Gap</i></div>
+                    <div><span>Culture</span><i>Gap</i></div>
+                    <div><span>Skills</span><i>Gap</i></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">From idea pool to selection</p>
+                <h2 class="pz-h2">42 ideas became 3 focus cases</h2>
+                <figure class="pz-funnel" role="img" aria-label="Funnel: 42 raw ideas, 39 after knock-out criteria, 34 after the premium filter, 15 in the backlog, 7 on an AI canvas, 3 focus cases">
+                    <svg viewBox="0 -16 960 236" aria-hidden="true">
+                        <defs><linearGradient id="pzfg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#111"/><stop offset=".55" stop-color="#1a1a1a"/><stop offset="1" stop-color="#d5001c"/></linearGradient></defs>
+                        <g class="pz-fn-lines"><line x1="190" y1="20" x2="190" y2="215"/><line x1="350" y1="20" x2="350" y2="215"/><line x1="520" y1="20" x2="520" y2="215"/><line x1="700" y1="20" x2="700" y2="215"/></g>
+                        <path d="M0,30.0 C95.0,30.0 95.0,35.4 190,35.4 C270.0,35.4 270.0,44.5 350,44.5 C435.0,44.5 435.0,78.9 520,78.9 C610.0,78.9 610.0,93.3 700,93.3 C780.0,93.3 780.0,100.6 860,100.6 L860,119.4 C780.0,119.4 780.0,126.7 700,126.7 C610.0,126.7 610.0,141.1 520,141.1 C435.0,141.1 435.0,175.5 350,175.5 C270.0,175.5 270.0,184.6 190,184.6 C95.0,184.6 95.0,190.0 0,190.0 Z" fill="url(#pzfg)"/>
+                        <line x1="860" y1="110" x2="880" y2="110" stroke="#d5001c" stroke-width="2"/>
+                        <text x="18" y="128" class="pz-fn-big">42</text>
+                        <text x="190" y="14" class="pz-fn-n" text-anchor="middle">39</text>
+                        <text x="350" y="14" class="pz-fn-n" text-anchor="middle">34</text>
+                        <text x="520" y="14" class="pz-fn-n" text-anchor="middle">15</text>
+                        <text x="700" y="14" class="pz-fn-n" text-anchor="middle">7</text>
+                        <text x="920" y="138" class="pz-fn-red" text-anchor="middle">3</text>
+                    </svg>
+                    <div class="pz-fn-labels" aria-hidden="true"><span style="left:0">Raw ideas</span><span style="left:19.8%" class="c">Knock-out</span><span style="left:36.5%" class="c">Premium filter</span><span style="left:54.2%" class="c">Backlog</span><span style="left:72.9%" class="c">AI canvas</span><span style="right:0" class="b">Focus cases</span></div>
+                </figure>
+                <p class="pz-text">I collected ideas from the customer lifecycle, not from the technology: process steps, pain points and waste in each of six phases, plus ideas from benchmarks and the dealer AI market. Knock-out criteria removed ideas where AI adds nothing over a rule or a form. The most useful tool was a premium filter: it dropped ideas that push volume and pressure, such as ranking leads by purchase probability or chasing people who abandon the configurator.</p>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Scoring matrix</p>
+                <h2 class="pz-h2">15 use cases scored, three lead and fit the journey</h2>
+                <div class="pz-matrix">
+                    <figure class="pz-scatter" role="img" aria-label="Portfolio of 15 use cases by impact and feasibility. Case 3, Case 2, UC-04 and Case 1 are in the quick-win area above 3.0 on both axes.">
+                        <svg viewBox="0 0 560 340" aria-hidden="true">
+                            <rect x="290" y="30" width="240" height="162" class="qw"/>
+                            
+                            <line x1="50" y1="300" x2="530" y2="300" class="ax"/><line x1="50" y1="30" x2="50" y2="300" class="ax"/>
+                            <line x1="290" y1="30" x2="290" y2="300" class="th"/><line x1="50" y1="192" x2="530" y2="192" class="th"/>
+                            
+                            <text x="50" y="322" class="tk" text-anchor="middle">2</text><text x="290" y="322" class="tk" text-anchor="middle">3</text><text x="530" y="322" class="tk" text-anchor="middle">4</text>
+                            <text x="40" y="196" class="tk" text-anchor="end">3</text><text x="40" y="88" class="tk" text-anchor="end">4</text>
+                            <circle cx="393" cy="71" r="7" class="r"/><text x="405" y="76" class="lb">Case 3</text>
+<circle cx="384" cy="95" r="7" class="r"/><text x="396" y="100" class="lb">Case 2</text>
+<circle cx="340" cy="99" r="5" class="k"/><text x="328" y="104" class="lg" text-anchor="end">UC-04</text>
+<circle cx="333" cy="138" r="7" class="r"/><text x="345" y="143" class="lb">Case 1</text>
+<circle cx="283" cy="183" r="3.5" class="g"><title>UC-09</title></circle>
+<circle cx="187" cy="180" r="3.5" class="g"><title>UC-10</title></circle>
+<circle cx="187" cy="191" r="3.5" class="g"><title>UC-11</title></circle>
+<circle cx="427" cy="252" r="3.5" class="g"><title>UC-05</title></circle>
+<circle cx="280" cy="219" r="3.5" class="g"><title>UC-14</title></circle>
+<circle cx="180" cy="202" r="3.5" class="g"><title>UC-08</title></circle>
+<circle cx="223" cy="223" r="3.5" class="g"><title>UC-07</title></circle>
+<circle cx="204" cy="242" r="3.5" class="g"><title>UC-15</title></circle>
+<circle cx="67" cy="225" r="3.5" class="g"><title>UC-13</title></circle>
+<circle cx="220" cy="282" r="3.5" class="g"><title>UC-06</title></circle>
+<circle cx="180" cy="273" r="3.5" class="g"><title>UC-12</title></circle>
+                        </svg>
+                        <span class="pz-sc-l" style="left:10.4%;top:6%" aria-hidden="true">↑ Impact</span><span class="pz-sc-l" style="right:6%;top:9%" aria-hidden="true">Quick wins</span><span class="pz-sc-l" style="right:6%;top:80%" aria-hidden="true">Feasibility →</span>
+                        <figcaption>Weighted score · scale 0–5 · threshold 3.0</figcaption>
+                    </figure>
+                    <div>
+                        <p class="pz-label">Weighting</p>
+                        <ol class="pz-weights">
+                            <li class="is-red"><b>35<small>%</small></b><i style="width:100%"></i><span>Value incl. premium fit</span></li>
+                            <li><b>20<small>%</small></b><i style="width:57%"></i><span>Feasibility</span></li>
+                            <li><b>20<small>%</small></b><i style="width:57%"></i><span>Economic impact</span></li>
+                            <li><b>15<small>%</small></b><i style="width:43%"></i><span>Ethics, compliance</span></li>
+                            <li><b>10<small>%</small></b><i style="width:29%"></i><span>Sustainability</span></li>
+                        </ol>
+                    </div>
+                </div>
+                <p class="pz-text">Each use case was scored on eleven questions with a fixed scoring sheet and fixed scale anchors. The same values feed the first impact/effort ranking and the weighted model, so both rest on one set of numbers. A robustness check showed the order holds even with equal weights. Case 1 ranks fourth, behind AI training for sales staff, but comes first because it creates the customer profile that Case 2 needs.</p>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Along the customer lifecycle</p>
+                <h2 class="pz-h2">One case for each of the three moments that matter</h2>
+                <div class="pz-cycle">
+                    <ul class="pz-cycle-col">
+                        <li><b>6 Repurchase</b><span>Occasion, trade-in, new car</span></li>
+                        <li class="is-case"><b>5 Ownership, service</b><span><strong>Case 3 · AI Rescue Premium</strong> On the road, when the car breaks down</span></li>
+                        <li><b>4 Handover</b><span>Car and features</span></li>
+                    </ul>
+                    <div class="pz-cycle-core"><b>Lifecycle</b><span>from first look to repurchase</span></div>
+                    <ul class="pz-cycle-col">
+                        <li><b>1 Awareness</b><span>Brand, events, AI search</span></li>
+                        <li class="is-case"><b>2 Interest</b><span><strong>Case 1 · AI model adviser</strong> Before the customer enters a Zentrum</span></li>
+                        <li class="is-case"><b>3 Advice, purchase</b><span><strong>Case 2 · Sales briefing</strong> In the conversation and on the test drive</span></li>
+                    </ul>
+                </div>
+                <p class="pz-text">No competitor had documented AI in the Swiss dealer process, so I benchmarked across industries, one model per case: Zalando's fashion assistant for Case 1, Morgan Stanley's adviser assistant and debrief for Case 2, and Allianz's claims agents for Case 3. Morgan Stanley transfers best, because process and compliance logic are almost the same.</p>
+            </div>
+        </section>
+
+        <section class="pz-cases pz-dark">
+            <div class="container">
+                <article class="pz-case">
+                    <div class="pz-case-no">01</div>
+                    <div>
+                        <p class="pz-kicker">Case 1 · Interest</p>
+                        <h3>AI model adviser on porsche.ch</h3>
+                        <p class="pz-case-sub">Advice around the clock, up to the appointment at the Zentrum.</p>
+                        <ol class="pz-steps">
+                            <li>Customer asks online, any time</li>
+                            <li>AI answers from official Porsche data</li>
+                            <li>AI builds a customer profile from the answers, with consent</li>
+                            <li>Appointment booked at the nearest Zentrum</li>
+                            <li>Wishes and profile go to the salesperson, so they come prepared</li>
+                        </ol>
+                        <ul class="pz-kpis"><li><b>60–90<small>k CHF</small></b><span>pilot, one model range</span></li><li><b>≥ 95<small>%</small></b><span>correct answers</span></li><li><b>2<small>month</small></b><span>pilot start</span></li></ul>
+                    </div>
+                </article>
+                <article class="pz-case">
+                    <div class="pz-case-no">02</div>
+                    <div>
+                        <p class="pz-kicker">Case 2 · Advice and purchase</p>
+                        <h3>Sales briefing and personal test drive</h3>
+                        <p class="pz-case-sub">The salesperson knows the wishes before the customer arrives.</p>
+                        <ol class="pz-steps">
+                            <li>Briefing one day before the appointment</li>
+                            <li>Test drive planned around the customer's wishes</li>
+                            <li>Answers backed by sources during the conversation</li>
+                            <li>Summary of the conversation</li>
+                            <li>Draft of the offer or the follow-up message</li>
+                        </ol>
+                        <ul class="pz-kpis"><li><b>35<small>min</small></b><span>less work per appointment</span></li><li><b>86<small>k CHF</small></b><span>net benefit per year</span></li><li><b>6<small>month</small></b><span>demonstrator</span></li></ul>
+                    </div>
+                </article>
+                <article class="pz-case">
+                    <div class="pz-case-no">03</div>
+                    <div>
+                        <p class="pz-kicker">Case 3 · Ownership and service</p>
+                        <h3>AI Rescue Premium</h3>
+                        <p class="pz-case-sub">One button when the car breaks down. The AI organises the rest.</p>
+                        <ol class="pz-steps">
+                            <li>Breakdown button in the car</li>
+                            <li>AI voice checks safety and location</li>
+                            <li>Towing and a replacement Porsche organised at the same time</li>
+                            <li>Customer follows the status live in the My Porsche app</li>
+                        </ol>
+                        <ul class="pz-kpis"><li><b>390<small>CHF</small></b><span>package per year</span></li><li><b>1.8<small>years</small></b><span>payback</span></li><li><b>15<small>month</small></b><span>pilot start</span></li></ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Roadmap and business case</p>
+                <h2 class="pz-h2">Start small, each next step only after a gate</h2>
+                <div class="pz-gantt" role="img" aria-label="Roadmap over 18 months: Case 1 vendor choice, pilot for one model range, then expansion. Case 2 question collection, demo test, pilot in 3 Zentren then all 14. Case 3 package and partners, then pilot in 3 Zentren. Gates G3 month 6, G4 month 9, G5 month 15, G6 month 18.">
+                    <div class="pz-g-head"><span></span><div class="pz-g-track"><em style="left:0;width:33.3%">Now · months 0–6 · planned</em><em style="left:33.3%;width:66.7%">Next · months 6–18 · only after a gate</em></div></div>
+                    <div class="pz-g-row"><span><b>Case 1</b>AI model adviser</span><div class="pz-g-track"><i class="prep" style="left:0;width:11.1%">Vendor</i><i class="test" style="left:11.1%;width:22.2%">Pilot: 1 model range</i><i class="run" style="left:33.3%;width:66.7%">Expansion: all models, 4 languages</i></div></div>
+                    <div class="pz-g-row"><span><b>Case 2</b>Sales briefing</span><div class="pz-g-track"><i class="prep" style="left:16.7%;width:16.6%">Collect questions</i><i class="test" style="left:33.3%;width:16.7%">Demo test</i><i class="run" style="left:50%;width:50%">Pilot in 3 Zentren, then all 14</i></div></div>
+                    <div class="pz-g-row"><span><b>Case 3</b>AI Rescue Premium</span><div class="pz-g-track"><i class="prep" style="left:50%;width:33.3%">Package, terms, partners</i><i class="test" style="left:83.3%;width:16.7%">Pilot 3 Zentren</i></div></div>
+                    <div class="pz-g-row pz-g-gates"><span><b>Gates</b>Go / no-go checks</span><div class="pz-g-track"><s style="left:33.3%"><b>G3 · month 6</b>95% of answers correct?</s><s style="left:50%"><b>G4 · month 9</b>30 min saved per appointment?</s><s style="left:83.3%"><b>G5 · month 15</b>Partners and data ready?</s><s style="left:100%"><b>G6 · month 18</b>8% buy the package?</s></div></div>
+                    <p class="pz-g-legend"><span class="prep"></span>Preparation <span class="test"></span>Test and pilot <span class="run"></span>Expansion and operation</p>
+                </div>
+                <ul class="pz-figures pz-figures--3">
+                    <li><b>60–90<small>k CHF</small></b><span>requested now, pilot of Case 1</span></li>
+                    <li><b>640<small>k CHF</small></b><span>portfolio over three years</span></li>
+                    <li><b>Year 5</b><span>positive, without a single extra car sale</span></li>
+                </ul>
+                <p class="pz-text">Case 2 pays back 1.7 to 2.2 years after expansion. Case 3 turns AI from a cost into a source of revenue: at 15% package take-up it pays back in 1.8 years, and it breaks even at about 8%. Case 1 pays for itself from about 9 extra sales a year, 0.2% of deliveries. Every assumption is numbered and tied to the gate that confirms or rejects it, and a sensitivity check covers the pessimistic case.</p>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">Risks and ethics</p>
+                <h2 class="pz-h2">The human decides, the AI suggests</h2>
+                <div class="pz-risks">
+                    <div><p>Case 1 · AI model adviser</p><b>Limited risk</b><span>Discloses that it is an AI</span></div>
+                    <div><p>Case 2 · Sales briefing</p><b>Minimal risk</b><span>The salesperson decides</span></div>
+                    <div><p>Case 3 · AI Rescue Premium</p><b>Limited risk</b><span>A human makes the emergency call</span></div>
+                </div>
+                <ul class="pz-nogos">
+                    <li>No AI without labelling it as AI</li>
+                    <li>No customer profile without consent</li>
+                    <li>No emergency-call decision by the AI</li>
+                    <li>No pressure tactics in sales</li>
+                    <li>No location tracking outside a breakdown</li>
+                    <li>No binding promises by the AI</li>
+                </ul>
+                <p class="pz-note">Main risk: customer data sits with the dealerships. Answer: a data agreement and a model for sharing the benefit.</p>
+            </div>
+        </section>
+
+        <section class="pz-band pz-dark">
+            <div class="container">
+                <p class="pz-kicker">Recommendation</p>
+                <h2 class="pz-h2">AI in three steps, along the data chain</h2>
+                <ol class="pz-reco">
+                    <li><b>01</b><p>Case 1 · Interest</p><strong>AI model adviser</strong><span>Pilot from month 2</span><em class="is-light">Approve today</em></li>
+                    <li><b>02</b><p>Case 2 · Advice and purchase</p><strong>Sales briefing</strong><span>Demo from month 6</span><em>After gate G3</em></li>
+                    <li><b>03</b><p>Case 3 · Ownership and service</p><strong>AI Rescue Premium</strong><span>Pilot from month 15</span><em>After gate G5</em></li>
+                </ol>
+                <p class="pz-label">What leadership decides today</p>
+                <ul class="pz-decide">
+                    <li><strong>Approve the pilot</strong><span>CHF 60–90k for Case 1</span></li>
+                    <li><strong>Name three owners</strong><span>Marketing · Sales · Aftersales</span></li>
+                    <li><strong>Involve the Zentren</strong><span>Data and benefit sharing</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="pz-band">
+            <div class="container">
+                <p class="pz-kicker">What I learned</p>
+                <h2 class="pz-h2">Interviews first, one source for every number</h2>
+                <p class="pz-text">I developed the ideas and scored them myself, which favours a too positive view. Fixed scale anchors, a reason for every score, an assumption register with a gate for each assumption, a robustness check and sensitivity calculations kept that in check. An independent second scoring before the decision would make the scores more robust still.</p>
+                <p class="pz-text">Interviews with customers and dealerships would replace most assumptions, so next time I would plan them earlier. And AI tools sped up research, drafts and calculations, but every number still needed a source and a second check.</p>
+                <p class="pz-quote pz-quote--link">The same five phases are the backbone of my <a href="ai-business-strategy.html">AI strategy service</a>: scope, analysis, ideation, evaluation and a strategy with business case and gated roadmap.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- More work and contact -->
+    <div class="case-study-outro">
+        <div class="container">
+            <nav class="project-pagination" aria-label="Project navigation">
+                <a class="project-link project-link--prev" href="smg-ai.html" rel="prev">
+                    <span class="project-link-arrow" aria-hidden="true">←</span>
+                    <span class="project-link-copy"><span class="project-link-label">Previous project</span><span class="project-link-title">SMG AI Features</span></span>
+                </a>
+                <a href="projects.html" class="all-projects-link">All case studies</a>
+                <a class="project-link project-link--next" href="cortex.html" rel="next">
+                    <span class="project-link-copy"><span class="project-link-label">Next project</span><span class="project-link-title">Cortex</span></span>
+                    <span class="project-link-arrow" aria-hidden="true">→</span>
+                </a>
+            </nav>
+        </div>
+        <section class="case-study-contact" id="contact" aria-label="Contact" tabindex="-1">
+            <a class="case-study-email-button" href="mailto:info@louishenrich.com?subject=Hey%20Louis!">Get in touch with me</a>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <ul class="footer-links"><li><a href="/pages/ai-consultant-zurich.html">AI consultant in Zurich</a></li><li><a href="/pages/ai-expert-zurich.html">AI expert in Zurich</a></li><li><a href="/pages/ai-business-strategy.html">AI strategy consulting</a></li><li><a href="/pages/ai-product-leadership.html">AI product leadership</a></li><li><a href="/pages/ai-business-specialist.html">AI Business Specialist</a></li><li><a href="/pages/ai-leadership-coaching.html">AI leadership coaching</a></li></ul>
+            <img width="100" height="92" loading="lazy" decoding="async" src="../images/footer-heart.png" alt="" class="footer-heart">
+            <p>&copy; Louis Henrich 2026</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js?v=4"></script>
+</body>
+</html>
