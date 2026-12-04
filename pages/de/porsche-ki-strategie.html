@@ -144,7 +144,7 @@
         .pz-fn-labels span.c { transform:translateX(-50%); }
         .pz-fn-labels span.b { font-weight:700; color:var(--pz-ink); }
         @media (max-width:700px){ .pz-fn-labels span { font-size:10px; } .pz-fn-labels span.c:nth-child(3), .pz-fn-labels span.c:nth-child(5) { display:none; } }
-        .pz-scatter { position:relative; }
+        .pz-sc-wrap { position:relative; }
         .pz-sc-l { position:absolute; font-size:12px; color:var(--pz-mute); }
         /* matrix */
         .pz-matrix { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:56px; align-items:center; margin-top:12px; }
@@ -367,6 +367,7 @@
                 <h2 class="pz-h2">15 Use Cases bewertet, drei liegen vorne und passen zur Journey</h2>
                 <div class="pz-matrix">
                     <figure class="pz-scatter" role="img" aria-label="Portfolio der 15 Use Cases nach Impact und Machbarkeit. Case 3, Case 2, UC-04 und Case 1 liegen im Quick-Win-Feld, auf beiden Achsen über 3,0.">
+                        <div class="pz-sc-wrap">
                         <svg viewbox="0 0 560 340" aria-hidden="true">
                             <rect x="290" y="30" width="240" height="162" class="qw"></rect>
                             
@@ -391,7 +392,8 @@
 <circle cx="220" cy="282" r="3.5" class="g"><title>UC-06</title></circle>
 <circle cx="180" cy="273" r="3.5" class="g"><title>UC-12</title></circle>
                         </svg>
-                        <span class="pz-sc-l" style="left:10.4%;top:6%" aria-hidden="true">↑ Impact</span><span class="pz-sc-l" style="right:6%;top:9%" aria-hidden="true">Quick Wins</span><span class="pz-sc-l" style="right:6%;top:80%" aria-hidden="true">Machbarkeit →</span>
+                        <span class="pz-sc-l" style="left:10.4%;top:4%" aria-hidden="true">↑ Impact</span><span class="pz-sc-l" style="right:6%;top:9%" aria-hidden="true">Quick Wins</span><span class="pz-sc-l" style="right:6%;top:calc(88.2% - 24px)" aria-hidden="true">Machbarkeit →</span>
+                        </div>
                         <figcaption>Gewichteter Score · Skala 0–5 · Schwelle 3,0</figcaption>
                     </figure>
                     <div>
