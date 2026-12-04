@@ -93,6 +93,15 @@
         .pz-facts dd { margin:0; font-size:14px; line-height:1.6; color:#e6e6e8; }
         .pz-facts a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
         @media (max-width:900px){ .pz-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        .pz-dl { display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px; margin-top:36px; padding:16px 24px; border:1px solid #fff; color:#fff; font-size:16px; font-weight:600; text-decoration:none; transition:background .2s,color .2s; }
+        .pz-dl::before { content:'↓'; font-weight:400; }
+        .pz-dl span { font-size:13px; font-weight:400; color:#a9abaf; }
+        .pz-dl:hover { background:#fff; color:var(--pz-ink); }
+        .pz-dl:hover span { color:var(--pz-mute); }
+        .pz-dl--light { border-color:var(--pz-ink); color:var(--pz-ink); margin-top:40px; }
+        .pz-dl--light span { color:var(--pz-mute); }
+        .pz-dl--light:hover { background:var(--pz-ink); color:#fff; }
+        .pz-dl--light:hover span { color:#c9cacd; }
         /* stats with dot line */
         .pz-dots { list-style:none; padding:0; margin:48px 0 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; background:linear-gradient(var(--pz-ink),var(--pz-ink)) 0 70px/100% 2px no-repeat; }
         .pz-dots li { position:relative; display:flex; flex-direction:column; gap:6px; padding-right:20px; }
@@ -279,6 +288,7 @@
                     <div><dt>Daten</dt><dd>Kein Zugang zu internen Daten. Jede interne Zahl ist eine Annahme und in der Dokumentation hergeleitet.</dd></div>
                     <div><dt>Abgegeben</dt><dd>Strategiedokument und Entscheidungs-Pitch, präsentiert bei Porsche Schweiz 2026.</dd></div>
                 </dl>
+                <a class="pz-dl" href="/files/porsche-schweiz-ki-strategie-louis-henrich.pdf" download="">Strategiedokument herunterladen <span>PDF · Deutsch · 28 Seiten · 2 MB</span></a>
             </div>
         </header>
 
@@ -539,6 +549,7 @@
                 <p class="pz-text">Ich habe die Ideen selbst entwickelt und bewertet, das begünstigt eine zu positive Sicht. Feste Skalen-Anker, eine Begründung je Score, ein Annahmenregister mit Gate je Annahme, eine Robustheitsprüfung und Sensitivitätsrechnungen hielten das in Schach. Eine unabhängige Zweitbewertung vor dem Entscheid würde die Scores zusätzlich absichern.</p>
                 <p class="pz-text">Interviews mit Kunden und Zentren würden die meisten Annahmen ersetzen, deshalb würde ich sie das nächste Mal früher einplanen. Und KI-Werkzeuge beschleunigten Recherche, Entwürfe und Berechnungen, aber jede Zahl brauchte trotzdem eine Quelle und eine Gegenprüfung.</p>
                 <p class="pz-quote pz-quote--link">Dieselben fünf Phasen tragen meine <a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a>: Scope, Analyse, Ideenfindung, Bewertung und eine Strategie mit Business Case und Roadmap mit Gates.</p>
+                <a class="pz-dl pz-dl--light" href="/files/porsche-schweiz-ki-strategie-louis-henrich.pdf" download="">Strategiedokument herunterladen <span>PDF · Deutsch · 28 Seiten · 2 MB</span></a>
             </div>
         </section>
     </main>

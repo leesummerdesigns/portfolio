@@ -89,6 +89,15 @@
         .pz-facts dd { margin:0; font-size:14px; line-height:1.6; color:#e6e6e8; }
         .pz-facts a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
         @media (max-width:900px){ .pz-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+        .pz-dl { display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px; margin-top:36px; padding:16px 24px; border:1px solid #fff; color:#fff; font-size:16px; font-weight:600; text-decoration:none; transition:background .2s,color .2s; }
+        .pz-dl::before { content:'↓'; font-weight:400; }
+        .pz-dl span { font-size:13px; font-weight:400; color:#a9abaf; }
+        .pz-dl:hover { background:#fff; color:var(--pz-ink); }
+        .pz-dl:hover span { color:var(--pz-mute); }
+        .pz-dl--light { border-color:var(--pz-ink); color:var(--pz-ink); margin-top:40px; }
+        .pz-dl--light span { color:var(--pz-mute); }
+        .pz-dl--light:hover { background:var(--pz-ink); color:#fff; }
+        .pz-dl--light:hover span { color:#c9cacd; }
         /* stats with dot line */
         .pz-dots { list-style:none; padding:0; margin:48px 0 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0; background:linear-gradient(var(--pz-ink),var(--pz-ink)) 0 70px/100% 2px no-repeat; }
         .pz-dots li { position:relative; display:flex; flex-direction:column; gap:6px; padding-right:20px; }
@@ -277,6 +286,7 @@
                     <div><dt>Data</dt><dd>No access to internal data. Every internal figure is an assumption, derived in the documentation.</dd></div>
                     <div><dt>Delivered</dt><dd>Strategy document and decision pitch, presented to Porsche Schweiz in 2026.</dd></div>
                 </dl>
+                <a class="pz-dl" href="../files/porsche-schweiz-ki-strategie-louis-henrich.pdf" download>Download the strategy document <span>PDF · German · 28 pages · 2 MB</span></a>
             </div>
         </header>
 
@@ -537,6 +547,7 @@
                 <p class="pz-text">I developed the ideas and scored them myself, which favours a too positive view. Fixed scale anchors, a reason for every score, an assumption register with a gate for each assumption, a robustness check and sensitivity calculations kept that in check. An independent second scoring before the decision would make the scores more robust still.</p>
                 <p class="pz-text">Interviews with customers and dealerships would replace most assumptions, so next time I would plan them earlier. And AI tools sped up research, drafts and calculations, but every number still needed a source and a second check.</p>
                 <p class="pz-quote pz-quote--link">The same five phases are the backbone of my <a href="ai-business-strategy.html">AI strategy service</a>: scope, analysis, ideation, evaluation and a strategy with business case and gated roadmap.</p>
+                <a class="pz-dl pz-dl--light" href="../files/porsche-schweiz-ki-strategie-louis-henrich.pdf" download>Download the strategy document <span>PDF · German · 28 pages · 2 MB</span></a>
             </div>
         </section>
     </main>
