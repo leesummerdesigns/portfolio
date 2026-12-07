@@ -1880,8 +1880,8 @@ ul {
     background: linear-gradient(135deg, var(--color-primary) 0%, #a8e063 100%);
     border-radius: 8px;
     padding: 20px;
-    margin-top: 0;
-    margin-bottom: 40px;
+    margin-top: -45px;
+    margin-bottom: 30px;
     box-shadow: 0 4px 20px rgba(198, 255, 92, 0.25);
 }
 
@@ -1929,19 +1929,6 @@ ul {
     background: #333333;
     transform: translateY(-1px);
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-}
-
-.cv-download-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.cv-download-text h3 {
-    font-family: var(--font-mono);
-    font-size: 18px;
-    font-weight: 700;
-    margin: 0 0 4px;
 }
 
 .cv-download-btn svg {
