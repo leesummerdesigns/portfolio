@@ -92,6 +92,13 @@ body,
 .cv-download-btn:hover{
   background:var(--paper);
   color:var(--color-black)}
+.cv-download-btn--ghost{
+  background:transparent;
+  color:var(--color-white);
+  border:1.5px solid var(--color-white)}
+.cv-download-btn--ghost:hover{
+  background:var(--color-white);
+  color:var(--color-black)}
 
 /* --- Appearances / Press list ------------------------------- */
 .press-list{

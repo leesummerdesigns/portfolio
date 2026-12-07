@@ -43,6 +43,7 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - [About](https://louishenrich.com/pages/about.html): Background and biography
 - [Case Studies](https://louishenrich.com/pages/projects.html): Client work
 - [Resume](https://louishenrich.com/pages/resume.html): Career history
+- [CV (PDF)](https://louishenrich.com/files/louis-henrich-cv.pdf): Full CV of Louis Henrich as a downloadable PDF; also available as a single-file web page at https://louishenrich.com/pages/cv.html
 - [Blog](https://louishenrich.com/pages/blog.html): Articles on AI strategy and adoption
 - [KI-Experte in Zürich (Deutsch)](https://louishenrich.com/pages/de/ki-experte-zuerich.html): German overview
 - [KI-Experte mit Produktführung (Deutsch)](https://louishenrich.com/pages/de/ki-produktfuehrung.html)
