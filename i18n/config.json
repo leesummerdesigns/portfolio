@@ -28,7 +28,8 @@
     "/pages/agentic-workflow-pilot.html": "/pages/de/agentischer-workflow-pilot.html",
     "/pages/ai-product-features.html": "/pages/de/ki-funktionen-fuer-produkte.html",
     "/pages/ai-team-enablement.html": "/pages/de/ki-schulung-fuer-teams.html",
-    "/pages/porsche-ai-strategy.html": "/pages/de/porsche-ki-strategie.html"
+    "/pages/porsche-ai-strategy.html": "/pages/de/porsche-ki-strategie.html",
+    "/pages/contact.html": "/pages/de/kontakt.html"
   },
   "existing": []
 }

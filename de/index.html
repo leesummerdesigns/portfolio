@@ -60,6 +60,7 @@
     <link rel="stylesheet" href="/css/lang-switch.css?v=2">
     <link rel="stylesheet" href="/css/home.css?v=5">
     <link rel="stylesheet" href="/css/services-home.css?v=2">
+    <link rel="stylesheet" href="/css/contact.css?v=1">
     <link rel="icon" type="image/png" href="/images/favico_lh.png">
 
     <script type="application/ld+json">
@@ -391,7 +392,7 @@
                 <li><a href="/pages/de/projekte.html">Case Studies</a></li>
                 <li><a href="/pages/de/lebenslauf.html">Lebenslauf</a></li>
                 <li><a href="/pages/de/blog.html">Blog</a></li>
-                <li><a href="#contact">Kontakt</a></li>
+                <li><a href="/pages/de/kontakt.html">Kontakt</a></li>
             </ul>
             <details class="lang-switch"><summary class="lang-switch-toggle" aria-label="Sprache: Deutsch. Sprache wechseln" title="Sprache: Deutsch. Sprache wechseln"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.4 2.55 3.6 5.63 3.6 9.25s-1.2 6.7-3.6 9.25c-2.4-2.55-3.6-5.63-3.6-9.25s1.2-6.7 3.6-9.25z"/></svg></summary><ul class="lang-switch-menu"><li><a href="/" hreflang="en" lang="en" title="English">EN</a></li><li><a href="/de/" hreflang="de" lang="de" title="Deutsch" aria-current="true">DE</a></li></ul></details>
             
@@ -420,6 +421,7 @@
 
                 <div class="hero-content">
                     <h1>Hi, ich bin Louis,<br>Berater für <span class="highlight">KI-Strategie</span><br>&amp; Transformation.</h1>
+                    <div class="hero-cta"><a class="cta-btn" data-intro-cta="" href="/pages/de/kontakt.html?intent=intro-call#inquiry"><span data-cta-request="">Erstgespräch anfragen →</span><span data-cta-book="" hidden="">Kostenloses 20-Minuten-Erstgespräch buchen →</span></a> <a class="cta-link" href="/pages/de/kontakt.html#inquiry">Projektanfrage senden</a></div>
                     <p class="hero-text" style="margin-bottom: 0;">Ich helfe <strong>Unternehmen weltweit</strong>, KI in ihren Produkten und Abläufen wirklich einzusetzen. Als <strong><a href="/pages/de/ki-beratung-zuerich.html">Berater für KI-Strategie und Transformation in Zürich</a></strong> finde ich heraus, wo sich KI in Ihrem Geschäft auszahlt, und mache daraus <strong>funktionierende KI-Lösungen,</strong> von KI-Funktionen in Ihren Produkten bis zu <strong>KI-Agenten</strong>, die ganze Workflows übernehmen.</p>
                     <p class="hero-text" style="margin-bottom: 0;">Ich baue KI-Systeme selbst und bringe <strong>über 20 Jahre in Produktdesign und Führung</strong> mit. Deshalb kann ich Ihre <strong><a href="/pages/de/ki-strategie-schweiz.html">KI-Strategie vom Konzept bis in den Betrieb</a></strong> bringen und Ihre Teams durch die <strong>KI-Transformation</strong> ihrer Arbeitsweise begleiten.</p>
                     <p class="hero-text">Ich biete <strong>KI-Beratung auf Deutsch, Englisch und Spanisch</strong> an, für Kunden in der ganzen Schweiz und in Remote-Projekten weltweit. Hier finden Sie meine <a href="/pages/de/ki-produktentwicklung.html">Leistungen in der KI-Beratung</a>.</p>
@@ -523,7 +525,7 @@
             <p class="svc-note">Richtpreise ab, exkl. MWST. Der Endpreis hängt vom Umfang ab und wird nach dem Erstgespräch vereinbart.</p>
             <div class="svc-cta">
                 <p>Nicht sicher, was passt? Jede Zusammenarbeit beginnt mit einem kurzen Erstgespräch.</p>
-                <a href="#contact">Erstgespräch buchen →</a>
+                <a data-intro-cta="" href="/pages/de/kontakt.html?intent=intro-call#inquiry"><span data-cta-request="">Erstgespräch anfragen →</span><span data-cta-book="" hidden="">Kostenloses 20-Minuten-Erstgespräch buchen →</span></a>
             </div>
         </div>
     </section>
@@ -756,31 +758,14 @@
         </div>
     </section>
 
-    <!-- Contact Form Section -->
-    <section class="contact-section" id="contact" tabindex="-1">
+    <!-- Contact Section: kept as #contact so older links still land here -->
+    <section class="contact-section" id="contact" tabindex="-1" aria-labelledby="contact-invite-heading">
         <div class="container">
-            <div class="contact-wrapper">
-                <div class="contact-text">
-                    <p>Wenn Sie denken, dass ich zu Ihrem Projekt passe, schreiben Sie mir! Ich bin gespannt, worum es geht.</p>
-                </div>
-                <form class="contact-form" action="https://api.web3forms.com/submit" method="post">
-                    <input type="hidden" name="access_key" value="02dc5b88-a8c3-43d8-900e-1e4c7c185adf">
-                    <input type="hidden" name="subject" value="Neue Anfrage über die Website">
-                    <input type="hidden" name="redirect" value="https://louishenrich.com/pages/de/anfrage-erhalten.html">
-                    <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <div class="form-row">
-                        <input type="text" name="name" placeholder="Ihr Name" aria-label="Ihr Name" autocomplete="name">
-                        <input type="email" name="email" placeholder="Ihre E-Mail" aria-label="Ihre E-Mail" autocomplete="email" required="">
-                    </div>
-                    <div class="form-row">
-                        <textarea name="message" placeholder="Wie kann ich Ihnen helfen?" aria-label="Ihre Nachricht" rows="3" required=""></textarea>
-                    </div>
-
-                    <label for="discovery-source" class="contact-source">Wie haben Sie mich gefunden? (optional)</label>
-                    <select id="discovery-source" name="discovery_source"><option value="">Quelle wählen</option><option>ChatGPT</option><option>Perplexity</option><option>Google KI-Modus oder KI-Übersicht</option><option>Microsoft Copilot</option><option>Google-Suche</option><option>LinkedIn</option><option>Persönliche Empfehlung</option><option>Andere</option></select>
-                    <button type="submit" class="btn btn-submit">Ab die Post!</button>
-                    <p style="font-size: 14px;">Ihre Nachricht wird über <a href="https://web3forms.com/privacy" style="text-decoration: underline;">Web3Forms</a> übermittelt. Sie können mir auch direkt an <a href="mailto:info@louishenrich.com" style="text-decoration: underline;">info@louishenrich.com</a> schreiben.</p>
-                </form>
+            <div class="contact-invite">
+                <h2 id="contact-invite-heading">Haben Sie einen Arbeitsablauf oder eine Produktidee im Kopf?</h2>
+                <p>Schauen wir sie gemeinsam an. In einem kostenlosen 20-minütigen Erstgespräch besprechen wir einen konkreten Arbeitsablauf oder eine Produktidee und klären, ob eine Zusammenarbeit sinnvoll ist.</p>
+                <div class="contact-actions"><a class="cta-btn" data-intro-cta="" href="/pages/de/kontakt.html?intent=intro-call#inquiry"><span data-cta-request="">Erstgespräch anfragen →</span><span data-cta-book="" hidden="">Kostenloses 20-Minuten-Erstgespräch buchen →</span></a> <a class="cta-link" href="/pages/de/kontakt.html#inquiry">Projektanfrage senden</a></div>
+                <p class="contact-mail">Oder schreiben Sie an <a href="mailto:info@louishenrich.com">info@louishenrich.com</a>.</p>
             </div>
         </div>
     </section>
@@ -791,12 +776,13 @@
     <!-- Footer -->
     <footer class="main-footer">
         <div class="container">
-            <ul class="footer-links"><li><a href="/pages/de/ki-beratung-zuerich.html">KI-Beratung in Zürich</a></li><li><a href="/pages/de/ki-experte-zuerich.html">KI-Experte in Zürich</a></li><li><a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a></li><li><a href="/pages/de/ki-produktfuehrung.html">KI-Produktführung</a></li><li><a href="/pages/de/ai-business-specialist-schweiz.html">AI Business Specialist</a></li><li><a href="/pages/de/ki-coaching-fuehrungskraefte.html">KI-Coaching für Führungskräfte</a></li></ul>
+            <ul class="footer-links"><li><a href="/pages/de/ki-beratung-zuerich.html">KI-Beratung in Zürich</a></li><li><a href="/pages/de/ki-experte-zuerich.html">KI-Experte in Zürich</a></li><li><a href="/pages/de/ki-strategie-schweiz.html">KI-Strategieberatung</a></li><li><a href="/pages/de/ki-produktfuehrung.html">KI-Produktführung</a></li><li><a href="/pages/de/ai-business-specialist-schweiz.html">AI Business Specialist</a></li><li><a href="/pages/de/ki-coaching-fuehrungskraefte.html">KI-Coaching für Führungskräfte</a></li><li><a href="/pages/de/kontakt.html">Kontakt</a></li></ul>
             <p>© Louis Henrich 2026</p>
             <img width="100" height="92" loading="lazy" decoding="async" src="/images/footer-heart.png" alt="" class="footer-heart">
         </div>
     </footer>
 
     <script src="/js/main.js?v=4"></script>
+    <script src="/js/contact.js?v=1"></script>
 </body>
 </html>

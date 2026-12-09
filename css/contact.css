@@ -1,0 +1,95 @@
+/* ============================================================
+   CONTACT FLOW
+   Contact pages, the homepage hero action and invitation, and the
+   email line on service pages. Same black-on-paper language as the
+   service pages: Inconsolata, hard edges, hard shadows.
+   ============================================================ */
+
+/* --- primary action (homepage; service pages use .cx-btn) --- */
+.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:14px 24px;
+  box-sizing:border-box;font-family:var(--font-mono);font-size:16px;letter-spacing:.04em;line-height:1.3;
+  text-decoration:none;background:var(--color-black);color:var(--color-white);border:2.5px solid var(--color-black);
+  box-shadow:6px 6px 0 #c7c7c7;transition:transform .18s ease,box-shadow .18s ease}
+.cta-btn:hover{color:var(--color-white);transform:translate(-2px,-2px);box-shadow:8px 8px 0 #c7c7c7}
+.cta-btn:focus-visible,.cta-link:focus-visible{outline:2px solid var(--color-black);outline-offset:4px}
+.cta-link{font-family:var(--font-mono);font-size:15px;color:var(--color-black);text-decoration:underline;
+  text-underline-offset:4px;padding:8px 0;display:inline-block}
+.cta-link:hover{text-decoration-thickness:2px;color:var(--color-black)}
+
+/* --- homepage hero --- */
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:4px 0 28px}
+@media (max-width:767px){
+  /* keep the action above the fold on a 390 x 844 phone: a smaller portrait, less air */
+  .hero-wrapper{padding:84px 24px 32px}
+  .hero-right{padding:4px 0 0}
+  .hero-left{padding:12px 0}
+  .hero-image{max-width:180px}
+  .hero h1{font-size:28px;margin-bottom:18px}
+  .hero-cta{margin:0 0 24px}
+  .hero-cta .cta-btn{width:100%}
+}
+
+/* --- homepage invitation (#contact) --- */
+.contact-invite{max-width:760px}
+.contact-invite h2{margin:0 0 16px;font-family:var(--font-mono);font-weight:400;font-size:clamp(28px,4vw,40px);
+  line-height:1.2;color:var(--color-black)}
+.contact-invite p{font-size:18px;line-height:1.65;margin:0 0 28px}
+.contact-invite .contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-bottom:20px}
+.contact-invite .contact-mail{font-size:15px;margin:0}
+.contact-mail a{text-decoration:underline;text-underline-offset:3px}
+
+/* --- contact page --- */
+.contact-page .cx-hero{padding-bottom:40px}
+.contact-page .cx-hero h1{margin-bottom:20px}
+.contact-primary{margin:8px 0 24px;max-width:620px}
+.contact-primary-note{margin:16px 0 0;font-size:17px;line-height:1.6}
+.contact-page .contact-mail{font-size:16px;margin:0}
+.contact-inquiry{padding-top:48px;border-top:2.5px solid var(--color-black);scroll-margin-top:90px}
+.contact-inquiry .cx-h2{margin-bottom:10px}
+.form-intent{margin:0 0 8px;padding:14px 16px;max-width:760px;background:var(--color-white);
+  border-left:4px solid var(--color-black);font-size:16px;line-height:1.55}
+
+.inquiry-form{display:flex;flex-direction:column;gap:22px;margin-top:28px;max-width:760px}
+.inquiry-form .form-row{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media (min-width:640px){.inquiry-form .form-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.inquiry-form label{display:block;font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--color-black)}
+.inquiry-form label .optional{font-weight:400;color:#5f5f5f}
+.inquiry-form input:not([type=hidden]):not([type=checkbox]),
+.inquiry-form textarea,
+.inquiry-form select{display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:12px 14px;
+  font-family:var(--font-mono);font-size:16px;color:var(--color-text);background:var(--color-white);
+  border:2px solid var(--color-black);border-radius:0}
+.inquiry-form select{appearance:auto;min-height:48px}
+.inquiry-form textarea{min-height:160px;resize:vertical;line-height:1.5}
+.inquiry-form input:focus-visible,
+.inquiry-form textarea:focus-visible,
+.inquiry-form select:focus-visible{outline:3px solid var(--color-black);outline-offset:2px}
+.inquiry-form input:user-invalid,
+.inquiry-form textarea:user-invalid{border-color:#b00020;box-shadow:4px 4px 0 #b00020}
+.inquiry-form .req{font-weight:400}
+.inquiry-form button[type=submit]{align-self:flex-start;cursor:pointer;min-height:48px}
+.inquiry-form button[type=submit]:disabled{opacity:.6;cursor:progress}
+.inquiry-form button[type=submit]:focus-visible{outline:3px solid var(--color-black);outline-offset:3px}
+.inquiry-form .form-note{font-size:14px;margin:0}
+.inquiry-form .form-note a{text-decoration:underline}
+
+.form-status:empty{display:none}
+.form-status{max-width:760px;padding:16px 18px;font-size:17px;line-height:1.55;border:2.5px solid var(--color-black);
+  background:var(--color-white);box-shadow:6px 6px 0 var(--color-black)}
+.form-status:focus{outline:none}
+.form-status:focus-visible{outline:3px solid var(--color-black);outline-offset:3px}
+.form-status--error{border-color:#b00020;box-shadow:6px 6px 0 #b00020}
+.form-status p{margin:0}
+.form-status p + p{margin-top:8px}
+.form-status a{text-decoration:underline}
+
+/* --- service pages: email fallback beside the intro-call actions --- */
+.sv-mail{margin:12px 0 0;font-size:15px}
+.sv-mail a{text-decoration:underline;text-underline-offset:3px;color:inherit}
+
+@media (max-width:767px){
+  .contact-primary .cx-btn,.contact-invite .cta-btn,.inquiry-form button[type=submit]{width:100%;justify-content:center}
+}
+
+/* sections that receive focus only as a jump target (#contact, #inquiry) need no ring */
+.contact-section[tabindex="-1"]:focus,.contact-inquiry[tabindex="-1"]:focus{outline:none}
