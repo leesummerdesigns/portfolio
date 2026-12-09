@@ -16,18 +16,9 @@
   text-underline-offset:4px;padding:8px 0;display:inline-block}
 .cta-link:hover{text-decoration-thickness:2px;color:var(--color-black)}
 
-/* --- homepage hero --- */
-.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:4px 0 28px}
-@media (max-width:767px){
-  /* keep the action above the fold on a 390 x 844 phone: a smaller portrait, less air */
-  .hero-wrapper{padding:84px 24px 32px}
-  .hero-right{padding:4px 0 0}
-  .hero-left{padding:12px 0}
-  .hero-image{max-width:180px}
-  .hero h1{font-size:28px;margin-bottom:18px}
-  .hero-cta{margin:0 0 24px}
-  .hero-cta .cta-btn{width:100%}
-}
+/* --- homepage hero: one quiet action after the intro text --- */
+.hero-cta{margin:0 0 32px}
+@media (max-width:767px){.hero-cta .cta-btn{width:100%}}
 
 /* --- homepage invitation (#contact) --- */
 .contact-invite{max-width:760px}
