@@ -68,7 +68,7 @@
     <link rel="stylesheet" href="/css/theme.css?v=5">
     <link rel="stylesheet" href="/css/lang-switch.css?v=2">
     <link rel="stylesheet" href="/css/coaching-page.css?v=4">
-    <link rel="stylesheet" href="/css/contact.css?v=2">
+    <link rel="stylesheet" href="/css/contact.css?v=3">
     <link rel="icon" type="image/png" href="/images/favico_lh.png">
 </head>
 <body>
@@ -96,72 +96,68 @@
     </nav>
 
     <main class="page-content cx-page contact-page">
-        <section class="cx-hero" aria-labelledby="contact-heading">
-            <div class="container">
-                <p class="cx-kicker">Kostenloses Erstgespräch · 20 Minuten</p>
-                <h1 id="contact-heading">Kontakt</h1>
-                <p class="cx-lead">Erzählen Sie mir, wo KI Ihrem Unternehmen helfen könnte. Starten Sie mit einem kostenlosen 20-minütigen Erstgespräch, oder senden Sie eine Projektanfrage, und ich antworte Ihnen per E-Mail.</p>
-                <div class="contact-primary">
-                    <a class="cx-btn cx-btn--solid" data-intro-cta="" href="/pages/de/kontakt.html?intent=intro-call#inquiry"><span data-cta-request="">Erstgespräch anfragen →</span><span data-cta-book="" hidden="">Kostenloses 20-Minuten-Erstgespräch buchen →</span></a>
-                    <p class="contact-primary-note">Wir besprechen einen konkreten Arbeitsablauf oder eine Produktidee und klären, ob eine Zusammenarbeit sinnvoll ist.</p>
-                </div>
-                <p class="contact-mail">Lieber per E-Mail? Schreiben Sie an <a href="mailto:info@louishenrich.com">info@louishenrich.com</a>.</p>
-            </div>
-        </section>
-
-        <section class="cx-section contact-inquiry" id="inquiry" tabindex="-1" aria-labelledby="inquiry-heading">
-            <div class="container">
-                <h2 id="inquiry-heading" class="cx-h2">Projektanfrage senden</h2>
-                <p class="form-intent" data-intent-intro="" hidden="">Sie fragen ein kostenloses 20-minütiges Erstgespräch an. Schreiben Sie kurz, worüber Sie sprechen möchten, und ich schlage Ihnen per E-Mail einige Termine vor.</p>
-                <form class="inquiry-form" data-inquiry-form="" data-enquiry-form="" action="https://api.web3forms.com/submit" method="post">
-                    <input type="hidden" name="access_key" value="02dc5b88-a8c3-43d8-900e-1e4c7c185adf">
-                    <input type="hidden" name="subject" value="Neue Anfrage über louishenrich.com">
-                    <input type="hidden" name="redirect" value="https://louishenrich.com/pages/de/anfrage-erhalten.html">
-                    <input type="hidden" name="inquiry_type" value="project">
-                    <input type="hidden" name="language" value="en">
-                    <input type="hidden" name="utm_source" value="">
-                    <input type="hidden" name="utm_medium" value="">
-                    <input type="hidden" name="utm_campaign" value="">
-                    <input type="hidden" name="utm_term" value="">
-                    <input type="hidden" name="utm_content" value="">
-                    <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <div class="form-row">
-                        <div>
-                            <label for="inquiry-name">Name</label>
-                            <input id="inquiry-name" type="text" name="name" autocomplete="name" required="" maxlength="120">
+        <section class="contact-hero" id="inquiry" tabindex="-1" aria-labelledby="contact-heading">
+            <div class="container contact-grid">
+                <div class="contact-main">
+                    <h1 id="contact-heading">Kontakt</h1>
+                    <p class="cx-lead">Schreiben Sie mir kurz, was Sie mit KI verbessern möchten. Ich antworte Ihnen per E-Mail, und wenn es passt, vereinbaren wir ein kostenloses 20-minütiges Erstgespräch.</p>
+                    <p class="form-intent" data-intent-intro="" hidden="">Sie fragen ein kostenloses 20-minütiges Erstgespräch an. Schreiben Sie kurz, worüber Sie sprechen möchten, und ich schlage Ihnen per E-Mail einige Termine vor.</p>
+                    <p class="contact-booking" data-booking-only="" hidden="">Möchten Sie lieber selbst einen Termin wählen? <a data-intro-cta="" href="#inquiry"><span data-cta-request="">Erstgespräch anfragen</span><span data-cta-book="" hidden="">Kostenloses 20-Minuten-Erstgespräch buchen →</span></a></p>
+                    <form class="inquiry-form" data-inquiry-form="" data-enquiry-form="" action="https://api.web3forms.com/submit" method="post">
+                        <input type="hidden" name="access_key" value="02dc5b88-a8c3-43d8-900e-1e4c7c185adf">
+                        <input type="hidden" name="subject" value="Neue Anfrage über louishenrich.com">
+                        <input type="hidden" name="redirect" value="https://louishenrich.com/pages/de/anfrage-erhalten.html">
+                        <input type="hidden" name="inquiry_type" value="project">
+                        <input type="hidden" name="language" value="en">
+                        <input type="hidden" name="utm_source" value="">
+                        <input type="hidden" name="utm_medium" value="">
+                        <input type="hidden" name="utm_campaign" value="">
+                        <input type="hidden" name="utm_term" value="">
+                        <input type="hidden" name="utm_content" value="">
+                        <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <div class="form-row">
+                            <div>
+                                <label for="inquiry-name">Name</label>
+                                <input id="inquiry-name" type="text" name="name" autocomplete="name" required="" maxlength="120">
+                            </div>
+                            <div>
+                                <label for="inquiry-email">Geschäftliche E-Mail</label>
+                                <input id="inquiry-email" type="email" name="email" autocomplete="email" required="" maxlength="200">
+                            </div>
                         </div>
                         <div>
-                            <label for="inquiry-email">Geschäftliche E-Mail</label>
-                            <input id="inquiry-email" type="email" name="email" autocomplete="email" required="" maxlength="200">
+                            <label for="inquiry-message">Welchen Prozess oder welche Produktfunktion möchten Sie mit KI verbessern?</label>
+                            <textarea id="inquiry-message" name="message" rows="5" required="" maxlength="5000"></textarea>
                         </div>
+                        <div class="form-row form-row--optional">
+                            <div>
+                                <label for="inquiry-service">Thema <span class="optional">(optional)</span></label>
+                                <select id="inquiry-service" name="service">
+                                    <option value="">Allgemeine Anfrage</option>
+                                    <option value="ai-coaching">KI-Coaching</option>
+                                    <option value="ai-strategy">KI-Strategie &amp; Roadmap</option>
+                                    <option value="workflow-pilot">Agentischer Workflow-Pilot</option>
+                                    <option value="ai-features">KI-Produktfunktionen</option>
+                                    <option value="team-enablement">Team-Schulung</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="discovery-source">Wie haben Sie mich gefunden? <span class="optional">(optional)</span></label>
+                                <select id="discovery-source" name="discovery_source"><option value="">Quelle wählen</option><option>ChatGPT</option><option>Perplexity</option><option>Google KI-Modus oder KI-Übersicht</option><option>Microsoft Copilot</option><option>Google-Suche</option><option>LinkedIn</option><option>Persönliche Empfehlung</option><option>Andere</option></select>
+                            </div>
+                        </div>
+                        <button type="submit" class="cx-btn cx-btn--solid"><span data-label="idle"><span data-label="project">Projektanfrage senden</span><span data-label="intro" hidden="">Erstgespräch anfragen</span></span><span data-label="busy" hidden="">Wird gesendet …</span></button>
+                        <p class="form-note">Ihre Nachricht wird über <a href="https://web3forms.com/privacy">Web3Forms</a> übermittelt. Sie können mir auch direkt an <a href="mailto:info@louishenrich.com">info@louishenrich.com</a> schreiben.</p>
+                        <div id="inquiry-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+                    </form>
+                    <div hidden="">
+                        <p data-msg="success">Vielen Dank. Ihre Anfrage wurde gesendet.</p>
+                        <div data-msg="error"><p>Ihre Anfrage konnte leider nicht gesendet werden. Ihr Text ist noch im Formular.</p><p>Bitte versuchen Sie es erneut oder schreiben Sie an <a href="mailto:info@louishenrich.com?subject=Inquiry%20via%20louishenrich.com">info@louishenrich.com</a>.</p></div>
                     </div>
-                    <div>
-                        <label for="inquiry-service">Thema <span class="optional">(optional)</span></label>
-                        <select id="inquiry-service" name="service">
-                            <option value="">Allgemeine Anfrage</option>
-                            <option value="ai-coaching">KI-Coaching</option>
-                            <option value="ai-strategy">KI-Strategie &amp; Roadmap</option>
-                            <option value="workflow-pilot">Agentischer Workflow-Pilot</option>
-                            <option value="ai-features">KI-Produktfunktionen</option>
-                            <option value="team-enablement">Team-Schulung</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="inquiry-message">Welchen Prozess oder welche Produktfunktion möchten Sie mit KI verbessern?</label>
-                        <textarea id="inquiry-message" name="message" rows="6" required="" maxlength="5000"></textarea>
-                    </div>
-                    <div>
-                        <label for="discovery-source">Wie haben Sie mich gefunden? <span class="optional">(optional)</span></label>
-                        <select id="discovery-source" name="discovery_source"><option value="">Quelle wählen</option><option>ChatGPT</option><option>Perplexity</option><option>Google KI-Modus oder KI-Übersicht</option><option>Microsoft Copilot</option><option>Google-Suche</option><option>LinkedIn</option><option>Persönliche Empfehlung</option><option>Andere</option></select>
-                    </div>
-                    <button type="submit" class="cx-btn cx-btn--solid"><span data-label="idle"><span data-label="project">Projektanfrage senden</span><span data-label="intro" hidden="">Erstgespräch anfragen</span></span><span data-label="busy" hidden="">Wird gesendet …</span></button>
-                    <p class="form-note">Ihre Nachricht wird über <a href="https://web3forms.com/privacy">Web3Forms</a> übermittelt. Sie können mir auch direkt an <a href="mailto:info@louishenrich.com">info@louishenrich.com</a> schreiben.</p>
-                    <div id="inquiry-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
-                </form>
-                <div hidden="">
-                    <p data-msg="success">Vielen Dank. Ihre Anfrage wurde gesendet.</p>
-                    <div data-msg="error"><p>Ihre Anfrage konnte leider nicht gesendet werden. Ihr Text ist noch im Formular.</p><p>Bitte versuchen Sie es erneut oder schreiben Sie an <a href="mailto:info@louishenrich.com?subject=Inquiry%20via%20louishenrich.com">info@louishenrich.com</a>.</p></div>
                 </div>
+                <figure class="contact-art">
+                    <img src="/images/strategy-hero.jpg?v=1" alt="Illustration: Ein Mann heftet Ideen mit Glühbirnen entlang eines geschwungenen Pfads auf einen Zeichentisch" width="1200" height="800" decoding="async">
+                </figure>
             </div>
         </section>
     </main>
@@ -177,6 +173,6 @@
 
     <script src="/js/main.js?v=4"></script>
     <script src="/js/enquiry-attribution.js?v=1"></script>
-    <script src="/js/contact.js?v=1"></script>
+    <script src="/js/contact.js?v=2"></script>
 </body>
 </html>

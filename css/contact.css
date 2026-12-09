@@ -29,19 +29,26 @@
 .contact-invite .contact-mail{font-size:15px;margin:0}
 .contact-mail a{text-decoration:underline;text-underline-offset:3px}
 
-/* --- contact page --- */
-.contact-page .cx-hero{padding-bottom:40px}
-.contact-page .cx-hero h1{margin-bottom:20px}
-.contact-primary{margin:8px 0 24px;max-width:620px}
-.contact-primary-note{margin:16px 0 0;font-size:17px;line-height:1.6}
-.contact-page .contact-mail{font-size:16px;margin:0}
-.contact-inquiry{padding-top:48px;border-top:2.5px solid var(--color-black);scroll-margin-top:90px}
-.contact-inquiry .cx-h2{margin-bottom:10px}
-.form-intent{margin:0 0 8px;padding:14px 16px;max-width:760px;background:var(--color-white);
+/* --- contact page: the form is the page --- */
+.contact-hero{padding:40px 0 88px;scroll-margin-top:90px}
+.contact-hero[tabindex="-1"]:focus{outline:none}
+.contact-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:start}
+.contact-main h1{margin:0 0 16px;font-family:var(--font-mono);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.1;color:var(--color-black)}
+.contact-main .cx-lead{margin:0 0 8px}
+.contact-booking{margin:8px 0 0;font-size:16px}
+.contact-booking a{text-decoration:underline;text-underline-offset:3px}
+.contact-art{margin:0;position:sticky;top:120px}
+.contact-art img{width:100%;height:auto;display:block}
+@media (max-width:900px){
+  .contact-grid{grid-template-columns:1fr;gap:40px}
+  .contact-art{position:static;max-width:420px;margin:0 auto}
+}
+@media (max-width:767px){.contact-hero{padding:24px 0 56px}.contact-main .cx-lead{font-size:17px}}
+.form-intent{margin:16px 0 0;padding:14px 16px;max-width:760px;background:var(--color-white);
   border-left:4px solid var(--color-black);font-size:16px;line-height:1.55}
 
-.inquiry-form{display:flex;flex-direction:column;gap:22px;margin-top:28px;max-width:760px}
-.inquiry-form .form-row{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.inquiry-form{display:flex;flex-direction:column;gap:22px;margin-top:28px}
+.inquiry-form .form-row{display:grid;align-items:end;grid-template-columns:minmax(0,1fr);gap:22px}
 @media (min-width:640px){.inquiry-form .form-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .inquiry-form label{display:block;font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--color-black)}
 .inquiry-form label .optional{font-weight:400;color:#5f5f5f}
@@ -79,8 +86,8 @@
 .sv-mail a{text-decoration:underline;text-underline-offset:3px;color:inherit}
 
 @media (max-width:767px){
-  .contact-primary .cx-btn,.contact-invite .cta-btn,.inquiry-form button[type=submit]{width:100%;justify-content:center}
+  .contact-invite .cta-btn,.inquiry-form button[type=submit]{width:100%;justify-content:center}
 }
 
 /* sections that receive focus only as a jump target (#contact, #inquiry) need no ring */
-.contact-section[tabindex="-1"]:focus,.contact-inquiry[tabindex="-1"]:focus{outline:none}
+.contact-section[tabindex="-1"]:focus{outline:none}
