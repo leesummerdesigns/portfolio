@@ -1,53 +1,118 @@
-// ========================================
-// Contact and booking flow
-// Loaded by the homepage, the service pages and the contact pages.
-// ========================================
-
-// The one place to configure the scheduler. Paste the public link to a free
-// 20-minute intro call (for example a Cal.com or Calendly event) and every
-// intro-call button on the site, English and German, becomes
-// "Book a free 20-minute intro call" and opens it. Leave it empty and the
-// buttons stay "Request an intro call" and lead to the inquiry form.
-const CONTACT_CONFIG = {
-    bookingUrl: ''
-};
-
+// Calendly is requested only after someone clicks a booking link. The anchors
+// also work as direct links without JS, with a blocked embed or in a new tab.
 (function () {
+    'use strict';
     const lang = (document.documentElement.lang || 'en').toLowerCase().startsWith('de') ? 'de' : 'en';
-    const bookingUrl = /^https:\/\//.test(CONTACT_CONFIG.bookingUrl) ? CONTACT_CONFIG.bookingUrl : '';
+    const de = lang === 'de';
     const SERVICES = ['ai-coaching', 'ai-strategy', 'workflow-pilot', 'ai-features', 'team-enablement'];
+    const params = new URLSearchParams(window.location.search);
+    const requested = (params.get('service') || '').toLowerCase();
+    const known = value => SERVICES.includes(value) ? value : 'none';
 
-    // Analytics: event names and labels only, never what a visitor typed.
-    function track(name, params) {
+    function track(name, fields) {
         if (typeof window.gtag === 'function') {
-            window.gtag('event', name, Object.assign({ page_language: lang }, params));
+            window.gtag('event', name, Object.assign({ page_language: lang }, fields));
         }
     }
 
-    // ---------------------------------------------------------- intro-call buttons
-    // Markup: <a data-intro-cta data-service="workflow-pilot" href="/pages/contact.html?intent=intro-call&service=workflow-pilot#inquiry">
-    //           <span data-cta-request>Request an intro call →</span><span data-cta-book hidden>Book a free 20-minute intro call →</span></a>
-    document.querySelectorAll('[data-intro-cta]').forEach(function (link) {
-        const service = link.getAttribute('data-service') || '';
-        if (bookingUrl) {
-            link.href = bookingUrl;
-            link.rel = 'noopener';
-            link.querySelectorAll('[data-cta-request]').forEach(function (el) { el.hidden = true; });
-            link.querySelectorAll('[data-cta-book]').forEach(function (el) { el.hidden = false; });
-            // A click is only a click. Confirmed bookings are counted in the scheduler.
-            link.addEventListener('click', function () {
-                track('booking_click', { service: service || 'none' });
+    let library;
+    function loadScheduler() {
+        if (window.Calendly?.initInlineWidget) return Promise.resolve(window.Calendly);
+        if (!library) {
+            library = new Promise((resolve, reject) => {
+                const script = document.createElement('script');
+                script.src = 'https://assets.calendly.com/assets/external/widget.js';
+                script.async = true;
+                script.onload = () => resolve(window.Calendly);
+                script.onerror = () => { library = null; script.remove(); reject(new Error('Calendly unavailable')); };
+                document.head.appendChild(script);
             });
         }
+        return library;
+    }
+
+    function openScheduler(link, service) {
+        const dialog = document.createElement('dialog');
+        const bar = document.createElement('div');
+        const direct = document.createElement('a');
+        const close = document.createElement('button');
+        const panel = document.createElement('div');
+        const note = document.createElement('p');
+        const label = de ? 'Kostenloses Erstgespräch' : 'Free introductory call';
+        dialog.setAttribute('aria-label', label);
+        dialog.style.cssText = 'position:fixed;inset:0;margin:auto;width:min(1060px,100vw);max-width:100vw;height:min(820px,100vh);height:min(820px,100dvh);max-height:100dvh;padding:0;border:0;color:#161616;background:white;overflow:hidden;box-shadow:0 0 0 100vmax rgba(0,0,0,.44);';
+        bar.style.cssText = 'height:56px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #ddd;box-sizing:border-box;';
+        direct.href = link.href;
+        direct.target = '_blank';
+        direct.rel = 'noopener noreferrer';
+        direct.style.cssText = 'color:#171717;font-size:15px;text-decoration:underline;text-underline-offset:3px;';
+        direct.textContent = de ? 'Auf Calendly öffnen ↗' : 'Open in Calendly ↗';
+        close.type = 'button';
+        close.style.cssText = 'padding:6px 10px;min-height:44px;background:white;color:#171717;cursor:pointer;border:0;font-size:16px;';
+        close.textContent = de ? 'Schliessen ×' : 'Close ×';
+        close.autofocus = true;
+        close.addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+        panel.style.cssText = 'height:calc(100% - 56px);width:100%;overflow:auto;overscroll-behavior:contain;';
+        note.setAttribute('role', 'status');
+        note.style.cssText = 'padding:24px;text-align:center;font-size:16px;';
+        note.textContent = de ? 'Verfügbare Termine werden geladen …' : 'Loading available times…';
+        bar.append(direct, close);
+        panel.append(note);
+        dialog.append(bar, panel);
+        document.body.append(dialog);
+        dialog.showModal();
+        const scroll = document.documentElement.style.overflow;
+        document.documentElement.style.overflow = 'hidden';
+
+        let counted = false;
+        function receive(e) {
+            const frame = panel.querySelector('iframe');
+            if (!frame || !e.source || e.source !== frame.contentWindow || e.origin !== 'https://calendly.com') return;
+            if (e.data?.event !== 'calendly.event_scheduled' || counted) return;
+            counted = true;
+            // Do not forward the booking's personal details or identifiers.
+            track('book_appointment', { service, inquiry_type: 'intro-call' });
+        }
+        window.addEventListener('message', receive);
+        dialog.addEventListener('close', () => {
+            document.documentElement.style.overflow = scroll;
+            window.removeEventListener('message', receive);
+            dialog.remove();
+            link.focus({preventScroll:true});
+        }, {once:true});
+        loadScheduler().then(api => {
+            if (!dialog.open) return;
+            panel.replaceChildren();
+            api.initInlineWidget({url:link.href, parentElement:panel});
+            const frame = panel.querySelector('iframe');
+            if (frame) {
+                frame.title = label;
+                frame.style.cssText = 'display:block;width:100%;height:100%;border:0;';
+            }
+        }).catch(() => {
+            if (!dialog.open) return;
+            note.textContent = de ? 'Der Kalender konnte nicht geladen werden. Öffnen Sie Calendly über den Link oben.' : 'The calendar could not load. Use the link above to open Calendly directly.';
+            panel.replaceChildren(note);
+        });
+    }
+
+    document.querySelectorAll('a[data-intro-cta]').forEach(link => {
+        link.addEventListener('click', e => {
+            if (e.defaultPrevented) return;
+            const service = known(link.dataset.service || requested);
+            track('booking_click', { service, inquiry_type:'intro-call' });
+            if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || e.button !== 0 ||
+                typeof HTMLDialogElement === 'undefined' || !HTMLDialogElement.prototype.showModal) return;
+            openScheduler(link, service);
+            e.preventDefault();
+        });
     });
-    document.querySelectorAll('[data-booking-only]').forEach(function (el) { el.hidden = !bookingUrl; });
-    document.querySelectorAll('[data-inquiry-only]').forEach(function (el) { el.hidden = !!bookingUrl; });
 
     // ---------------------------------------------------------- inquiry form
     const form = document.querySelector('form[data-inquiry-form]');
     if (!form) return;
 
-    const params = new URLSearchParams(window.location.search);
     const serviceField = form.elements.namedItem('service');
     const typeField = form.elements.namedItem('inquiry_type');
     const button = form.querySelector('button[type="submit"]');
@@ -57,35 +122,12 @@ const CONTACT_CONFIG = {
     form.elements.namedItem('language').value = lang;
 
     // Service context from a service page: only known identifiers count.
-    const requested = (params.get('service') || '').toLowerCase();
     if (serviceField && SERVICES.indexOf(requested) !== -1) {
         serviceField.value = requested;
     }
 
-    function setIntent(intent) {
-        const intro = intent === 'intro-call';
-        typeField.value = intro ? 'intro-call' : 'project';
-        document.querySelectorAll('[data-intent-intro]').forEach(function (el) { el.hidden = !intro; });
-        button.querySelectorAll('[data-label="intro"]').forEach(function (el) { el.hidden = !intro; });
-        button.querySelectorAll('[data-label="project"]').forEach(function (el) { el.hidden = intro; });
-    }
-    setIntent(params.get('intent') === 'intro-call' && !bookingUrl ? 'intro-call' : 'project');
-
-    // "Request an intro call" on this page: switch the form instead of reloading.
-    document.querySelectorAll('a[data-intro-cta]').forEach(function (link) {
-        if (bookingUrl) return;
-        link.addEventListener('click', function (e) {
-            if (link.pathname !== window.location.pathname) return;
-            e.preventDefault();
-            setIntent('intro-call');
-            const url = new URL(window.location.href);
-            url.searchParams.set('intent', 'intro-call');
-            url.hash = 'inquiry';
-            history.replaceState(null, '', url);
-            document.getElementById('inquiry').scrollIntoView({ block: 'start' });
-            form.elements.namedItem('name').focus({ preventScroll: true });
-        });
-    });
+    // A project enquiry remains independent of any calendar interaction.
+    typeField.value = 'project';
 
     function showStatus(name) {
         const source = message(name);
@@ -133,10 +175,10 @@ const CONTACT_CONFIG = {
                     inquiry_type: typeField.value,
                     service: (serviceField && serviceField.value) || 'none'
                 });
-                const intent = typeField.value;
+                const selectedService = serviceField && serviceField.value;
                 form.reset();
                 form.elements.namedItem('language').value = lang;
-                setIntent(intent);
+                if (serviceField) serviceField.value = selectedService;
                 showStatus('success');
             })
             .catch(function () {
