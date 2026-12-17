@@ -72,7 +72,14 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 - [BloodLog](https://louishenrich.com/pages/bloodlog.html): live iOS app with AI-assisted explanations
 - [Gestalt, an ADHD diagnostic workflow tool](https://louishenrich.com/pages/adhd-diagnostics.html): in development
 
+## Practical examples for Swiss SMEs
+
+- [Choosing a first AI pilot](https://louishenrich.com/pages/ai-consultant-zurich.html#pilot) and [KI-Beratung für KMU in Zürich](https://louishenrich.com/pages/de/ki-beratung-zuerich.html#pilot) explain how to measure time saved after human review. The property management calculation is illustrative.
+- [Testing AI memory](https://louishenrich.com/pages/cortex.html#team-memory) and [KI-Gedächtnis im Team prüfen](https://louishenrich.com/pages/de/cortex-ki-gedaechtnis.html#team-memory) describe how to check a decision against its source and a later revision.
+
 ## Contact
+
+- [Request a free 20-minute intro call](https://louishenrich.com/pages/contact.html?intent=intro-call#inquiry) or [Erstgespräch anfragen](https://louishenrich.com/pages/de/kontakt.html?intent=intro-call#inquiry). Louis confirms a time separately.
 
 - Website: https://louishenrich.com/
 - Email: info@louishenrich.com
