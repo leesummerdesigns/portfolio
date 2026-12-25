@@ -29,7 +29,8 @@
     "/pages/ai-product-features.html": "/pages/de/ki-funktionen-fuer-produkte.html",
     "/pages/ai-team-enablement.html": "/pages/de/ki-schulung-fuer-teams.html",
     "/pages/porsche-ai-strategy.html": "/pages/de/porsche-ki-strategie.html",
-    "/pages/contact.html": "/pages/de/kontakt.html"
+    "/pages/contact.html": "/pages/de/kontakt.html",
+    "/pages/blog/porsche-ai-pilot.html": "/pages/de/porsche-ki-pilot.html"
   },
   "existing": []
 }
