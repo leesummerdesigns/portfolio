@@ -56,6 +56,8 @@ Indicative starting prices in CHF, excl. VAT. The final price depends on scope a
 
 ## Recent articles
 
+- [Why I picked the fourth-ranked AI idea for Porsche Schweiz](https://louishenrich.com/pages/blog/porsche-ai-pilot.html)
+- [Warum ich für Porsche Schweiz mit Platz vier anfangen wollte](https://louishenrich.com/pages/de/porsche-ki-pilot.html)
 - [AI Expert, AI Strategy Consultant or AI Business Specialist: Who Do You Need?](https://louishenrich.com/pages/blog/ai-expert-vs-strategy-consultant.html): how to choose by where your AI work is stuck
 - [Was KI-Beratung in der Schweiz kostet (Deutsch)](https://louishenrich.com/pages/de/ki-beratung-kosten-schweiz.html): veröffentlichte Schweizer Preise und wie man Offerten vergleicht
 - [KI-Experte, KI-Strategieberater oder AI Business Specialist (Deutsch)](https://louishenrich.com/pages/de/ki-experte-oder-strategieberater.html): die Wahl nach dem Haltepunkt

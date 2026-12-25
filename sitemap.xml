@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://louishenrich.com/pages/blog.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://louishenrich.com/pages/de/blog.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -302,5 +302,17 @@
   <url>
     <loc>https://louishenrich.com/pages/de/kontakt.html</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://louishenrich.com/pages/blog/porsche-ai-pilot.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://louishenrich.com/pages/de/porsche-ki-pilot.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
