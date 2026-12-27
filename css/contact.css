@@ -35,17 +35,8 @@
 .contact-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:start}
 .contact-main h1{margin:0 0 16px;font-family:var(--font-mono);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1.1;color:var(--color-black)}
 .contact-main .cx-lead{margin:0 0 8px}
-/* three equal ways to get in touch, above the form */
-.contact-options{list-style:none;margin:20px 0 0;padding:0;border:2.5px solid var(--color-black);background:var(--color-white);
-  box-shadow:6px 6px 0 #c7c7c7}
-.contact-options li{margin:0}
-.contact-options li + li{border-top:2px solid var(--color-black)}
-.contact-options a{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 20px;padding:18px 20px;
-  color:var(--color-black);text-decoration:none;font-family:var(--font-mono);line-height:1.4}
-.contact-options a:hover{background:var(--color-black);color:var(--color-white)}
-.contact-options a:focus-visible{outline:3px solid var(--color-black);outline-offset:3px}
-.contact-option-title{font-size:18px;font-weight:700}
-.contact-option-note{font-size:15px}
+/* email line under the booking button */
+.contact-mail--page{margin:20px 0 0;font-size:17px;line-height:1.6}
 .contact-form-heading{margin:48px 0 0;font-family:var(--font-mono);font-weight:400;font-size:28px;line-height:1.2;
   color:var(--color-black);scroll-margin-top:110px}
 .contact-form-heading:focus{outline:none}
